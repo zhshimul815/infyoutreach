@@ -1,0 +1,96 @@
+# infyOutreach — single Cloudflare Worker (OpenNext) + D1 + Queues + Cron + R2 + KV.
+# Setup: see docs/install.md. In short:
+#   wrangler d1 create infyoutreach-db      → paste the id below
+#   wrangler secret put APP_SECRET          → long random string (encrypts credentials at rest)
+#   wrangler secret put SETUP_TOKEN         → one-time token for the /setup page
+#   npm run db:migrate:remote && npm run deploy
+name = "infyoutreach"
+main = "cloudflare-worker.ts"
+compatibility_date = "2025-09-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+APP_NAME = "infyOutreach"
+
+# OpenNext static assets (/_next/static/*, public files).
+[assets]
+binding = "ASSETS"
+directory = ".open-next/assets"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "infyoutreach-db"
+database_id = "00000000-0000-0000-0000-000000000000" # placeholder — replace after `wrangler d1 create`
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "infyoutreach-files"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "00000000000000000000000000000000" # placeholder — replace after `wrangler kv namespace create KV`
+
+# Send pipeline queues (the D1 send_jobs table is the source of truth; queues are wake-ups).
+[[queues.producers]]
+binding = "SEND_QUEUE"
+queue = "infyoutreach-send"
+
+[[queues.consumers]]
+queue = "infyoutreach-send"
+max_batch_size = 10
+max_retries = 5
+dead_letter_queue = "infyoutreach-dlq"
+
+[[queues.producers]]
+binding = "FOLLOWUP_QUEUE"
+queue = "infyoutreach-followup"
+
+[[queues.consumers]]
+queue = "infyoutreach-followup"
+max_batch_size = 10
+max_retries = 5
+dead_letter_queue = "infyoutreach-dlq"
+
+[[queues.producers]]
+binding = "LINKS_QUEUE"
+queue = "infyoutreach-links"
+
+[[queues.consumers]]
+queue = "infyoutreach-links"
+max_batch_size = 5
+max_retries = 3
+dead_letter_queue = "infyoutreach-dlq"
+
+[[queues.producers]]
+binding = "INBOX_QUEUE"
+queue = "infyoutreach-inbox"
+
+[[queues.consumers]]
+queue = "infyoutreach-inbox"
+max_batch_size = 10
+max_retries = 5
+dead_letter_queue = "infyoutreach-dlq"
+
+# Per-mailbox send lock / counter.
+[durable_objects]
+bindings = [{ name = "MAILBOX_LOCK", class_name = "MailboxLock" }]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["MailboxLock"]
+
+# Frequent tick: due follow-ups + sends + mailbox polling.
+# Daily: link monitoring + expired-session cleanup.
+[triggers]
+crons = ["*/5 * * * *", "0 3 * * *"]
+
+# Cloudflare Email Sending (optional 8th provider).
+# To enable: verify your domain in Cloudflare Email Routing/Sending, then
+# uncomment the binding below and pick "cloudflare" when adding a mailbox.
+# [[send_email]]
+# name = "SEND_EMAIL"
+# destination_address = "" # leave empty to send to any verified destination setup
+
+[observability]
+enabled = true
