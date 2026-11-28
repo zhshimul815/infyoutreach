@@ -1,1 +1,36 @@
-IyBHbWFpbCAoR29vZ2xlIE9BdXRoICsgR21haWwgQVBJKQoKUmVjb21tZW5kZWQgZm9yIG91dHJlYWNoLiBTZW5kaW5nIGFuZCByZXBseSBwb2xsaW5nIGJvdGggZ28gdGhyb3VnaCB0aGUgR21haWwgQVBJIOKAlCBubyBhcHAgcGFzc3dvcmRzLCBubyBJTUFQIHNjcmFwaW5nLgoKIyMgR2V0IHRoZSBjcmVkZW50aWFscwoKMS4gR28gdG8gdGhlIFtHb29nbGUgQ2xvdWQgQ29uc29sZV0oaHR0cHM6Ly9jb25zb2xlLmNsb3VkLmdvb2dsZS5jb20vKSBhbmQgY3JlYXRlIChvciBwaWNrKSBhIHByb2plY3QuCjIuIEVuYWJsZSB0aGUgKipHbWFpbCBBUEkqKiAoQVBJcyAmIFNlcnZpY2VzIOKGkiBMaWJyYXJ5KS4KMy4gQ29uZmlndXJlIHRoZSAqKk9BdXRoIGNvbnNlbnQgc2NyZWVuKiogKEV4dGVybmFsOyBhZGQgeW91ciBvd24gYWRkcmVzcyBhcyBhIHRlc3QgdXNlciB3aGlsZSBpbiB0ZXN0aW5nIG1vZGUsIG9yIHB1Ymxpc2ggdGhlIGFwcCBmb3Igb25nb2luZyB1c2UpLgo0LiBDcmVhdGUgY3JlZGVudGlhbHMg4oaSICoqT0F1dGggY2xpZW50IElEKiog4oaSIHR5cGUgKldlYiBhcHBsaWNhdGlvbiouCjUuIEFkZCB0aGUgYXV0aG9yaXNlZCByZWRpcmVjdCBVUkkgc2hvd24gaW4gaW5meU91dHJlYWNoIHVuZGVyICoqU2V0dGluZ3Mg4oaSIFByb3ZpZGVycyDihpIgR21haWwqKiAoaXQgaXMgeW91ciBpbnN0YW5jZSBVUkwgKyB0aGUgR21haWwgT0F1dGggY2FsbGJhY2sgcGF0aCBzaG93biB0aGVyZSDigJQgY29weSBpdCBleGFjdGx5KS4KNi4gQ29weSB0aGUgKipDbGllbnQgSUQqKiBhbmQgKipDbGllbnQgU2VjcmV0KiouCgojIyBFbnRlciBpdCBpbiBpbmZ5T3V0cmVhY2gKClNldHRpbmdzIOKGkiBQcm92aWRlcnMg4oaSIEdtYWlsOiBwYXN0ZSBDbGllbnQgSUQgYW5kIENsaWVudCBTZWNyZXQsIHNhdmUsIHRoZW4gY2xpY2sgKipDb25uZWN0IG1haWxib3gqKiBhbmQgc2lnbiBpbiB3aXRoIHRoZSBHb29nbGUgYWNjb3VudCB5b3Ugd2FudCB0byBzZW5kIGZyb20uIEFwcHJvdmUgdGhlIEdtYWlsIHNlbmQvcmVhZCBzY29wZXMuIE9BdXRoIHVzZXMgc3RhdGUgKyBQS0NFOyB0aGUgcmVmcmVzaCB0b2tlbiBpcyBzdG9yZWQgZW5jcnlwdGVkIGFuZCBuZXZlciBkaXNwbGF5ZWQgYWdhaW4uCgojIyBETlM6IFNQRiwgREtJTSwgRE1BUkMKClNldCB0aGVzZSBETlMgcmVjb3JkcyBvbiB0aGUgKipzZW5kaW5nIGRvbWFpbioqICh1c2UgYSBzZWNvbmRhcnkgZG9tYWluIGZvciBjb2xkIG91dHJlYWNoIOKAlCBzZWUgYGRvY3MvZGVsaXZlcmFiaWxpdHkubWRgIOKAlCBuZXZlciB5b3VyIG1haW4gZG9tYWluKToKCi0gKipTUEYqKiDigJQgb25lIFRYVCByZWNvcmQgYXQgdGhlIHJvb3Q6IGB2PXNwZjEgaW5jbHVkZTo8cHJvdmlkZXItaW5jbHVkZT4gLWFsbGAuIEEgZG9tYWluIG1heSBoYXZlIG9ubHkgb25lIFNQRiByZWNvcmQ7IG1lcmdlIGluY2x1ZGVzLCBkbyBub3QgYWRkIGEgc2Vjb25kLgotICoqREtJTSoqIOKAlCBhZGQgdGhlIENOQU1FL1RYVCByZWNvcmRzIHRoZSBwcm92aWRlciBzaG93cyB5b3UsIHRoZW4gdmVyaWZ5IGluIHRoZSBwcm92aWRlciBkYXNoYm9hcmQgKmFuZCogaW4gaW5meU91dHJlYWNoJ3MgRE5TIGNoZWNrZXIgYmVmb3JlIHNlbmRpbmcuCi0gKipETUFSQyoqIOKAlCBUWFQgcmVjb3JkIGF0IGBfZG1hcmNgOiBzdGFydCB3aXRoIGB2PURNQVJDMTsgcD1ub25lOyBydWE9bWFpbHRvOmRtYXJjQHlvdXJkb21haW4uY29tYCwgd2F0Y2ggdGhlIHJlcG9ydHMgZm9yIDHigJMyIHdlZWtzLCB0aGVuIG1vdmUgdG8gYHA9cXVhcmFudGluZWAgYW5kIGZpbmFsbHkgYHA9cmVqZWN0YC4KClNlbmQgYSB0ZXN0IGVtYWlsIHRvIHlvdXJzZWxmIGFuZCBjb25maXJtIFNQRiwgREtJTSBhbmQgRE1BUkMgYWxsIHNob3cgYHBhc3NgIGluIHRoZSBtZXNzYWdlIGhlYWRlcnMgYmVmb3JlIGxhdW5jaGluZyBhbnkgY2FtcGFpZ24uCgpGb3IgR29vZ2xlIFdvcmtzcGFjZSBkb21haW5zLCBnZW5lcmF0ZSBES0lNIGluIEdvb2dsZSBBZG1pbiAoQXBwcyDihpIgR29vZ2xlIFdvcmtzcGFjZSDihpIgR21haWwg4oaSIEF1dGhlbnRpY2F0ZSBlbWFpbCkgYW5kIHVzZSBgaW5jbHVkZTpfc3BmLmdvb2dsZS5jb21gIGluIFNQRi4gUGVyc29uYWwgYEBnbWFpbC5jb21gIGFkZHJlc3NlcyBjYW5ub3Qgc2V0IGN1c3RvbSBETlMg4oCUIHVzZSBhIEdvb2dsZSBXb3Jrc3BhY2UgZG9tYWluIHlvdSBjb250cm9sIGZvciBvdXRyZWFjaC4KCiMjIFdlYmhvb2tzIC8gZXZlbnRzCgpHbWFpbCBoYXMgbm8gZGVsaXZlcnkgd2ViaG9va3MuIGluZnlPdXRyZWFjaCBwb2xscyB0aGUgR21haWwgQVBJIGhpc3Rvcnkgb24gYSBDcm9uIHNjaGVkdWxlIHZpYSB0aGUgYGluZnlvdXRyZWFjaC1pbmJveGAgcXVldWUgZm9yIHJlcGxpZXMsIGFuZCBkZXRlY3RzIGJvdW5jZXMgZnJvbSBkZWxpdmVyeS1zdGF0dXMgbWVzc2FnZXMgaW4gdGhlIG1haWxib3guIFRoZXJlIGlzIG5vIHdlYmhvb2sgVVJMIHRvIHJlZ2lzdGVyIGZvciBHbWFpbC4KCiMjIExpbWl0cyB0byByZXNwZWN0CgpHb29nbGUgV29ya3NwYWNlIHNlbmRpbmcgbGltaXRzIGFwcGx5ICgyLDAwMCBleHRlcm5hbCByZWNpcGllbnRzL2RheSBwZXIgYWNjb3VudCBhdCBtb3N0KSDigJQgc3RheSBmYXIgYmVsb3cgdGhlbSBmb3IgY29sZCBvdXRyZWFjaDogMjDigJM1MC9kYXkgcGVyIG1haWxib3ggYWZ0ZXIgcmFtcC11cC4gU2VlIGBkb2NzL2RlbGl2ZXJhYmlsaXR5Lm1kYC4K
+# Gmail (Google OAuth + Gmail API)
+
+Recommended for outreach. Sending and reply polling both go through the Gmail API — no app passwords, no IMAP scraping.
+
+## Get the credentials
+
+1. Go to the [Google Cloud Console](https://console.cloud.google.com/) and create (or pick) a project.
+2. Enable the **Gmail API** (APIs & Services → Library).
+3. Configure the **OAuth consent screen** (External; add your own address as a test user while in testing mode, or publish the app for ongoing use).
+4. Create credentials → **OAuth client ID** → type *Web application*.
+5. Add the authorised redirect URI shown in infyOutreach under **Settings → Providers → Gmail** (it is your instance URL + the Gmail OAuth callback path shown there — copy it exactly).
+6. Copy the **Client ID** and **Client Secret**.
+
+## Enter it in infyOutreach
+
+Settings → Providers → Gmail: paste Client ID and Client Secret, save, then click **Connect mailbox** and sign in with the Google account you want to send from. Approve the Gmail send/read scopes. OAuth uses state + PKCE; the refresh token is stored encrypted and never displayed again.
+
+## DNS: SPF, DKIM, DMARC
+
+Set these DNS records on the **sending domain** (use a secondary domain for cold outreach — see `docs/deliverability.md` — never your main domain):
+
+- **SPF** — one TXT record at the root: `v=spf1 include:<provider-include> -all`. A domain may have only one SPF record; merge includes, do not add a second.
+- **DKIM** — add the CNAME/TXT records the provider shows you, then verify in the provider dashboard *and* in infyOutreach's DNS checker before sending.
+- **DMARC** — TXT record at `_dmarc`: start with `v=DMARC1; p=none; rua=mailto:dmarc@yourdomain.com`, watch the reports for 1–2 weeks, then move to `p=quarantine` and finally `p=reject`.
+
+Send a test email to yourself and confirm SPF, DKIM and DMARC all show `pass` in the message headers before launching any campaign.
+
+For Google Workspace domains, generate DKIM in Google Admin (Apps → Google Workspace → Gmail → Authenticate email) and use `include:_spf.google.com` in SPF. Personal `@gmail.com` addresses cannot set custom DNS — use a Google Workspace domain you control for outreach.
+
+## Webhooks / events
+
+Gmail has no delivery webhooks. infyOutreach polls the Gmail API history on a Cron schedule via the `infyoutreach-inbox` queue for replies, and detects bounces from delivery-status messages in the mailbox. There is no webhook URL to register for Gmail.
+
+## Limits to respect
+
+Google Workspace sending limits apply (2,000 external recipients/day per account at most) — stay far below them for cold outreach: 20–50/day per mailbox after ramp-up. See `docs/deliverability.md`.
