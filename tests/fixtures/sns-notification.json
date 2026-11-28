@@ -1,0 +1,11 @@
+{
+  "Type": "Notification",
+  "MessageId": "sns-test-message-1",
+  "TopicArn": "arn:aws:sns:us-east-1:123456789012:infyoutreach-test",
+  "Subject": "Amazon SES Email Receipt Notification",
+  "Message": "{\"notificationType\":\"Bounce\",\"bounce\":{\"bounceType\":\"Permanent\",\"bouncedRecipients\":[{\"emailAddress\":\"erin@blog.test\",\"diagnosticCode\":\"550 user unknown\"}]},\"mail\":{\"messageId\":\"ses-msg-123\",\"source\":\"me@example.com\",\"destination\":[\"erin@blog.test\"]}}",
+  "Timestamp": "2026-11-29T00:00:00.000Z",
+  "SignatureVersion": "1",
+  "SigningCertURL": "https://sns.us-east-1.amazonaws.com/test-cert.pem",
+  "Signature": "itNOZEjbxZuw87Mq80NY/w+JX/f5lNH/HzoJ3gyEx1kiSos9dLUclx4f7+vpDbWW3xfuty516VCiTVZEwqZ+yy0BpHjzBQZxv+SwMZIWVSN9uD+cjiA4X2OzjsB10yvXrI6wH7e7r9IUIasibP9bNwV3+7BhIPVQpJpH4Js8/aLwL3IeuCIOzjFtIFUWAR57NB9WK7ti9gZzA2wWRWKs7eoCicOolwQvnGpYVJgOjh4c+ABOAqAcnjkDzagpnEMgfeM7/zLObGFmT/E/FY3Ff1VkA5SI2mjoodIyfOP50RdU57flVR35BWXz/6t+RW95EV56UwZ/Vq14XtRdJwSTqQ=="
+}
