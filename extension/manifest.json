@@ -1,0 +1,1 @@
+{"action":{"default_popup":"popup.html","default_title":"Save to infyOutreach"},"description":"Save the page you are looking at as an outreach prospect in your self-hosted infyOutreach instance.","host_permissions":["http://*/*","https://*/*"],"manifest_version":3,"name":"infyOutreach Prospector","permissions":["activeTab","scripting","storage"],"version":"1.0.0"}
