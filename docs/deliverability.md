@@ -1,1 +1,57 @@
-IyBEZWxpdmVyYWJpbGl0eQoKRGVsaXZlcmFiaWxpdHkgaXMgbm90IGEgc2V0dGluZyB5b3UgdHVybiBvbi4gSXQgaXMgdGhlIHN1bSBvZiB5b3VyIGRvbWFpbiBzZXR1cCwgeW91ciBsaXN0IHF1YWxpdHksIHlvdXIgdm9sdW1lIHBhdHRlcm4gYW5kIHlvdXIgY29weS4gaW5meU91dHJlYWNoIGVuZm9yY2VzIHRoZSBtZWNoYW5pY2FsIHBhcnRzIChjYXBzLCB3aW5kb3dzLCBqaXR0ZXIsIHJhbXAtdXAsIHN1cHByZXNzaW9uKSDigJQgdGhlIHJlc3QgaXMgb24geW91LCBhbmQgdGhpcyBndWlkZSBpcyB0aGUgaG9uZXN0IHZlcnNpb24uCgojIyBVc2Ugc2Vjb25kYXJ5IGRvbWFpbnMg4oCUIG5ldmVyIHlvdXIgbWFpbiBkb21haW4KCkJ1eSBsb29rYWxpa2Ugc2Vjb25kYXJ5IGRvbWFpbnMgZm9yIGNvbGQgb3V0cmVhY2ggKGUuZy4gYGdldHlvdXJzaXRlLmNvbWAsIGB0cnl5b3Vyc2l0ZS5jb2AgaWYgeW91ciBtYWluIHNpdGUgaXMgYHlvdXJzaXRlLmNvbWApLiBTZXQgdXAgMeKAkzMgbWFpbGJveGVzIHBlciBzZWNvbmRhcnkgZG9tYWluLiBJZiBhIHNlY29uZGFyeSBkb21haW4ncyByZXB1dGF0aW9uIGJ1cm5zLCB5b3VyIG1haW4gZG9tYWluIOKAlCB5b3VyIHdlYnNpdGUsIHlvdXIgaW52b2ljZXMsIHlvdXIgcmVhbCBlbWFpbCDigJQgaXMgdW50b3VjaGVkLiBSZWRpcmVjdCB0aGUgc2Vjb25kYXJ5IGRvbWFpbiB0byB5b3VyIG1haW4gc2l0ZSBzbyBhbnlvbmUgd2hvIGNoZWNrcyBpdCBsYW5kcyBzb21ld2hlcmUgcmVhbC4KCiMjIEF1dGhlbnRpY2F0aW9uOiBTUEYsIERLSU0sIERNQVJDIChub24tbmVnb3RpYWJsZSkKCk5vIGNhbXBhaWduIHNob3VsZCBzZW5kIGZyb20gYSBkb21haW4gbWlzc2luZyBhbnkgb2YgdGhlc2UuIGluZnlPdXRyZWFjaCdzIHNldHVwIHdpemFyZCBjaGVja3MgYWxsIHRocmVlLgoKLSAqKlNQRioqIOKAlCBvbmUgVFhUIHJlY29yZCBsaXN0aW5nIHdobyBtYXkgc2VuZCBmb3IgdGhlIGRvbWFpbi4gT25lIHJlY29yZCBvbmx5OyBtZXJnZSBpbmNsdWRlcy4KLSAqKkRLSU0qKiDigJQgY3J5cHRvZ3JhcGhpYyBzaWduaW5nLiBFbmFibGUgaXQgYXQgdGhlIHByb3ZpZGVyLCBwdWJsaXNoIHRoZSByZWNvcmQsIHZlcmlmeSBpdCBzaG93cyBgZGtpbT1wYXNzYC4KLSAqKkRNQVJDKiog4oCUIHN0YXJ0IGF0IGBwPW5vbmVgIHdpdGggYWdncmVnYXRlIHJlcG9ydHMgKGBydWFgKSBmb3IgMeKAkzIgd2Vla3MsIHRoZW4gYHA9cXVhcmFudGluZWAsIHRoZW4gYHA9cmVqZWN0YC4gUmVhZCB0aGUgcmVwb3J0czogdGhleSBzaG93IHdobyBlbHNlIGlzIHNlbmRpbmcgYXMgeW91ciBkb21haW4uCgpUZXN0IGJlZm9yZSBldmVyeSBuZXcgZG9tYWluIGxhdW5jaDogc2VuZCB0byB5b3VyIG93biBHbWFpbCBhZGRyZXNzLCBvcGVuICJTaG93IG9yaWdpbmFsIiwgY29uZmlybSBTUEYvREtJTS9ETUFSQyBhbGwgYHBhc3NgIGFuZCB0aGUgRnJvbSBkb21haW4gYWxpZ25zLgoKIyMgQ2FwcyBhbmQgcmFtcC11cCBsYWRkZXIKCmluZnlPdXRyZWFjaCBkZWZhdWx0cyAocGVyIG1haWxib3gg4oCUIHNldCB0aGVtIGluIFNldHRpbmdzLCBlbmZvcmNlIHRoZW0gaW4gdGhlIHF1ZXVlKToKCnwgU3RhZ2UgfCBEYWlseSBjYXAgfCBEdXJhdGlvbiB8CnwtLS18LS0tfC0tLXwKfCBOZXcgbWFpbGJveCwgd2VlayAxIHwgNeKAkzEwL2RheSB8IERheXMgMeKAkzcgfAp8IFdlZWsgMiB8IDE14oCTMjAvZGF5IHwgRGF5cyA44oCTMTQgfAp8IFdlZWsgMyB8IDI14oCTMzAvZGF5IHwgRGF5cyAxNeKAkzIxIHwKfCBFc3RhYmxpc2hlZCB8IDMw4oCTNTAvZGF5IG1heCB8IE9uZ29pbmcgfAoKLSBOZXZlciBqdW1wIGEgc3RhZ2UgYmVjYXVzZSBhIGNhbXBhaWduIGlzIHVyZ2VudC4gVXJnZW5jeSBpcyBob3cgZG9tYWlucyBkaWUuCi0gKipQZXItZG9tYWluIGNhcDoqKiBkZWZhdWx0IDEgZW1haWwvZGF5IHRvIHRoZSBzYW1lIHJlY2lwaWVudCBkb21haW4gZm9yIGJhY2tsaW5rIGNhbXBhaWducyAoZWRpdGFibGUgcGVyIGNhbXBhaWduKS4gUGl0Y2hpbmcgZml2ZSBwZW9wbGUgYXQgdGhlIHNhbWUgc2l0ZSBvbiBvbmUgZGF5IHJlYWRzIGFzIGEgYmxhc3QsIGJlY2F1c2UgaXQgaXMgb25lLgotICoqU2VuZGluZyB3aW5kb3dzOioqIHNlbmQgaW4gdGhlIHJlY2lwaWVudCdzIGJ1c2luZXNzIGhvdXJzLCBpbiB0aGVpciB0aW1lem9uZS4gaW5meU91dHJlYWNoIHNwYWNlcyBzZW5kcyB3aXRoIHJhbmRvbWlzZWQgaml0dGVyIGluc2lkZSB0aGUgd2luZG93LgotIEtlZXAgYm91bmNlIHJhdGUgdW5kZXIgMiUgYW5kIHNwYW0gY29tcGxhaW50cyB1bmRlciAwLjElLiBJZiBlaXRoZXIgc3Bpa2VzLCAqKnN0b3AgdGhlIGNhbXBhaWduKiosIGZpeCB0aGUgbGlzdCBvciB0aGUgY29weSwgYW5kIHJlc3VtZSBhdCBhIGxvd2VyIGNhcC4KCiMjIExpc3QgaHlnaWVuZQoKLSBWZXJpZnkgZXZlcnkgYWRkcmVzcyBiZWZvcmUgZmlyc3Qgc2VuZCAoYnVpbHQtaW4gdmVyaWZpY2F0aW9uOiBzeW50YXgsIE1YLCBTTVRQLWxldmVsKS4gUmVtb3ZlIGhhcmQtaW52YWxpZCBhZGRyZXNzZXM7IGRvIG5vdCAidHJ5IGFueXdheSIuCi0gTmV2ZXIgc2VuZCB0byByb2xlL3NjcmFwZWQgbGlzdHMgeW91IGNhbm5vdCBleHBsYWluIHRoZSBzb3VyY2Ugb2YuIEltcG9ydC1maXJzdCBtZWFucyAqeW91ciogcmVzZWFyY2gsIG5vdCBhIHB1cmNoYXNlZCBkdW1wLgotIEhvbm91ciBzdXBwcmVzc2lvbiBpbnN0YW50bHkgYW5kIHBlcm1hbmVudGx5OiB1bnN1YnNjcmliZXMsIGhhcmQgYm91bmNlcyBhbmQgY29tcGxhaW50cyBhcmUgc3VwcHJlc3NlZCBhdXRvbWF0aWNhbGx5IGFuZCBuZXZlciByZS1lbWFpbGVkLCBldmVuIGlmIHJlLWltcG9ydGVkLgotIENsZWFuIG91dCBjb250YWN0cyB0aGF0IGhhdmUgYm91bmNlZCBvciBnb25lIHNpbGVudCBhY3Jvc3MgbXVsdGlwbGUgY2FtcGFpZ25zIGluc3RlYWQgb2YgcmUtcGl0Y2hpbmcgdGhlbSBmb3JldmVyLgoKIyMgQ29weSB0aGF0IHN0YXlzIG91dCBvZiBzcGFtCgotIFBsYWluIHRleHQgb3IgbmVhci1wbGFpbiBIVE1MLiBObyBpbWFnZS1vbmx5IGVtYWlscywgbm8gVVJMIHNob3J0ZW5lcnMsIG5vIGF0dGFjaG1lbnQgb24gZmlyc3QgdG91Y2guCi0gT25lIGNsZWFyIGFzaywgb25lIGxpbmsgd2hlcmUgcG9zc2libGUuIExpbmstaGVhdnkgZmlyc3QgZW1haWxzIHRyaXAgZmlsdGVycyBhbmQgcmVhZGVycyBhbGlrZS4KLSBQZXJzb25hbGlzZSB3aXRoIGEgcmVhbCwgY2hlY2thYmxlIGRldGFpbCAodGhlIGJyb2tlbiBwYWdlLCB0aGUgc3BlY2lmaWMgYXJ0aWNsZSkg4oCUIG1lcmdlLXRhZy1vbmx5ICJwZXJzb25hbGlzYXRpb24iIGZvb2xzIG5vYm9keS4KLSBSdW4gdGVtcGxhdGVzIHRocm91Z2ggaW5meU91dHJlYWNoJ3Mgc3BhbS1zY29yZSBjaGVjayBiZWZvcmUgbGF1bmNoLCBhbmQga2VlcCBvcGVuL2NsaWNrIHRyYWNraW5nICoqb2ZmKiogZm9yIGJhY2tsaW5rIGNhbXBhaWducyAodHJhY2tpbmcgcGl4ZWxzIGFuZCByZWRpcmVjdCBsaW5rcyBodXJ0IG1vcmUgdGhhbiB0aGUgZGF0YSBoZWxwcyBhdCB0aGlzIHZvbHVtZTsgYm90aCBhcmUgb2ZmIGJ5IGRlZmF1bHQpLgoKIyMgQ29tcGxpYW5jZSBiYXNpY3MgKG5vdCBsZWdhbCBhZHZpY2UpCgotICoqQ0FOLVNQQU0gKFVTKToqKiB0cnV0aGZ1bCBzdWJqZWN0IGxpbmVzLCBhIHJlYWwgcGh5c2ljYWwgcG9zdGFsIGFkZHJlc3MsIGEgd29ya2luZyB1bnN1YnNjcmliZS9vcHQtb3V0IGhvbm91cmVkIHByb21wdGx5IChpbmZ5T3V0cmVhY2ggc3VwcHJlc3NlcyBhdXRvbWF0aWNhbGx5KSwgYW5kIG5vIGRlY2VwdGl2ZSByb3V0aW5nIGluZm8uCi0gKipHRFBSIC8gUEVDUiAoRVUvVUspOioqIGNvbGQgQjJCIGVtYWlsIGdlbmVyYWxseSByZWxpZXMgb24gbGVnaXRpbWF0ZSBpbnRlcmVzdHMg4oCUIGRvY3VtZW50IHlvdXIgcmVhc29uaW5nLCB0YXJnZXQgcGVvcGxlIGZvciB3aG9tIHRoZSBwaXRjaCBpcyBnZW51aW5lbHkgcmVsZXZhbnQgdG8gdGhlaXIgcm9sZSwgaWRlbnRpZnkgeW91cnNlbGYsIGFuZCBob25vdXIgb2JqZWN0aW9uL2VyYXN1cmUgcmVxdWVzdHMgaW1tZWRpYXRlbHkuIENvbnN1bWVyIGFkZHJlc3NlcyBhcmUgc3RyaWN0ZXI7IHdoZW4gaW4gZG91YnQsIGRvIG5vdCBzZW5kLgotIEV2ZXJ5d2hlcmU6IGlmIHNvbWVvbmUgc2F5cyBubyDigJQgaW4gYW55IHdvcmRpbmcg4oCUIHRoYXQgaXMgYSBuby4gVGhlIHJlcGx5IGNsYXNzaWZpZXIgZmxhZ3MgaXQ7IHRoZSBzZXF1ZW5jZSBwYXVzZXM7IHRoZSBzdXBwcmVzc2lvbiBsaXN0IHJlbWVtYmVycy4KCiMjIFdoYXQgaW5meU91dHJlYWNoIGNhbm5vdCBkbyBmb3IgeW91CgpUaGVyZSBpcyBubyBwb29sZWQgd2FybXVwIG5ldHdvcmsgKHNlZSBSRUFETUUsICJIb25lc3QgbGltaXRzIikuIE5vIHRvb2wgY2FuIG1ha2UgYW4gdW53YXJtZWQgZG9tYWluIHdpdGggYSBiYWQgbGlzdCBsYW5kIGluIHRoZSBpbmJveC4gUmFtcC11cCwgYXV0aGVudGljYXRpb24sIGh5Z2llbmUgYW5kIHJlc3RyYWludCBhcmUgdGhlIHdob2xlIGdhbWUg4oCUIHRoZXkgd29yaywgYW5kIHRoZXkgYXJlIHNsb3dlciB0aGFuIHRoZSBzYWxlcyBwYWdlcyBwcm9taXNlLgo=
+# Deliverability
+
+Deliverability is not a setting you turn on. It is the sum of your domain setup, your list quality, your volume pattern and your copy. infyOutreach enforces the mechanical parts (caps, windows, jitter, ramp-up, suppression) — the rest is on you, and this guide is the honest version.
+
+## Use secondary domains — never your main domain
+
+Buy lookalike secondary domains for cold outreach (e.g. `getyoursite.com`, `tryyoursite.co` if your main site is `yoursite.com`). Set up 1–3 mailboxes per secondary domain. If a secondary domain's reputation burns, your main domain — your website, your invoices, your real email — is untouched. Redirect the secondary domain to your main site so anyone who checks it lands somewhere real.
+
+## Authentication: SPF, DKIM, DMARC (non-negotiable)
+
+No campaign should send from a domain missing any of these. infyOutreach's setup wizard checks all three.
+
+- **SPF** — one TXT record listing who may send for the domain. One record only; merge includes.
+- **DKIM** — cryptographic signing. Enable it at the provider, publish the record, verify it shows `dkim=pass`.
+- **DMARC** — start at `p=none` with aggregate reports (`rua`) for 1–2 weeks, then `p=quarantine`, then `p=reject`. Read the reports: they show who else is sending as your domain.
+
+Test before every new domain launch: send to your own Gmail address, open "Show original", confirm SPF/DKIM/DMARC all `pass` and the From domain aligns.
+
+## Caps and ramp-up ladder
+
+infyOutreach defaults (per mailbox — set them in Settings, enforce them in the queue):
+
+| Stage | Daily cap | Duration |
+|---|---|---|
+| New mailbox, week 1 | 5–10/day | Days 1–7 |
+| Week 2 | 15–20/day | Days 8–14 |
+| Week 3 | 25–30/day | Days 15–21 |
+| Established | 30–50/day max | Ongoing |
+
+- Never jump a stage because a campaign is urgent. Urgency is how domains die.
+- **Per-domain cap:** default 1 email/day to the same recipient domain for backlink campaigns (editable per campaign). Pitching five people at the same site on one day reads as a blast, because it is one.
+- **Sending windows:** send in the recipient's business hours, in their timezone. infyOutreach spaces sends with randomised jitter inside the window.
+- Keep bounce rate under 2% and spam complaints under 0.1%. If either spikes, **stop the campaign**, fix the list or the copy, and resume at a lower cap.
+
+## List hygiene
+
+- Verify every address before first send (built-in verification: syntax, MX, SMTP-level). Remove hard-invalid addresses; do not "try anyway".
+- Never send to role/scraped lists you cannot explain the source of. Import-first means *your* research, not a purchased dump.
+- Honour suppression instantly and permanently: unsubscribes, hard bounces and complaints are suppressed automatically and never re-emailed, even if re-imported.
+- Clean out contacts that have bounced or gone silent across multiple campaigns instead of re-pitching them forever.
+
+## Copy that stays out of spam
+
+- Plain text or near-plain HTML. No image-only emails, no URL shorteners, no attachment on first touch.
+- One clear ask, one link where possible. Link-heavy first emails trip filters and readers alike.
+- Personalise with a real, checkable detail (the broken page, the specific article) — merge-tag-only "personalisation" fools nobody.
+- Run templates through infyOutreach's spam-score check before launch, and keep open/click tracking **off** for backlink campaigns (tracking pixels and redirect links hurt more than the data helps at this volume; both are off by default).
+
+## Compliance basics (not legal advice)
+
+- **CAN-SPAM (US):** truthful subject lines, a real physical postal address, a working unsubscribe/opt-out honoured promptly (infyOutreach suppresses automatically), and no deceptive routing info.
+- **GDPR / PECR (EU/UK):** cold B2B email generally relies on legitimate interests — document your reasoning, target people for whom the pitch is genuinely relevant to their role, identify yourself, and honour objection/erasure requests immediately. Consumer addresses are stricter; when in doubt, do not send.
+- Everywhere: if someone says no — in any wording — that is a no. The reply classifier flags it; the sequence pauses; the suppression list remembers.
+
+## What infyOutreach cannot do for you
+
+There is no pooled warmup network (see README, "Honest limits"). No tool can make an unwarmed domain with a bad list land in the inbox. Ramp-up, authentication, hygiene and restraint are the whole game — they work, and they are slower than the sales pages promise.

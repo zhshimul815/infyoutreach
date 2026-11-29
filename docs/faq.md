@@ -1,1 +1,43 @@
-IyBGQVEKCioqSXMgaW5meU91dHJlYWNoIHJlYWxseSBmcmVlPyoqClllcy4gTUlULWxpY2Vuc2VkLCBubyBwcmljaW5nIHRpZXJzLCBubyBmZWF0dXJlIGdhdGVzLCBubyBob3N0ZWQgdXBzZWxsIGluc2lkZSB0aGUgcHJvZHVjdC4gWW91ciBvbmx5IGNvc3RzIGFyZSB5b3VyIG93biBDbG91ZGZsYXJlIGFjY291bnQgKGZyZWUgdGllciBpcyBlbm91Z2ggdG8gc3RhcnQpIGFuZCB3aGF0ZXZlciB5b3VyIGVtYWlsIHByb3ZpZGVycyBjaGFyZ2UgeW91LgoKKipXaGVyZSBkb2VzIG15IGRhdGEgbGl2ZT8qKgpJbiB5b3VyIENsb3VkZmxhcmUgYWNjb3VudDogY29udGFjdHMgYW5kIGNhbXBhaWducyBpbiBEMSwgZmlsZXMgYW5kIHJlcG9ydHMgaW4gUjIuIFRoZSBpbmZ5T3V0cmVhY2ggcHJvamVjdCBoYXMgbm8gc2VydmVyIHRoYXQgc2VlcyB5b3VyIGRhdGEsIGFuZCB0aGUgc29mdHdhcmUgY29udGFpbnMgbm8gdGVsZW1ldHJ5IG9yIHBob25lLWhvbWUgY29kZS4KCioqSXMgdGhlcmUgYSBob3N0ZWQgdmVyc2lvbj8qKgpOby4gaW5meU91dHJlYWNoIGlzIHNlbGYtaG9zdGVkIG9ubHkuIERlcGxveW1lbnQgaXMgb25lIFdvcmtlciBvbiBDbG91ZGZsYXJlIOKAlCBzZWUgYGRvY3MvaW5zdGFsbC5tZGAuCgoqKkNhbiBJIHVzZSBpdCBqdXN0IGZvciBzYWxlcy9jbGllbnQgb3V0cmVhY2gsIG5vdCBiYWNrbGlua3M/KioKWWVzLiBCYWNrbGluayBvdXRyZWFjaCBpcyB0aGUgZmlyc3QtY2xhc3MgdmVydGljYWwgKHBpcGVsaW5lLCBsaW5rIHZlcmlmaWNhdGlvbiwgbW9uaXRvcmluZyksIGJ1dCB0aGUgZW5naW5lIGlzIGdlbmVyaWM6IGNsaWVudC1vdXRyZWFjaCwgc2FsZXMsIHBhcnRuZXJzaGlwIGFuZCByZWNydWl0aW5nIGNhbXBhaWduIHR5cGVzIHNoaXAgYnVpbHQgaW4uCgoqKldoeSBpcyB0aGVyZSBubyB3YXJtdXAgbmV0d29yaz8qKgpCZWNhdXNlIGEgc2luZ2xlIHNlbGYtaG9zdGVkIGluc3RhbmNlIGhhcyBubyBwb29sIG9mIG90aGVyIHVzZXJzJyBtYWlsYm94ZXMgdG8gd2FybSBhZ2FpbnN0LCBhbmQgcHJldGVuZGluZyBvdGhlcndpc2Ugd291bGQgYmUgZGlzaG9uZXN0LiBpbmZ5T3V0cmVhY2ggZ2l2ZXMgeW91IHJhbXAtdXAgbGFkZGVycywgRE5TIHZlcmlmaWNhdGlvbiwgc3BhbS1zY29yZSBjaGVja3MgYW5kIHNlbmRpbmcgZGlzY2lwbGluZSBpbnN0ZWFkLiBTZWUgUkVBRE1FLCAiSG9uZXN0IGxpbWl0cyIuCgoqKldoeSBpcyB0aGVyZSBubyBidWlsdC1pbiBsZWFkIGRhdGFiYXNlPyoqCmluZnlPdXRyZWFjaCBpcyBpbXBvcnQtZmlyc3QgYnkgZGVzaWduOiBDU1YgaW1wb3J0cyBmcm9tIEFocmVmcy9TZW1ydXNoL0h1bnRlci9BcG9sbG8sIHRoZSBicm93c2VyIGV4dGVuc2lvbiwgYW5kIEJZT0sgZW5yaWNobWVudCB3aXRoIHlvdXIgb3duIGtleXMuIFlvdSBvd24geW91ciBsaXN0OyB5b3UgYXJlIG5vdCByZW50aW5nIG91cnMgKHRoZXJlIGlzIG5vICJvdXJzIikuCgoqKldoaWNoIHByb3ZpZGVyIHNob3VsZCBJIHNlbmQgY29sZCBvdXRyZWFjaCBmcm9tPyoqCkEgbWFpbGJveCBwcm92aWRlciDigJQgR21haWwgKEdvb2dsZSBXb3Jrc3BhY2UpLCBPdXRsb29rL01pY3Jvc29mdCAzNjUsIG9yIGN1c3RvbSBTTVRQIOKAlCBvbiBhIHNlY29uZGFyeSBkb21haW4sIHJhbXBlZCB1cCBncmFkdWFsbHkuIFJlc2VuZCwgQW1hem9uIFNFUywgQnJldm8gYW5kIE1haWxlclNlbmQgcHJvaGliaXQgdW5zb2xpY2l0ZWQgY29sZCBvdXRyZWFjaCBpbiB0aGVpciB0ZXJtczsgdXNpbmcgdGhlbSBmb3IgY29sZCBtYWlsIHJpc2tzIHlvdXIgYWNjb3VudCB3aXRoIHRoZW0uIFNlZSB0aGUgcHJvdmlkZXIgZ3VpZGVzIGFuZCBgZG9jcy9kZWxpdmVyYWJpbGl0eS5tZGAuCgoqKkNhbiBJIHNlbmQgZnJvbSBteSBtYWluIGRvbWFpbj8qKgpZb3UgY2FuOyB5b3Ugc2hvdWxkIG5vdC4gT25lIHNwYW0gY29tcGxhaW50IGNsdXN0ZXIgY2FuIGRhbWFnZSB0aGUgZG9tYWluIHlvdXIgd2Vic2l0ZSBhbmQgcmVhbCBlbWFpbCBkZXBlbmQgb24uIFNlY29uZGFyeSBkb21haW5zIGV4aXN0IHByZWNpc2VseSBzbyBvdXRyZWFjaCByaXNrIHN0YXlzIGlzb2xhdGVkLgoKKipIb3cgbWFueSBlbWFpbHMgY2FuIEkgc2VuZCBvbiB0aGUgZnJlZSB0aWVyPyoqCkNsb3VkZmxhcmUgZnJlZSBxdW90YXMgKDEwMGsgV29ya2VyIHJlcXVlc3RzL2RheSwgfjEwayBRdWV1ZSBvcHMvZGF5KSBjb21mb3J0YWJseSBjb3ZlciB+NTAgZW1haWxzL2RheSB3aXRoIGZvbGxvdy11cHMsIHBvbGxpbmcgYW5kIGxpbmsgY2hlY2tzLiBUaGUgZGFzaGJvYXJkIG1ldGVycyB3YXJuIGJlZm9yZSB5b3UgbmVhciBhIGxpbWl0OyBXb3JrZXJzIFBhaWQgKCQ1L21vKSBsaWZ0cyB0aGUgY2VpbGluZy4KCioqV2hhdCBoYXBwZW5zIHdoZW4gYSBsZWFkIHJlcGxpZXMgbWlkLXNlcXVlbmNlPyoqClRoZSBzZXF1ZW5jZSBwYXVzZXMgZm9yIHRoYXQgbGVhZCBhdXRvbWF0aWNhbGx5LCB0aGUgcmVwbHkgbGFuZHMgaW4gdGhlIHVuaWZpZWQgaW5ib3ggd2l0aCBhIHJ1bGUtYmFzZWQgY2xhc3NpZmljYXRpb24sIGFuZCB5b3UgdGFrZSBvdmVyIGFzIGEgaHVtYW4uCgoqKkhvdyBkb2VzIGxpbmsgdmVyaWZpY2F0aW9uIHdvcms/KioKV2hlbiBhbiBvdXRjb21lIGlzIG1hcmtlZCBwdWJsaXNoZWQvYWdyZWVkLCBpbmZ5T3V0cmVhY2ggZmV0Y2hlcyB0aGUgcGFnZSBhbmQgY2hlY2tzIHlvdXIgbGluaywgdGFyZ2V0IFVSTCBhbmQgYW5jaG9yIGFyZSBhY3R1YWxseSBwcmVzZW50LiBNb25pdG9yaW5nIHRoZW4gcmUtY2hlY2tzIGxpdmUgbGlua3Mgb24gYSBzY2hlZHVsZSBhbmQgZmlyZXMgYGxpbmsubG9zdGAgaWYgb25lIGRpc2FwcGVhcnMuCgoqKkkgZm9yZ290IG15IFNFVFVQX1RPS0VOIC8gQVBQX1NFQ1JFVC4gV2hhdCBub3c/KioKYFNFVFVQX1RPS0VOYCBvbmx5IGdhdGVzIGZpcnN0LXJ1biBzZXR1cCDigJQgcmVzZXQgaXQgYW55IHRpbWUgd2l0aCBgbnB4IHdyYW5nbGVyIHNlY3JldCBwdXQgU0VUVVBfVE9LRU5gLiBgQVBQX1NFQ1JFVGAgaXMgZGlmZmVyZW50OiBpdCBlbmNyeXB0cyBzdG9yZWQgcHJvdmlkZXIgY3JlZGVudGlhbHMuIElmIGl0IGlzIGxvc3QsIHRob3NlIGNyZWRlbnRpYWxzIGNhbm5vdCBiZSBkZWNyeXB0ZWQgYW5kIG11c3QgYmUgcmUtZW50ZXJlZC4gS2VlcCBpdCBpbiBhIHBhc3N3b3JkIG1hbmFnZXIuCgoqKkNhbiBhIGNsaWVudCBzZWUgcmVwb3J0cyB3aXRob3V0IGFuIGFjY291bnQ/KioKWWVzIOKAlCB3aGl0ZS1sYWJlbCByZXBvcnRzIGhhdmUgc2hhcmUgbGlua3MgKFBERi9DU1YgYWxzbyBkb3dubG9hZGFibGUpLiBTaGFyZSBsaW5rcyBzaG93IHRoYXQgcmVwb3J0IG9ubHksIG5vdCB5b3VyIGRhc2hib2FyZC4KCioqSG93IGRvIEkgYmFjayB1cCBvciBsZWF2ZT8qKgpTZXR0aW5ncyDihpIgRXhwb3J0IHByb2R1Y2VzIGEgZnVsbCBKU09OL0NTViBleHBvcnQgb2YgeW91ciBkYXRhLCBhbmQgeW91ciBEMS9SMiBkYXRhIGlzIHlvdXJzIGluIHlvdXIgQ2xvdWRmbGFyZSBhY2NvdW50IHJlZ2FyZGxlc3MuIFNlZSBgZG9jcy91cGdyYWRlLm1kYCBmb3IgdGhlIGJhY2t1cC1iZWZvcmUtdXBncmFkZSByb3V0aW5lLgo=
+# FAQ
+
+**Is infyOutreach really free?**
+Yes. MIT-licensed, no pricing tiers, no feature gates, no hosted upsell inside the product. Your only costs are your own Cloudflare account (free tier is enough to start) and whatever your email providers charge you.
+
+**Where does my data live?**
+In your Cloudflare account: contacts and campaigns in D1, files and reports in R2. The infyOutreach project has no server that sees your data, and the software contains no telemetry or phone-home code.
+
+**Is there a hosted version?**
+No. infyOutreach is self-hosted only. Deployment is one Worker on Cloudflare — see `docs/install.md`.
+
+**Can I use it just for sales/client outreach, not backlinks?**
+Yes. Backlink outreach is the first-class vertical (pipeline, link verification, monitoring), but the engine is generic: client-outreach, sales, partnership and recruiting campaign types ship built in.
+
+**Why is there no warmup network?**
+Because a single self-hosted instance has no pool of other users' mailboxes to warm against, and pretending otherwise would be dishonest. infyOutreach gives you ramp-up ladders, DNS verification, spam-score checks and sending discipline instead. See README, "Honest limits".
+
+**Why is there no built-in lead database?**
+infyOutreach is import-first by design: CSV imports from Ahrefs/Semrush/Hunter/Apollo, the browser extension, and BYOK enrichment with your own keys. You own your list; you are not renting ours (there is no "ours").
+
+**Which provider should I send cold outreach from?**
+A mailbox provider — Gmail (Google Workspace), Outlook/Microsoft 365, or custom SMTP — on a secondary domain, ramped up gradually. Resend, Amazon SES, Brevo and MailerSend prohibit unsolicited cold outreach in their terms; using them for cold mail risks your account with them. See the provider guides and `docs/deliverability.md`.
+
+**Can I send from my main domain?**
+You can; you should not. One spam complaint cluster can damage the domain your website and real email depend on. Secondary domains exist precisely so outreach risk stays isolated.
+
+**How many emails can I send on the free tier?**
+Cloudflare free quotas (100k Worker requests/day, ~10k Queue ops/day) comfortably cover ~50 emails/day with follow-ups, polling and link checks. The dashboard meters warn before you near a limit; Workers Paid ($5/mo) lifts the ceiling.
+
+**What happens when a lead replies mid-sequence?**
+The sequence pauses for that lead automatically, the reply lands in the unified inbox with a rule-based classification, and you take over as a human.
+
+**How does link verification work?**
+When an outcome is marked published/agreed, infyOutreach fetches the page and checks your link, target URL and anchor are actually present. Monitoring then re-checks live links on a schedule and fires `link.lost` if one disappears.
+
+**I forgot my SETUP_TOKEN / APP_SECRET. What now?**
+`SETUP_TOKEN` only gates first-run setup — reset it any time with `npx wrangler secret put SETUP_TOKEN`. `APP_SECRET` is different: it encrypts stored provider credentials. If it is lost, those credentials cannot be decrypted and must be re-entered. Keep it in a password manager.
+
+**Can a client see reports without an account?**
+Yes — white-label reports have share links (PDF/CSV also downloadable). Share links show that report only, not your dashboard.
+
+**How do I back up or leave?**
+Settings → Export produces a full JSON/CSV export of your data, and your D1/R2 data is yours in your Cloudflare account regardless. See `docs/upgrade.md` for the backup-before-upgrade routine.

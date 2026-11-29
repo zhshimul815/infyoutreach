@@ -1,1 +1,94 @@
-IyBQbGF5Ym9va3MKCk9uZSBwbGF5Ym9vayBwZXIgY2FtcGFpZ24gdHlwZS4gRXZlcnkgcGxheWJvb2sgZm9sbG93cyB0aGUgc2FtZSBpbmZ5T3V0cmVhY2ggZmxvdzogY3JlYXRlIHRoZSBjYW1wYWlnbiDihpIgaW1wb3J0IHByb3NwZWN0cyDihpIgdmVyaWZ5IGVtYWlscyDihpIgZHJhZnQgZnJvbSB0aGUgdGVtcGxhdGUgcGFjayDihpIgd29yayB0aGUgUmV2aWV3IFF1ZXVlIG9uZSBieSBvbmUg4oaSIHNlbmQgd2l0aCBjYXBzL2ppdHRlciDihpIgc2VxdWVuY2VzIHBhdXNlIG9uIHJlcGx5IOKGkiBoYW5kbGUgcmVwbGllcyBpbiB0aGUgdW5pZmllZCBpbmJveCDihpIgdHJhY2sgdGhlIG91dGNvbWUgdG8gaXRzIHBpcGVsaW5lIGVuZC4KCiMjIEJyb2tlbi1saW5rIChgYnJva2VuLWxpbmtgKQoKLSAqKkdvYWw6KiogQSBwYWdlIGxpbmtzIHRvIGEgZGVhZCBVUkw7IHlvdSBvZmZlciB5b3VyIGxpdmUgcGFnZSBhcyB0aGUgcmVwbGFjZW1lbnQuCi0gKipLZXkgZmllbGRzOioqIGB0YXJnZXRfcGFnZSwgYnJva2VuX3VybCwgcmVwbGFjZW1lbnRfcGFnZSwgYW5jaG9yX3RleHRgCi0gKipTZXF1ZW5jZSB0aW1pbmc6KiogRGF5IDAgcGl0Y2gg4oaSIERheSA0IGJ1bXAg4oaSIERheSA5IGZpbmFsLCB0aGVuIHN0b3AuCi0gKipUaXBzOioqIFZlcmlmeSB0aGUgbGluayBpcyBhY3R1YWxseSBicm9rZW4gKGZldGNoIGl0KSBhbmQgdGhhdCB5b3VyIHJlcGxhY2VtZW50IGdlbnVpbmVseSBjb3ZlcnMgdGhlIHNhbWUgdG9waWMuIE9uZSBzY3JlZW5zaG90IG9yIHRoZSBleGFjdCBkZWFkIFVSTCBpbiB0aGUgZmlyc3QgbGluZSBlYXJucyByZXBsaWVzLgoKIyMgUmVzb3VyY2UtcGFnZSAoYHJlc291cmNlLXBhZ2VgKQoKLSAqKkdvYWw6KiogWW91ciBwYWdlIGJlbG9uZ3Mgb24gYSBjdXJhdGVkIHJlc291cmNlL2xpc3QgcGFnZS4KLSAqKktleSBmaWVsZHM6KiogYHRhcmdldF9wYWdlLCByZXNvdXJjZV9wYWdlX3VybCwgc3VnZ2VzdGVkX3NlY3Rpb25gCi0gKipTZXF1ZW5jZSB0aW1pbmc6KiogRGF5IDAg4oaSIERheSA1IOKGkiBEYXkgMTEuCi0gKipUaXBzOioqIE5hbWUgdGhlIGV4YWN0IHNlY3Rpb24geW91ciBsaW5rIGZpdHMgYW5kIHdoeSBpdCBoZWxwcyB0aGF0IHBhZ2UncyByZWFkZXJzLiBTdWdnZXN0IHRoZSBhbmNob3IgdGV4dCB0byBtYWtlIHNheWluZyB5ZXMgZWZmb3J0bGVzcy4KCiMjIEd1ZXN0LXBvc3QgKGBndWVzdC1wb3N0YCkKCi0gKipHb2FsOioqIFBpdGNoIGFydGljbGUgaWRlYXMgdG8gYSBwdWJsaWNhdGlvbi4KLSAqKktleSBmaWVsZHM6KiogYHB1YmxpY2F0aW9uLCBwaXRjaF9pZGVhICjDlzMpLCBhdXRob3JfYmlvLCBzYW1wbGVfbGlua3NgCi0gKipTZXF1ZW5jZSB0aW1pbmc6KiogRGF5IDAg4oaSIERheSA2IOKGkiBEYXkgMTIuCi0gKipUaXBzOioqIExlYWQgd2l0aCAy4oCTMyBzcGVjaWZpYyBoZWFkbGluZXMgbWF0Y2hlZCB0byB0aGVpciByZWNlbnQgcG9zdHMsIG5vdCAnSSB3cml0ZSBhYm91dCBtYXJrZXRpbmcnLiBJbmNsdWRlIG9uZSBzYW1wbGUgbGluaywgbm90IGZpdmUuCgojIyBMaW5rLWluc2VydGlvbiAoYGxpbmstaW5zZXJ0aW9uYCkKCi0gKipHb2FsOioqIEFuIGV4aXN0aW5nIGFydGljbGUgc2hvdWxkIG1lbnRpb24vbGluayB5b3VyIHJlc291cmNlLgotICoqS2V5IGZpZWxkczoqKiBgYXJ0aWNsZV91cmwsIGluc2VydGlvbl9wb2ludCwgcmVwbGFjZW1lbnRfb3JfbmV3LCBhbmNob3JfdGV4dGAKLSAqKlNlcXVlbmNlIHRpbWluZzoqKiBEYXkgMCDihpIgRGF5IDQg4oaSIERheSAxMC4KLSAqKlRpcHM6KiogUXVvdGUgdGhlIGV4YWN0IHNlbnRlbmNlIHlvdXIgbGluayBpbXByb3Zlcy4gT2ZmZXIgdGhlIGVkaXRlZCBzZW50ZW5jZSByZWFkeSB0byBwYXN0ZS4KCiMjIERpZ2l0YWwtUFIgKGBkaWdpdGFsLVBSYCkKCi0gKipHb2FsOioqIFBpdGNoIGEgc3RvcnksIGRhdGEgb3IgZXhwZXJ0IGNvbW1lbnQgdG8gam91cm5hbGlzdHMvY3JlYXRvcnMuCi0gKipLZXkgZmllbGRzOioqIGBvdXRsZXQsIHN0b3J5X2FuZ2xlLCBhc3NldF91cmwsIGRlYWRsaW5lYAotICoqU2VxdWVuY2UgdGltaW5nOioqIERheSAwIOKGkiBEYXkgMyDihpIgRGF5IDcgKHNob3J0IOKAlCBuZXdzIGRlY2F5cykuCi0gKipUaXBzOioqIFB1dCB0aGUgc3RvcnkgaW4gdGhlIHN1YmplY3QgbGluZS4gQXR0YWNoIG5vdGhpbmc7IGxpbmsgdGhlIGFzc2V0LiBSZXNwZWN0IHRoZSBkZWFkbGluZSBvciBkbyBub3QgcGl0Y2guCgojIyBQb2RjYXN0IChgcG9kY2FzdGApCgotICoqR29hbDoqKiBQaXRjaCBhIGd1ZXN0IChvZnRlbiB5b3Vyc2VsZiBvciBhIGNsaWVudCkgdG8gYSBwb2RjYXN0LgotICoqS2V5IGZpZWxkczoqKiBgc2hvd19uYW1lLCBlcGlzb2RlX3JlZmVyZW5jZSwgdG9waWNfaWRlYXMsIGd1ZXN0X2JpbywgYXVkaWVuY2VfZml0YAotICoqU2VxdWVuY2UgdGltaW5nOioqIERheSAwIOKGkiBEYXkgNiDihpIgRGF5IDEzLgotICoqVGlwczoqKiBSZWZlcmVuY2UgYSBzcGVjaWZpYyByZWNlbnQgZXBpc29kZSBhbmQgZXh0ZW5kIGl0cyB0b3BpYy4gT2ZmZXIgMyBjb25jcmV0ZSBlcGlzb2RlIGlkZWFzIGFuZCBhIG9uZS1saW5lIGJpby4KCiMjIERpcmVjdG9yeSAoYGRpcmVjdG9yeWApCgotICoqR29hbDoqKiBTdWJtaXQvbGlzdCBhIHByb2R1Y3Qgb3Igc2l0ZSBpbiBhIGRpcmVjdG9yeS4KLSAqKktleSBmaWVsZHM6KiogYGRpcmVjdG9yeV91cmwsIGxpc3RpbmdfY2F0ZWdvcnksIHN1Ym1pc3Npb25fcmVxdWlyZW1lbnRzYAotICoqU2VxdWVuY2UgdGltaW5nOioqIERheSAwIOKGkiBEYXkgNyBzaW5nbGUgZm9sbG93LXVwLgotICoqVGlwczoqKiBNYW55IGRpcmVjdG9yaWVzIGFyZSBmb3JtLW9ubHkg4oCUIHRyYWNrIHRob3NlIGFzIHRhc2tzLCBub3QgZW1haWxzLiBGb3IgZW1haWwgc3VibWlzc2lvbnMsIGluY2x1ZGUgZXZlcnkgZmllbGQgdGhleSBhc2sgZm9yIGluIHRoZSBmaXJzdCBtZXNzYWdlLgoKIyMgQ2xpZW50LW91dHJlYWNoIChgY2xpZW50LW91dHJlYWNoYCkKCi0gKipHb2FsOioqIFdpbiBjbGllbnRzIGZvciB5b3VyIHNlcnZpY2UuCi0gKipLZXkgZmllbGRzOioqIGBwcm9zcGVjdF9jb21wYW55LCBwYWluX3BvaW50LCByZWxldmFudF9yZXN1bHQsIGNhbGxfbGlua2AKLSAqKlNlcXVlbmNlIHRpbWluZzoqKiBEYXkgMCDihpIgRGF5IDMg4oaSIERheSA3IOKGkiBEYXkgMTIgYnJlYWstdXAuCi0gKipUaXBzOioqIE9uZSBzcGVjaWZpYyBvYnNlcnZhdGlvbiBhYm91dCAqdGhlaXIqIGJ1c2luZXNzIHBlciBlbWFpbC4gT3V0Y29tZSBwaXBlbGluZTogcmVwbGllZCDihpIgY2FsbCBib29rZWQg4oaSIHByb3Bvc2FsIOKGkiB3b24vbG9zdC4KCiMjIFBhcnRuZXJzaGlwIChgcGFydG5lcnNoaXBgKQoKLSAqKkdvYWw6KiogUHJvcG9zZSBhIGNvbGxhYm9yYXRpb24sIGNvLW1hcmtldGluZyBvciBpbnRlZ3JhdGlvbi4KLSAqKktleSBmaWVsZHM6KiogYHBhcnRuZXIsIHByb3Bvc2VkX2NvbGxhYm9yYXRpb24sIG11dHVhbF9iZW5lZml0LCBhdWRpZW5jZV9zaXplYAotICoqU2VxdWVuY2UgdGltaW5nOioqIERheSAwIOKGkiBEYXkgNSDihpIgRGF5IDExLgotICoqVGlwczoqKiBTdGF0ZSB3aGF0IHRoZWlyIGF1ZGllbmNlIGdldHMsIGNvbmNyZXRlbHksIGJlZm9yZSB3aGF0IHlvdSBnZXQuIFNtYWxsIGZpcnN0IHN0ZXAgYmVhdHMgYSBncmFuZCBwcm9wb3NhbC4KCiMjIFNhbGVzIChgc2FsZXNgKQoKLSAqKkdvYWw6KiogRGlyZWN0IHByb2R1Y3Qvc2VydmljZSBvdXRyZWFjaCB0byBwcm9zcGVjdHMuCi0gKipLZXkgZmllbGRzOioqIGBjb21wYW55LCB1c2VfY2FzZSwgdHJpZ2dlcl9ldmVudCwgcHJvb2ZfcG9pbnRgCi0gKipTZXF1ZW5jZSB0aW1pbmc6KiogRGF5IDAg4oaSIERheSAyIOKGkiBEYXkgNSDihpIgRGF5IDkgYnJlYWstdXAuCi0gKipUaXBzOioqIFVzZSBhIHJlYWwgdHJpZ2dlciAoaGlyaW5nLCBsYXVuY2gsIGZ1bmRpbmcsIHRlY2ggY2hhbmdlKS4gU2hvcnQgZW1haWxzOiA1MOKAkzEwMCB3b3Jkcy4gU2VlIHRoZSBwcm92aWRlciB0ZXJtcyB3YXJuaW5nIOKAlCBtYWlsYm94IHByb3ZpZGVycyBvbmx5IGZvciBjb2xkIHNhbGVzIG1haWwuCgojIyBSZWNydWl0aW5nIChgcmVjcnVpdGluZ2ApCgotICoqR29hbDoqKiBSZWFjaCBjYW5kaWRhdGVzIG9yIGhpcmluZyBwYXJ0bmVycy4KLSAqKktleSBmaWVsZHM6KiogYHJvbGUsIGNhbmRpZGF0ZV9iYWNrZ3JvdW5kLCBvcHBvcnR1bml0eV9oaWdobGlnaHQsIGFwcGx5X2xpbmtgCi0gKipTZXF1ZW5jZSB0aW1pbmc6KiogRGF5IDAg4oaSIERheSA0IOKGkiBEYXkgOS4KLSAqKlRpcHM6KiogTmFtZSB3aHkgdGhpcyBwZXJzb24gZml0cyB0aGlzIHJvbGUgc3BlY2lmaWNhbGx5LiBCZSB0cmFuc3BhcmVudCB0aGF0IGl0IGlzIGEgcmVjcnVpdGluZyBlbWFpbCBhbmQgbWFrZSBvcHRpbmcgb3V0IG9uZSBjbGljay4KCiMjIEN1c3RvbSAoYGN1c3RvbWApCgotICoqR29hbDoqKiBBbnl0aGluZyB0aGF0IGRvZXMgbm90IGZpdCB0aGUgb3RoZXIgZWxldmVuLgotICoqS2V5IGZpZWxkczoqKiBgWW91IGRlZmluZSB0aGUgZmllbGRzLmAKLSAqKlNlcXVlbmNlIHRpbWluZzoqKiBZb3UgZGVmaW5lIHRoZSB0aW1pbmcuCi0gKipUaXBzOioqIFN0YXJ0IGZyb20gdGhlIGNsb3Nlc3QgYnVpbHQtaW4gdHlwZSBhbmQgY2xvbmUgaXQg4oCUIHlvdSBpbmhlcml0IHNlbnNpYmxlIGZpZWxkcyBhbmQgYSB0ZW1wbGF0ZSBwYWNrLCB0aGVuIGFkanVzdC4KCiMjIEdlbmVyYWwgcnVsZXMgdGhhdCBhcHBseSB0byBldmVyeSBwbGF5Ym9vawoKLSBWZXJpZnkgdGhlIGZhY3RzIGluIHRoZSBwaXRjaCAodGhlIGJyb2tlbiBsaW5rLCB0aGUgZXBpc29kZSwgdGhlIGFydGljbGUpIG9uIHRoZSBkYXkgeW91IHNlbmQsIG5vdCB0aGUgZGF5IHlvdSBpbXBvcnRlZCB0aGUgbGlzdC4KLSBPbmUgcmVjaXBpZW50IGRvbWFpbiBwZXIgZGF5IGJ5IGRlZmF1bHQgZm9yIGJhY2tsaW5rIGNhbXBhaWduIHR5cGVzLgotIEEgcmVwbHkg4oCUIGFueSByZXBseSDigJQgcGF1c2VzIHRoZSBzZXF1ZW5jZS4gTmV2ZXIgbGV0IGEgZm9sbG93LXVwIGNyb3NzIGEgaHVtYW4gY29udmVyc2F0aW9uLgotIFJlY29yZCB0aGUgb3V0Y29tZSBob25lc3RseSwgaW5jbHVkaW5nICdubycuIENsZWFuIG91dGNvbWUgZGF0YSBpcyB3aGF0IG1ha2VzIHRoZSBuZXh0IGNhbXBhaWduIGJldHRlci4K
+# Playbooks
+
+One playbook per campaign type. Every playbook follows the same infyOutreach flow: create the campaign → import prospects → verify emails → draft from the template pack → work the Review Queue one by one → send with caps/jitter → sequences pause on reply → handle replies in the unified inbox → track the outcome to its pipeline end.
+
+## Broken-link (`broken-link`)
+
+- **Goal:** A page links to a dead URL; you offer your live page as the replacement.
+- **Key fields:** `target_page, broken_url, replacement_page, anchor_text`
+- **Sequence timing:** Day 0 pitch → Day 4 bump → Day 9 final, then stop.
+- **Tips:** Verify the link is actually broken (fetch it) and that your replacement genuinely covers the same topic. One screenshot or the exact dead URL in the first line earns replies.
+
+## Resource-page (`resource-page`)
+
+- **Goal:** Your page belongs on a curated resource/list page.
+- **Key fields:** `target_page, resource_page_url, suggested_section`
+- **Sequence timing:** Day 0 → Day 5 → Day 11.
+- **Tips:** Name the exact section your link fits and why it helps that page's readers. Suggest the anchor text to make saying yes effortless.
+
+## Guest-post (`guest-post`)
+
+- **Goal:** Pitch article ideas to a publication.
+- **Key fields:** `publication, pitch_idea (×3), author_bio, sample_links`
+- **Sequence timing:** Day 0 → Day 6 → Day 12.
+- **Tips:** Lead with 2–3 specific headlines matched to their recent posts, not 'I write about marketing'. Include one sample link, not five.
+
+## Link-insertion (`link-insertion`)
+
+- **Goal:** An existing article should mention/link your resource.
+- **Key fields:** `article_url, insertion_point, replacement_or_new, anchor_text`
+- **Sequence timing:** Day 0 → Day 4 → Day 10.
+- **Tips:** Quote the exact sentence your link improves. Offer the edited sentence ready to paste.
+
+## Digital-PR (`digital-PR`)
+
+- **Goal:** Pitch a story, data or expert comment to journalists/creators.
+- **Key fields:** `outlet, story_angle, asset_url, deadline`
+- **Sequence timing:** Day 0 → Day 3 → Day 7 (short — news decays).
+- **Tips:** Put the story in the subject line. Attach nothing; link the asset. Respect the deadline or do not pitch.
+
+## Podcast (`podcast`)
+
+- **Goal:** Pitch a guest (often yourself or a client) to a podcast.
+- **Key fields:** `show_name, episode_reference, topic_ideas, guest_bio, audience_fit`
+- **Sequence timing:** Day 0 → Day 6 → Day 13.
+- **Tips:** Reference a specific recent episode and extend its topic. Offer 3 concrete episode ideas and a one-line bio.
+
+## Directory (`directory`)
+
+- **Goal:** Submit/list a product or site in a directory.
+- **Key fields:** `directory_url, listing_category, submission_requirements`
+- **Sequence timing:** Day 0 → Day 7 single follow-up.
+- **Tips:** Many directories are form-only — track those as tasks, not emails. For email submissions, include every field they ask for in the first message.
+
+## Client-outreach (`client-outreach`)
+
+- **Goal:** Win clients for your service.
+- **Key fields:** `prospect_company, pain_point, relevant_result, call_link`
+- **Sequence timing:** Day 0 → Day 3 → Day 7 → Day 12 break-up.
+- **Tips:** One specific observation about *their* business per email. Outcome pipeline: replied → call booked → proposal → won/lost.
+
+## Partnership (`partnership`)
+
+- **Goal:** Propose a collaboration, co-marketing or integration.
+- **Key fields:** `partner, proposed_collaboration, mutual_benefit, audience_size`
+- **Sequence timing:** Day 0 → Day 5 → Day 11.
+- **Tips:** State what their audience gets, concretely, before what you get. Small first step beats a grand proposal.
+
+## Sales (`sales`)
+
+- **Goal:** Direct product/service outreach to prospects.
+- **Key fields:** `company, use_case, trigger_event, proof_point`
+- **Sequence timing:** Day 0 → Day 2 → Day 5 → Day 9 break-up.
+- **Tips:** Use a real trigger (hiring, launch, funding, tech change). Short emails: 50–100 words. See the provider terms warning — mailbox providers only for cold sales mail.
+
+## Recruiting (`recruiting`)
+
+- **Goal:** Reach candidates or hiring partners.
+- **Key fields:** `role, candidate_background, opportunity_highlight, apply_link`
+- **Sequence timing:** Day 0 → Day 4 → Day 9.
+- **Tips:** Name why this person fits this role specifically. Be transparent that it is a recruiting email and make opting out one click.
+
+## Custom (`custom`)
+
+- **Goal:** Anything that does not fit the other eleven.
+- **Key fields:** `You define the fields.`
+- **Sequence timing:** You define the timing.
+- **Tips:** Start from the closest built-in type and clone it — you inherit sensible fields and a template pack, then adjust.
+
+## General rules that apply to every playbook
+
+- Verify the facts in the pitch (the broken link, the episode, the article) on the day you send, not the day you imported the list.
+- One recipient domain per day by default for backlink campaign types.
+- A reply — any reply — pauses the sequence. Never let a follow-up cross a human conversation.
+- Record the outcome honestly, including 'no'. Clean outcome data is what makes the next campaign better.

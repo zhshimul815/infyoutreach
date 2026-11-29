@@ -1,1 +1,99 @@
-IyBSRVNUIEFQSSBhbmQgV2ViaG9va3MKCiMjIEF1dGhlbnRpY2F0aW9uCgppbmZ5T3V0cmVhY2gncyBSRVNUIEFQSSB1c2VzICoqQmVhcmVyIEFQSSBrZXlzKiouCgoxLiBDcmVhdGUgYSBrZXkgaW4gKipTZXR0aW5ncyDihpIgQVBJIEtleXMqKi4gS2V5cyBhcmUgc2hvd24gb25jZSDigJQgc3RvcmUgeW91cnMgaW4gYSBwYXNzd29yZCBtYW5hZ2VyIG9yIHlvdXIgYXBwJ3Mgc2VjcmV0IHN0b3JlLgoyLiBTZW5kIGl0IG9uIGV2ZXJ5IHJlcXVlc3Q6CgpgYGBodHRwCkF1dGhvcml6YXRpb246IEJlYXJlciA8eW91ci1hcGkta2V5PgpgYGAKCktleXMgYXJlIHNjb3BlZCB0byB5b3VyIGluc3RhbmNlLCBzdG9yZWQgaGFzaGVkLCBhbmQgY2FuIGJlIHJldm9rZWQgaW5zdGFudGx5IGluIFNldHRpbmdzLiBBIHJldm9rZWQga2V5IHN0b3BzIHdvcmtpbmcgaW1tZWRpYXRlbHkuIE5ldmVyIHB1dCBhIGtleSBpbiBhIFVSTCBvciBjb21taXQgb25lIHRvIHNvdXJjZSBjb250cm9sLgoKQmFzZSBVUkw6IHlvdXIgaW5zdGFuY2UsIGUuZy4gYGh0dHBzOi8veW91ci1kb21haW4vYXBpL3YxLy4uLmAKCiMjIEVuZHBvaW50cwoKIyMjIENvbnRhY3RzCgpgYGBodHRwCkdFVCAgL2FwaS92MS9jb250YWN0cwpQT1NUIC9hcGkvdjEvY29udGFjdHMKYGBgCgotIGBHRVRgIOKAlCBsaXN0IGNvbnRhY3RzLiBRdWVyeSBwYXJhbXM6IGBwcm9qZWN0X2lkYCwgYHNlYXJjaGAsIGBwYWdlYCwgYHBlcl9wYWdlYC4gUmV0dXJucyBjb250YWN0cyB3aXRoIGVtYWlsLCBuYW1lLCB3ZWJzaXRlLCBjdXN0b20gZmllbGRzLCBzdXBwcmVzc2lvbiBzdGF0dXMgYW5kIGxhc3QtY29udGFjdGVkIGRhdGEuCi0gYFBPU1RgIOKAlCBjcmVhdGUgYSBjb250YWN0LiBKU09OIGJvZHk6IGBwcm9qZWN0X2lkYCwgYGVtYWlsYCAocmVxdWlyZWQpLCBgZmlyc3RfbmFtZWAsIGBsYXN0X25hbWVgLCBgd2Vic2l0ZWAsIHBsdXMgYW55IGN1c3RvbSBmaWVsZHMuIER1cGxpY2F0ZXMgcmV0dXJuIHRoZSBleGlzdGluZyBjb250YWN0IHJhdGhlciB0aGFuIGNyZWF0aW5nIGEgc2Vjb25kIHJlY29yZDsgc3VwcHJlc3NlZCBhZGRyZXNzZXMgYXJlIGZsYWdnZWQgaW4gdGhlIHJlc3BvbnNlLgoKRXhhbXBsZToKCmBgYGJhc2gKY3VybCAtWCBQT1NUIGh0dHBzOi8veW91ci1kb21haW4vYXBpL3YxL2NvbnRhY3RzIFwKICAtSCAiQXV0aG9yaXphdGlvbjogQmVhcmVyIDx5b3VyLWFwaS1rZXk+IiBcCiAgLUggIkNvbnRlbnQtVHlwZTogYXBwbGljYXRpb24vanNvbiIgXAogIC1kICd7InByb2plY3RfaWQiOiJwcm9qXzEyMyIsImVtYWlsIjoiZWRpdG9yQGV4YW1wbGUuY29tIiwiZmlyc3RfbmFtZSI6IkFsZXgiLCJ3ZWJzaXRlIjoiaHR0cHM6Ly9leGFtcGxlLmNvbSJ9JwpgYGAKCiMjIyBDYW1wYWlnbnMKCmBgYGh0dHAKR0VUICAvYXBpL3YxL2NhbXBhaWducwpQT1NUIC9hcGkvdjEvY2FtcGFpZ25zCmBgYAoKLSBgR0VUYCDigJQgbGlzdCBjYW1wYWlnbnMuIFF1ZXJ5IHBhcmFtczogYHByb2plY3RfaWRgLCBgc3RhdHVzYCwgYHBhZ2VgLCBgcGVyX3BhZ2VgLgotIGBQT1NUYCDigJQgY3JlYXRlIGEgY2FtcGFpZ24gKGRyYWZ0KS4gSlNPTiBib2R5OiBgcHJvamVjdF9pZGAsIGB0eXBlYCAob25lIG9mIHRoZSAxMiBjYW1wYWlnbiB0eXBlcyDigJQgc2VlIGBkb2NzL3BsYXlib29rcy5tZGApLCBgbmFtZWAsIGFuZCB0ZW1wbGF0ZS9zZXF1ZW5jZSBzZXR0aW5ncy4gQ2FtcGFpZ25zIGNyZWF0ZWQgdmlhIHRoZSBBUEkgc3RhcnQgYXMgZHJhZnRzOyBzZW5kaW5nIHN0aWxsIGdvZXMgdGhyb3VnaCB0aGUgcXVldWUsIGNhcHMgYW5kIOKAlCB1bmxlc3MgeW91IGV4cGxpY2l0bHkgZGlzYWJsZSBpdCBwZXIgY2FtcGFpZ24g4oCUIHRoZSBSZXZpZXcgUXVldWUuCgojIyMgUHJvc3BlY3RzCgpgYGBodHRwClBPU1QgL2FwaS92MS9wcm9zcGVjdHMKYGBgCgpBZGQgYSBwcm9zcGVjdCB0byBhbiBleGlzdGluZyBjYW1wYWlnbi4gSlNPTiBib2R5OiBgY2FtcGFpZ25faWRgLCBgZW1haWxgLCBhbmQgdGhlIGNhbXBhaWduLXR5cGUgZmllbGRzIChlLmcuIGB0YXJnZXRfcGFnZWAsIGBicm9rZW5fdXJsYCwgYHJlcGxhY2VtZW50X3BhZ2VgIGZvciBicm9rZW4tbGluaykuIFRoZSBkdXBsaWNhdGUtb3V0cmVhY2ggZ3VhcmQgYW5kIHN1cHByZXNzaW9uIGNoZWNrcyBydW4gb24gQVBJLWNyZWF0ZWQgcHJvc3BlY3RzIGV4YWN0bHkgYXMgdGhleSBkbyBvbiBDU1YgaW1wb3J0cy4KCiMjIyBSZXBvcnRzCgpgYGBodHRwCkdFVCAvYXBpL3YxL3JlcG9ydHMvOnByb2plY3RJZApgYGAKClJldHVybnMgdGhlIHByb2plY3QgcmVwb3J0IGFzIEpTT046IHNlbmRzLCBkZWxpdmVyaWVzLCBib3VuY2VzLCByZXBsaWVzIGJ5IGNsYXNzaWZpY2F0aW9uLCBsaW5rcyB3b24sIGxpbmtzIGxpdmUsIGxpbmtzIGxvc3QsIGZvciB0aGUgcmVxdWVzdGVkIGRhdGUgcmFuZ2UgKGBmcm9tYCwgYHRvYCBxdWVyeSBwYXJhbXMpLiBUaGUgc2FtZSBkYXRhIHBvd2VycyB0aGUgd2hpdGUtbGFiZWwgUERGL0NTViByZXBvcnRzIGFuZCBzaGFyZSBsaW5rcyBpbiB0aGUgVUkuCgojIyBFcnJvcnMKClN0YW5kYXJkIEhUVFAgc3RhdHVzIGNvZGVzOiBgNDAwYCBpbnZhbGlkIGlucHV0LCBgNDAxYCBtaXNzaW5nL2ludmFsaWQga2V5LCBgNDAzYCBrZXkgbGFja3MgYWNjZXNzLCBgNDA0YCBub3QgZm91bmQsIGA0MDlgIGR1cGxpY2F0ZS9zdXBwcmVzc2VkIGNvbmZsaWN0LCBgNDI5YCByYXRlIGxpbWl0ZWQsIGA1MDBgIHNlcnZlciBlcnJvci4gRXJyb3IgYm9kaWVzIGFyZSBKU09OOiBgeyJlcnJvciI6IHsiY29kZSI6ICIuLi4iLCAibWVzc2FnZSI6ICIuLi4ifX1gLgoKIyMgT3V0Z29pbmcgd2ViaG9va3MKClJlZ2lzdGVyIHdlYmhvb2sgVVJMcyBpbiAqKlNldHRpbmdzIOKGkiBXZWJob29rcyoqLCBwZXIgZXZlbnQgdHlwZS4gaW5meU91dHJlYWNoIFBPU1RzIGEgSlNPTiBwYXlsb2FkIHRvIHlvdXIgVVJMIHdoZW4gdGhlIGV2ZW50IGhhcHBlbnM6Cgp8IEV2ZW50IHwgRmlyZXMgd2hlbiB8CnwtLS18LS0tfAp8IGByZXBseS5yZWNlaXZlZGAgfCBBIHJlcGx5IGxhbmRzIGluIHRoZSB1bmlmaWVkIGluYm94IChwYXlsb2FkIGluY2x1ZGVzIGl0cyBjbGFzc2lmaWNhdGlvbikgfAp8IGBlbWFpbC5ib3VuY2VkYCB8IEEgaGFyZCBvciBzb2Z0IGJvdW5jZSBpcyByZWNvcmRlZCB8CnwgYGxpbmsud29uYCB8IEEgbGluayBpcyB2ZXJpZmllZCBsaXZlIGZvciB0aGUgZmlyc3QgdGltZSB8CnwgYGxpbmsubG9zdGAgfCBMaW5rIG1vbml0b3JpbmcgZmluZHMgYSBwcmV2aW91c2x5IGxpdmUgbGluayByZW1vdmVkIG9yIGNoYW5nZWQgfAp8IGBjYW1wYWlnbi5maW5pc2hlZGAgfCBBIGNhbXBhaWduJ3MgcXVldWUgZHJhaW5zIGFuZCBpdHMgZmluYWwgc3RlcCBjb21wbGV0ZXMgfAoKUGF5bG9hZCBzaGFwZToKCmBgYGpzb24KewogICJldmVudCI6ICJsaW5rLndvbiIsCiAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMS0yOVQxMDoxNTowMFoiLAogICJkYXRhIjogeyAicHJvamVjdF9pZCI6ICJwcm9qXzEyMyIsICJjb250YWN0X2lkIjogImN0XzQ1NiIsICJ1cmwiOiAiaHR0cHM6Ly9leGFtcGxlLmNvbS9wb3N0IiwgInRhcmdldF91cmwiOiAiaHR0cHM6Ly95b3Vyc2l0ZS5jb20vZ3VpZGUiIH0KfQpgYGAKCiMjIyBWZXJpZnlpbmcgc2lnbmF0dXJlcwoKRXZlcnkgd2ViaG9vayByZXF1ZXN0IGNhcnJpZXMgYW4gSE1BQy1TSEEyNTYgc2lnbmF0dXJlIG9mIHRoZSByYXcgcmVxdWVzdCBib2R5LCBrZXllZCB3aXRoIHlvdXIgd2ViaG9vayBzZWNyZXQgKHNob3duIHdoZW4geW91IGNyZWF0ZSB0aGUgd2ViaG9vayksIGluIHRoZSBoZWFkZXI6CgpgYGBodHRwClgtSW5meU91dHJlYWNoLVNpZ25hdHVyZTogc2hhMjU2PTxoZXgtZGlnZXN0PgpgYGAKClZlcmlmeSBpdCBiZWZvcmUgdHJ1c3RpbmcgYSBwYXlsb2FkOiBjb21wdXRlIEhNQUMtU0hBMjU2IG92ZXIgdGhlICoqcmF3KiogYm9keSB3aXRoIHlvdXIgc2VjcmV0LCBjb21wYXJlIGluIGNvbnN0YW50IHRpbWUsIGFuZCByZWplY3QgbWlzbWF0Y2hlcy4gRmFpbGVkIGRlbGl2ZXJpZXMgcmV0cnkgd2l0aCBiYWNrb2ZmOyBhIFVSTCB0aGF0IGtlZXBzIGZhaWxpbmcgaXMgZGlzYWJsZWQgYW5kIGZsYWdnZWQgaW4gU2V0dGluZ3MuCg==
+# REST API and Webhooks
+
+## Authentication
+
+infyOutreach's REST API uses **Bearer API keys**.
+
+1. Create a key in **Settings → API Keys**. Keys are shown once — store yours in a password manager or your app's secret store.
+2. Send it on every request:
+
+```http
+Authorization: Bearer <your-api-key>
+```
+
+Keys are scoped to your instance, stored hashed, and can be revoked instantly in Settings. A revoked key stops working immediately. Never put a key in a URL or commit one to source control.
+
+Base URL: your instance, e.g. `https://your-domain/api/v1/...`
+
+## Endpoints
+
+### Contacts
+
+```http
+GET  /api/v1/contacts
+POST /api/v1/contacts
+```
+
+- `GET` — list contacts. Query params: `project_id`, `search`, `page`, `per_page`. Returns contacts with email, name, website, custom fields, suppression status and last-contacted data.
+- `POST` — create a contact. JSON body: `project_id`, `email` (required), `first_name`, `last_name`, `website`, plus any custom fields. Duplicates return the existing contact rather than creating a second record; suppressed addresses are flagged in the response.
+
+Example:
+
+```bash
+curl -X POST https://your-domain/api/v1/contacts \
+  -H "Authorization: Bearer <your-api-key>" \
+  -H "Content-Type: application/json" \
+  -d '{"project_id":"proj_123","email":"editor@example.com","first_name":"Alex","website":"https://example.com"}'
+```
+
+### Campaigns
+
+```http
+GET  /api/v1/campaigns
+POST /api/v1/campaigns
+```
+
+- `GET` — list campaigns. Query params: `project_id`, `status`, `page`, `per_page`.
+- `POST` — create a campaign (draft). JSON body: `project_id`, `type` (one of the 12 campaign types — see `docs/playbooks.md`), `name`, and template/sequence settings. Campaigns created via the API start as drafts; sending still goes through the queue, caps and — unless you explicitly disable it per campaign — the Review Queue.
+
+### Prospects
+
+```http
+POST /api/v1/prospects
+```
+
+Add a prospect to an existing campaign. JSON body: `campaign_id`, `email`, and the campaign-type fields (e.g. `target_page`, `broken_url`, `replacement_page` for broken-link). The duplicate-outreach guard and suppression checks run on API-created prospects exactly as they do on CSV imports.
+
+### Reports
+
+```http
+GET /api/v1/reports/:projectId
+```
+
+Returns the project report as JSON: sends, deliveries, bounces, replies by classification, links won, links live, links lost, for the requested date range (`from`, `to` query params). The same data powers the white-label PDF/CSV reports and share links in the UI.
+
+## Errors
+
+Standard HTTP status codes: `400` invalid input, `401` missing/invalid key, `403` key lacks access, `404` not found, `409` duplicate/suppressed conflict, `429` rate limited, `500` server error. Error bodies are JSON: `{"error": {"code": "...", "message": "..."}}`.
+
+## Outgoing webhooks
+
+Register webhook URLs in **Settings → Webhooks**, per event type. infyOutreach POSTs a JSON payload to your URL when the event happens:
+
+| Event | Fires when |
+|---|---|
+| `reply.received` | A reply lands in the unified inbox (payload includes its classification) |
+| `email.bounced` | A hard or soft bounce is recorded |
+| `link.won` | A link is verified live for the first time |
+| `link.lost` | Link monitoring finds a previously live link removed or changed |
+| `campaign.finished` | A campaign's queue drains and its final step completes |
+
+Payload shape:
+
+```json
+{
+  "event": "link.won",
+  "created_at": "2026-11-29T10:15:00Z",
+  "data": { "project_id": "proj_123", "contact_id": "ct_456", "url": "https://example.com/post", "target_url": "https://yoursite.com/guide" }
+}
+```
+
+### Verifying signatures
+
+Every webhook request carries an HMAC-SHA256 signature of the raw request body, keyed with your webhook secret (shown when you create the webhook), in the header:
+
+```http
+X-InfyOutreach-Signature: sha256=<hex-digest>
+```
+
+Verify it before trusting a payload: compute HMAC-SHA256 over the **raw** body with your secret, compare in constant time, and reject mismatches. Failed deliveries retry with backoff; a URL that keeps failing is disabled and flagged in Settings.

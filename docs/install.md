@@ -1,1 +1,113 @@
-IyBJbnN0YWxsaW5nIGluZnlPdXRyZWFjaAoKaW5meU91dHJlYWNoIHJ1bnMgZW50aXJlbHkgb24geW91ciBvd24gQ2xvdWRmbGFyZSBhY2NvdW50OiBvbmUgV29ya2VyLCBvbmUgRDEgZGF0YWJhc2UsIG9uZSBSMiBidWNrZXQsIGZpdmUgUXVldWVzLCBDcm9uIFRyaWdnZXJzLCBLViBhbmQgRHVyYWJsZSBPYmplY3RzLiBObyBWUFMsIG5vIERvY2tlci4KCiMjIFByZXJlcXVpc2l0ZXMKCi0gQSBDbG91ZGZsYXJlIGFjY291bnQgKGZyZWUgdGllciB3b3JrcyDigJQgc2VlICJXb3JrZXJzIFBhaWQiIGJlbG93KS4KLSBOb2RlLmpzIDIyIGFuZCBucG0uCi0gQSBkb21haW4gb24gQ2xvdWRmbGFyZSBpZiB5b3Ugd2FudCBhIGN1c3RvbSBkb21haW4gYW5kIHlvdXIgb3duIHRyYWNraW5nIGxpbmtzIChvcHRpb25hbDsgdGhlIGB3b3JrZXJzLmRldmAgVVJMIHdvcmtzKS4KCiMjIDEuIEluc3RhbGwgZGVwZW5kZW5jaWVzCgpgYGBiYXNoCm5wbSBpbnN0YWxsCmBgYAoKIyMgMi4gQ3JlYXRlIHRoZSBDbG91ZGZsYXJlIHJlc291cmNlcwoKVGhlIG5hbWVzIGJlbG93IG11c3QgbWF0Y2ggYHdyYW5nbGVyLnRvbWxgLiBDcmVhdGUgdGhlbSBleGFjdGx5IGFzIHNob3duOgoKYGBgYmFzaApucHggd3JhbmdsZXIgZDEgY3JlYXRlIGluZnlvdXRyZWFjaC1kYgpucHggd3JhbmdsZXIgcjIgYnVja2V0IGNyZWF0ZSBpbmZ5b3V0cmVhY2gtZmlsZXMKbnB4IHdyYW5nbGVyIHF1ZXVlcyBjcmVhdGUgaW5meW91dHJlYWNoLXNlbmQKbnB4IHdyYW5nbGVyIHF1ZXVlcyBjcmVhdGUgaW5meW91dHJlYWNoLWZvbGxvd3VwCm5weCB3cmFuZ2xlciBxdWV1ZXMgY3JlYXRlIGluZnlvdXRyZWFjaC1saW5rcwpucHggd3JhbmdsZXIgcXVldWVzIGNyZWF0ZSBpbmZ5b3V0cmVhY2gtaW5ib3gKbnB4IHdyYW5nbGVyIHF1ZXVlcyBjcmVhdGUgaW5meW91dHJlYWNoLWRscQpgYGAKCldoYXQgZWFjaCBvbmUgaXMgZm9yOgoKfCBSZXNvdXJjZSB8IFB1cnBvc2UgfAp8LS0tfC0tLXwKfCBgaW5meW91dHJlYWNoLWRiYCAoRDEpIHwgUHJvamVjdHMsIGNvbnRhY3RzLCBjYW1wYWlnbnMsIG1lc3NhZ2VzLCBsaW5rcywgcmVwb3J0cyBtZXRhZGF0YSB8CnwgYGluZnlvdXRyZWFjaC1maWxlc2AgKFIyKSB8IENTViBpbXBvcnRzL2V4cG9ydHMsIGF0dGFjaG1lbnRzLCBnZW5lcmF0ZWQgUERGL0NTViByZXBvcnRzIHwKfCBgaW5meW91dHJlYWNoLXNlbmRgIHwgT3V0Ym91bmQgc2VuZCBqb2JzIHwKfCBgaW5meW91dHJlYWNoLWZvbGxvd3VwYCB8IFNjaGVkdWxlZCBzZXF1ZW5jZSBmb2xsb3ctdXBzIHwKfCBgaW5meW91dHJlYWNoLWxpbmtzYCB8IExpbmsgdmVyaWZpY2F0aW9uIGFuZCBtb25pdG9yaW5nIGNoZWNrcyB8CnwgYGluZnlvdXRyZWFjaC1pbmJveGAgfCBJbmJveCBwb2xsaW5nIGFuZCByZXBseSBpbmdlc3Rpb24gam9icyB8CnwgYGluZnlvdXRyZWFjaC1kbHFgIHwgRGVhZC1sZXR0ZXIgcXVldWUg4oCUIGZhaWxlZCBqb2JzIGxhbmQgaGVyZSBhbmQgYXBwZWFyIGluIHRoZSBkZWxpdmVyeSByZXBvcnQgfAoKIyMgMy4gV2lyZSB1cCBgd3JhbmdsZXIudG9tbGAKCmB3cmFuZ2xlciBkMSBjcmVhdGVgIHByaW50cyBhIGBkYXRhYmFzZV9pZGAuIFBhc3RlIGl0IGludG8gdGhlIGBbW2QxX2RhdGFiYXNlc11dYCBibG9jayBpbiBgd3JhbmdsZXIudG9tbGA6CgpgYGB0b21sCltbZDFfZGF0YWJhc2VzXV0KYmluZGluZyA9ICJEQiIKZGF0YWJhc2VfbmFtZSA9ICJpbmZ5b3V0cmVhY2gtZGIiCmRhdGFiYXNlX2lkID0gIjxwYXN0ZSB0aGUgaWQgd3JhbmdsZXIgcHJpbnRlZD4iCmBgYAoKQ2hlY2sgdGhlIHF1ZXVlLCBSMiwgS1YgYW5kIER1cmFibGUgT2JqZWN0IGJpbmRpbmdzIGluIGB3cmFuZ2xlci50b21sYCBwb2ludCBhdCB0aGUgcmVzb3VyY2VzIHlvdSBqdXN0IGNyZWF0ZWQuIERvIG5vdCByZW5hbWUgcmVzb3VyY2VzIGluIG9uZSBwbGFjZSBvbmx5IOKAlCBgd3JhbmdsZXIudG9tbGAsIHRoaXMgZ3VpZGUgYW5kIHRoZSBkYXNoYm9hcmQgbWV0ZXJzIGFsbCB1c2UgdGhlIHNhbWUgbmFtZXMuCgojIyA0LiBTZXQgdGhlIHNlY3JldHMKClR3byBzZWNyZXRzIGFyZSByZXF1aXJlZC4gTmVpdGhlciBpcyBldmVyIHN0b3JlZCBpbiBEMSBvciBzaG93biBpbiB0aGUgVUkuCgpgYGBiYXNoCm5weCB3cmFuZ2xlciBzZWNyZXQgcHV0IEFQUF9TRUNSRVQKbnB4IHdyYW5nbGVyIHNlY3JldCBwdXQgU0VUVVBfVE9LRU4KYGBgCgotIGBBUFBfU0VDUkVUYCDigJQgYSBsb25nIHJhbmRvbSBzdHJpbmcgKDMyKyBjaGFyYWN0ZXJzOyBlLmcuIGBvcGVuc3NsIHJhbmQgLWhleCAzMmApLiBJdCBrZXlzIHRoZSBBRVMtR0NNIGVuY3J5cHRpb24gdGhhdCBwcm90ZWN0cyBzdG9yZWQgcHJvdmlkZXIgY3JlZGVudGlhbHMgYW5kIEFQSSBrZXlzLiAqKklmIHlvdSBsb3NlIG9yIHJvdGF0ZSBpdCwgc3RvcmVkIGNyZWRlbnRpYWxzIGNhbm5vdCBiZSBkZWNyeXB0ZWQqKiDigJQga2VlcCBhIGNvcHkgaW4geW91ciBwYXNzd29yZCBtYW5hZ2VyLgotIGBTRVRVUF9UT0tFTmAg4oCUIGEgb25lLXRpbWUgYm9vdHN0cmFwIHRva2VuIG9mIHlvdXIgY2hvb3NpbmcuIFlvdSB0eXBlIGl0IG9uIHRoZSBmaXJzdC1ydW4gc2NyZWVuIHRvIHByb3ZlIHRoaXMgaW5zdGFuY2UgaXMgeW91cnMuIEFmdGVyIHNldHVwIGNvbXBsZXRlcywgY2hhbmdlIG9yIGRlbGV0ZSBpdDogYG5weCB3cmFuZ2xlciBzZWNyZXQgcHV0IFNFVFVQX1RPS0VOYCBhZ2FpbiB3aXRoIGEgbmV3IHZhbHVlLCBhbmQgdGhlIG9sZCBvbmUgc3RvcHMgd29ya2luZy4KClByb3ZpZGVyIGNyZWRlbnRpYWxzIChHbWFpbC9PdXRsb29rIE9BdXRoIHRva2VucywgU01UUCBwYXNzd29yZHMsIEFQSSBrZXlzKSBhcmUgYWRkZWQgbGF0ZXIgdGhyb3VnaCBTZXR0aW5ncyDigJQgbmV2ZXIgYXMgV3JhbmdsZXIgc2VjcmV0cyBhbmQgbmV2ZXIgaW4gYHdyYW5nbGVyLnRvbWxgLgoKIyMgNS4gQXBwbHkgbWlncmF0aW9ucyBhbmQgZGVwbG95CgpgYGBiYXNoCm5weCB3cmFuZ2xlciBkMSBtaWdyYXRpb25zIGFwcGx5IGluZnlvdXRyZWFjaC1kYiAtLXJlbW90ZQpucG0gcnVuIGRlcGxveQpgYGAKCiMjIDYuIEZpcnN0IHJ1biDigJQgdGhlIHNldHVwIHRva2VuCgoxLiBPcGVuIHlvdXIgV29ya2VyIFVSTCAocHJpbnRlZCBieSB0aGUgZGVwbG95LCBvciB5b3VyIGN1c3RvbSBkb21haW4pLgoyLiBUaGUgZmlyc3QtcnVuIHNjcmVlbiBhc2tzIGZvciB5b3VyIGBTRVRVUF9UT0tFTmAuIEVudGVyIHRoZSBleGFjdCB2YWx1ZSBmcm9tIHN0ZXAgNC4KMy4gQ3JlYXRlIHRoZSBvd25lciBhY2NvdW50IChlbWFpbCArIHBhc3N3b3JkLCB0aGVuIGVuYWJsZSBUT1RQIDJGQSBpbiBTZXR0aW5ncykuCjQuIE5hbWUgeW91ciBpbnN0YW5jZSwgY3JlYXRlIHlvdXIgZmlyc3QgcHJvamVjdC4KNS4gQ29ubmVjdCB5b3VyIGZpcnN0IG1haWxib3gvcHJvdmlkZXIg4oCUIGZvbGxvdyB0aGUgbWF0Y2hpbmcgZ3VpZGUgaW4gYGRvY3MvcHJvdmlkZXJzL2AuIFRoZSB3aXphcmQgcnVucyB0aGUgU1BGL0RLSU0vRE1BUkMgY2hlY2tlciBmb3IgeW91ciBzZW5kaW5nIGRvbWFpbi4KNi4gU2VuZCB0aGUgd2l6YXJkJ3MgdGVzdCBlbWFpbCBhbmQgY29uZmlybSBpdCBhcnJpdmVzIGJlZm9yZSBpbXBvcnRpbmcgYW55IGxlYWRzLgoKSWYgdGhlIHNldHVwIHNjcmVlbiBkb2VzIG5vdCBhcHBlYXIsIHRoZSBpbnN0YW5jZSB3YXMgYWxyZWFkeSBpbml0aWFsaXNlZCDigJQgc2lnbiBpbiBpbnN0ZWFkLCBvciBjaGVjayB0aGF0IGBTRVRVUF9UT0tFTmAgd2FzIHNldCBvbiB0aGUgc2FtZSBXb3JrZXIvZW52aXJvbm1lbnQgeW91IGRlcGxveWVkLgoKIyMgNy4gTG9jYWwgZGV2ZWxvcG1lbnQKCmBgYGJhc2gKbnBtIGluc3RhbGwKbnBtIHJ1biBkZXYKYGBgCgpGb3IgbG9jYWwgc2VjcmV0cywgY29weSB0aGUgZXhhbXBsZSBlbnYvd3JhbmdsZXIgdmFycyBmaWxlIGlmIG9uZSBpcyBwcmVzZW50IGluIHRoZSByZXBvIHJvb3QgYW5kIGZpbGwgaW4gbG9jYWwtb25seSB2YWx1ZXMuIExvY2FsIEQxL1IyL1F1ZXVlcyBhcmUgZW11bGF0ZWQgYnkgV3JhbmdsZXI7IGRhdGEgY3JlYXRlZCBsb2NhbGx5IGRvZXMgbm90IHRvdWNoIHlvdXIgcHJvZHVjdGlvbiBkYXRhYmFzZS4KCiMjIFdvcmtlcnMgUGFpZCDigJQgd2hlbiBpcyBpdCB3b3J0aCBpdD8KClRoZSBmcmVlIHRpZXIgaXMgZ2VudWluZWx5IGVub3VnaCB0byBzdGFydDogV29ya2VycyBmcmVlIGFsbG93cyAxMDBrIHJlcXVlc3RzL2RheSwgRDEgZnJlZSA1TSByb3dzIHJlYWQgLyAxMDBrIHdyaXR0ZW4gcGVyIGRheSwgUXVldWVzIGZyZWUgfjEwayBvcGVyYXRpb25zL2RheS4gQSBzb2xvIHVzZXIgc2VuZGluZyB+NTAgZW1haWxzL2RheSB3aXRoIGZvbGxvdy11cHMsIGluYm94IHBvbGxpbmcgYW5kIGxpbmsgY2hlY2tzIHVzZXMgYSBzbWFsbCBmcmFjdGlvbi4KCk1vdmUgdG8gKipXb3JrZXJzIFBhaWQgKCQ1L21vKSoqIHdoZW4gYW55IG9mIHRoZXNlIGJlY29tZSB0cnVlOgoKLSBZb3Ugc2VuZCBzZXZlcmFsIGh1bmRyZWQgZW1haWxzIGEgZGF5IGFjcm9zcyBtYW55IG1haWxib3hlcyBhbmQgcXVldWUgb3BlcmF0aW9ucyBhcHByb2FjaCB0aGUgZnJlZSBjZWlsaW5nLgotIFRoZSBkYXNoYm9hcmQncyBmcmVlLXRpZXIgbWV0ZXJzIHdhcm4gY29uc2lzdGVudGx5IChub3QganVzdCBvbiBvbmUgaW1wb3J0IGRheSkuCi0gWW91IG5lZWQgdGhlIGhpZ2hlciBEdXJhYmxlIE9iamVjdCAvIENyb24gaGVhZHJvb20gZm9yIGxhcmdlIGxpbmstbW9uaXRvcmluZyBzd2VlcHMuCgpUaGUgZGFzaGJvYXJkIG1ldGVycyB3YXJuICpiZWZvcmUqIGEgbGltaXQgaXMgaGl0LiBVcGdyYWRpbmcgY2hhbmdlcyBubyBjb2RlIOKAlCBpdCBpcyBhbiBhY2NvdW50LWxldmVsIHBsYW4gY2hhbmdlIGluIENsb3VkZmxhcmUuCgojIyBOZXh0IHN0ZXBzCgotIGBkb2NzL2RlbGl2ZXJhYmlsaXR5Lm1kYCDigJQgc2V0IHVwIFNQRi9ES0lNL0RNQVJDIGFuZCBhIHJhbXAtdXAgbGFkZGVyICoqYmVmb3JlKiogeW91ciBmaXJzdCBjYW1wYWlnbi4KLSBgZG9jcy9wcm92aWRlcnMvYCDigJQgY29ubmVjdCBlYWNoIHByb3ZpZGVyIGNvcnJlY3RseS4KLSBgZG9jcy9wbGF5Ym9va3MubWRgIOKAlCBwaWNrIGEgY2FtcGFpZ24gdHlwZSBhbmQgZm9sbG93IGl0cyBwbGF5Ym9vay4K
+# Installing infyOutreach
+
+infyOutreach runs entirely on your own Cloudflare account: one Worker, one D1 database, one R2 bucket, five Queues, Cron Triggers, KV and Durable Objects. No VPS, no Docker.
+
+## Prerequisites
+
+- A Cloudflare account (free tier works — see "Workers Paid" below).
+- Node.js 22 and npm.
+- A domain on Cloudflare if you want a custom domain and your own tracking links (optional; the `workers.dev` URL works).
+
+## 1. Install dependencies
+
+```bash
+npm install
+```
+
+## 2. Create the Cloudflare resources
+
+The names below must match `wrangler.toml`. Create them exactly as shown:
+
+```bash
+npx wrangler d1 create infyoutreach-db
+npx wrangler r2 bucket create infyoutreach-files
+npx wrangler queues create infyoutreach-send
+npx wrangler queues create infyoutreach-followup
+npx wrangler queues create infyoutreach-links
+npx wrangler queues create infyoutreach-inbox
+npx wrangler queues create infyoutreach-dlq
+```
+
+What each one is for:
+
+| Resource | Purpose |
+|---|---|
+| `infyoutreach-db` (D1) | Projects, contacts, campaigns, messages, links, reports metadata |
+| `infyoutreach-files` (R2) | CSV imports/exports, attachments, generated PDF/CSV reports |
+| `infyoutreach-send` | Outbound send jobs |
+| `infyoutreach-followup` | Scheduled sequence follow-ups |
+| `infyoutreach-links` | Link verification and monitoring checks |
+| `infyoutreach-inbox` | Inbox polling and reply ingestion jobs |
+| `infyoutreach-dlq` | Dead-letter queue — failed jobs land here and appear in the delivery report |
+
+## 3. Wire up `wrangler.toml`
+
+`wrangler d1 create` prints a `database_id`. Paste it into the `[[d1_databases]]` block in `wrangler.toml`:
+
+```toml
+[[d1_databases]]
+binding = "DB"
+database_name = "infyoutreach-db"
+database_id = "<paste the id wrangler printed>"
+```
+
+Check the queue, R2, KV and Durable Object bindings in `wrangler.toml` point at the resources you just created. Do not rename resources in one place only — `wrangler.toml`, this guide and the dashboard meters all use the same names.
+
+## 4. Set the secrets
+
+Two secrets are required. Neither is ever stored in D1 or shown in the UI.
+
+```bash
+npx wrangler secret put APP_SECRET
+npx wrangler secret put SETUP_TOKEN
+```
+
+- `APP_SECRET` — a long random string (32+ characters; e.g. `openssl rand -hex 32`). It keys the AES-GCM encryption that protects stored provider credentials and API keys. **If you lose or rotate it, stored credentials cannot be decrypted** — keep a copy in your password manager.
+- `SETUP_TOKEN` — a one-time bootstrap token of your choosing. You type it on the first-run screen to prove this instance is yours. After setup completes, change or delete it: `npx wrangler secret put SETUP_TOKEN` again with a new value, and the old one stops working.
+
+Provider credentials (Gmail/Outlook OAuth tokens, SMTP passwords, API keys) are added later through Settings — never as Wrangler secrets and never in `wrangler.toml`.
+
+## 5. Apply migrations and deploy
+
+```bash
+npx wrangler d1 migrations apply infyoutreach-db --remote
+npm run deploy
+```
+
+## 6. First run — the setup token
+
+1. Open your Worker URL (printed by the deploy, or your custom domain).
+2. The first-run screen asks for your `SETUP_TOKEN`. Enter the exact value from step 4.
+3. Create the owner account (email + password, then enable TOTP 2FA in Settings).
+4. Name your instance, create your first project.
+5. Connect your first mailbox/provider — follow the matching guide in `docs/providers/`. The wizard runs the SPF/DKIM/DMARC checker for your sending domain.
+6. Send the wizard's test email and confirm it arrives before importing any leads.
+
+If the setup screen does not appear, the instance was already initialised — sign in instead, or check that `SETUP_TOKEN` was set on the same Worker/environment you deployed.
+
+## 7. Local development
+
+```bash
+npm install
+npm run dev
+```
+
+For local secrets, copy the example env/wrangler vars file if one is present in the repo root and fill in local-only values. Local D1/R2/Queues are emulated by Wrangler; data created locally does not touch your production database.
+
+## Workers Paid — when is it worth it?
+
+The free tier is genuinely enough to start: Workers free allows 100k requests/day, D1 free 5M rows read / 100k written per day, Queues free ~10k operations/day. A solo user sending ~50 emails/day with follow-ups, inbox polling and link checks uses a small fraction.
+
+Move to **Workers Paid ($5/mo)** when any of these become true:
+
+- You send several hundred emails a day across many mailboxes and queue operations approach the free ceiling.
+- The dashboard's free-tier meters warn consistently (not just on one import day).
+- You need the higher Durable Object / Cron headroom for large link-monitoring sweeps.
+
+The dashboard meters warn *before* a limit is hit. Upgrading changes no code — it is an account-level plan change in Cloudflare.
+
+## Next steps
+
+- `docs/deliverability.md` — set up SPF/DKIM/DMARC and a ramp-up ladder **before** your first campaign.
+- `docs/providers/` — connect each provider correctly.
+- `docs/playbooks.md` — pick a campaign type and follow its playbook.
