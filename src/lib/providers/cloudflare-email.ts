@@ -1,1 +1,37 @@
-aW1wb3J0IHR5cGUgeyBBZGFwdGVyQ29udGV4dCwgT3V0Ym91bmRNZXNzYWdlLCBTZW5kZXJBZGFwdGVyIH0gZnJvbSAiLi90eXBlcyI7CmltcG9ydCB7IG1pbWVNZXNzYWdlIH0gZnJvbSAiLi90eXBlcyI7CgovKioKICogQ2xvdWRmbGFyZSBFbWFpbCBTZW5kaW5nIGFkYXB0ZXIg4oCUIHVzZXMgdGhlIFdvcmtlcidzIGBzZW5kX2VtYWlsYCBiaW5kaW5nLgogKiBUaGUgYmluZGluZyBpcyBjb21tZW50ZWQgb3V0IGluIHdyYW5nbGVyLnRvbWwgYnkgZGVmYXVsdCAoaXQgcmVxdWlyZXMKICogV29ya2VycyBQYWlkICsgRW1haWwgU2VuZGluZyBlbmFibGVkKTsgc2VlIGRvY3MvcHJvdmlkZXJzL2Nsb3VkZmxhcmUtZW1haWwubWQuCiAqIENyZWRlbnRpYWxzOiB7fSDigJQgdGhlIHNlbmRlciBpZGVudGl0eSBjb21lcyBmcm9tIHRoZSBtYWlsYm94IGFkZHJlc3MuCiAqLwpleHBvcnQgY29uc3QgY2xvdWRmbGFyZUFkYXB0ZXI6IFNlbmRlckFkYXB0ZXIgPSB7CiAga2luZDogImNsb3VkZmxhcmUiLAogIGxhYmVsOiAiQ2xvdWRmbGFyZSBFbWFpbCBTZW5kaW5nIiwKICBmYW1pbHk6ICJhcGkiLAogIGNhcGFiaWxpdGllczogeyB3ZWJob29rczogZmFsc2UsIHJlcGx5UG9sbGluZzogZmFsc2UsIGFwaTogdHJ1ZSwgc210cDogZmFsc2UsIHRlcm1zV2FybmluZzogZmFsc2UgfSwKICBhc3luYyBzZW5kKGN0eDogQWRhcHRlckNvbnRleHQsIG1zZzogT3V0Ym91bmRNZXNzYWdlKSB7CiAgICBjb25zdCBiaW5kaW5nID0gY3R4LnNlbmRFbWFpbEJpbmRpbmcgYXMKICAgICAgfCB7IHNlbmQ6IChtOiB1bmtub3duKSA9PiBQcm9taXNlPHsgbWVzc2FnZUlkOiBzdHJpbmcgfT4gfQogICAgICB8IHVuZGVmaW5lZDsKICAgIGlmICghYmluZGluZykgewogICAgICB0aHJvdyBuZXcgRXJyb3IoCiAgICAgICAgIkNsb3VkZmxhcmUgRW1haWwgU2VuZGluZyBiaW5kaW5nIGlzIG5vdCBjb25maWd1cmVkLiBVbmNvbW1lbnQgW1tzZW5kX2VtYWlsXV0gaW4gd3JhbmdsZXIudG9tbCBhbmQgcmVkZXBsb3kgKHJlcXVpcmVzIFdvcmtlcnMgUGFpZCkuIiwKICAgICAgKTsKICAgIH0KICAgIC8vIGBjbG91ZGZsYXJlOmVtYWlsYCBFbWFpbE1lc3NhZ2UgY2FycmllcyB0aGUgcmF3IE1JTUUgbWVzc2FnZS4KICAgIGNvbnN0IHsgRW1haWxNZXNzYWdlIH0gPSAoYXdhaXQgaW1wb3J0KC8qIHdlYnBhY2tJZ25vcmU6IHRydWUgKi8gImNsb3VkZmxhcmU6ZW1haWwiKSkgYXMgewogICAgICBFbWFpbE1lc3NhZ2U6IG5ldyAoZnJvbTogc3RyaW5nLCB0bzogc3RyaW5nLCByYXc6IHN0cmluZykgPT4gdW5rbm93bjsKICAgIH07CiAgICBjb25zdCBtZXNzYWdlID0gbmV3IEVtYWlsTWVzc2FnZShtc2cuZnJvbSwgbXNnLnRvLCBtaW1lTWVzc2FnZShtc2cpKTsKICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IGJpbmRpbmcuc2VuZChtZXNzYWdlKTsKICAgIHJldHVybiB7IHByb3ZpZGVyTWVzc2FnZUlkOiByZXN1bHQubWVzc2FnZUlkID8/ICIiIH07CiAgfSwKICBhc3luYyB0ZXN0Q29ubmVjdGlvbihjdHg6IEFkYXB0ZXJDb250ZXh0KSB7CiAgICByZXR1cm4gY3R4LnNlbmRFbWFpbEJpbmRpbmcKICAgICAgPyB7IG9rOiB0cnVlLCBkZXRhaWw6ICJzZW5kX2VtYWlsIGJpbmRpbmcgaXMgcHJlc2VudC4iIH0KICAgICAgOiB7IG9rOiBmYWxzZSwgZGV0YWlsOiAic2VuZF9lbWFpbCBiaW5kaW5nIG1pc3Npbmcg4oCUIHVuY29tbWVudCBbW3NlbmRfZW1haWxdXSBpbiB3cmFuZ2xlci50b21sIGFuZCByZWRlcGxveS4iIH07CiAgfSwKfTsK
+import type { AdapterContext, OutboundMessage, SenderAdapter } from "./types";
+import { mimeMessage } from "./types";
+
+/**
+ * Cloudflare Email Sending adapter — uses the Worker's `send_email` binding.
+ * The binding is commented out in wrangler.toml by default (it requires
+ * Workers Paid + Email Sending enabled); see docs/providers/cloudflare-email.md.
+ * Credentials: {} — the sender identity comes from the mailbox address.
+ */
+export const cloudflareAdapter: SenderAdapter = {
+  kind: "cloudflare",
+  label: "Cloudflare Email Sending",
+  family: "api",
+  capabilities: { webhooks: false, replyPolling: false, api: true, smtp: false, termsWarning: false },
+  async send(ctx: AdapterContext, msg: OutboundMessage) {
+    const binding = ctx.sendEmailBinding as
+      | { send: (m: unknown) => Promise<{ messageId: string }> }
+      | undefined;
+    if (!binding) {
+      throw new Error(
+        "Cloudflare Email Sending binding is not configured. Uncomment [[send_email]] in wrangler.toml and redeploy (requires Workers Paid).",
+      );
+    }
+    // `cloudflare:email` EmailMessage carries the raw MIME message.
+    const { EmailMessage } = (await import(/* webpackIgnore: true */ "cloudflare:email")) as {
+      EmailMessage: new (from: string, to: string, raw: string) => unknown;
+    };
+    const message = new EmailMessage(msg.from, msg.to, mimeMessage(msg));
+    const result = await binding.send(message);
+    return { providerMessageId: result.messageId ?? "" };
+  },
+  async testConnection(ctx: AdapterContext) {
+    return ctx.sendEmailBinding
+      ? { ok: true, detail: "send_email binding is present." }
+      : { ok: false, detail: "send_email binding missing — uncomment [[send_email]] in wrangler.toml and redeploy." };
+  },
+};
