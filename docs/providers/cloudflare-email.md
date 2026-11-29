@@ -1,1 +1,40 @@
-IyBDbG91ZGZsYXJlIEVtYWlsIFNlbmRpbmcKClNlbmRzIHRocm91Z2ggQ2xvdWRmbGFyZSdzIGBzZW5kX2VtYWlsYCBiaW5kaW5nLCBuYXRpdmUgdG8gdGhlIHNhbWUgYWNjb3VudCBpbmZ5T3V0cmVhY2ggYWxyZWFkeSBydW5zIG9uLiBObyBleHRlcm5hbCBBUEkga2V5IGlzIG5lZWRlZC4KCiMjIEdldCBzZXQgdXAKCjEuIE1ha2Ugc3VyZSB0aGUgZG9tYWluIHlvdSB3aWxsIHNlbmQgZnJvbSBpcyBvbiB0aGUgc2FtZSBDbG91ZGZsYXJlIGFjY291bnQgYW5kIGhhcyAqKkNsb3VkZmxhcmUgRW1haWwgUm91dGluZyAvIEVtYWlsIFNlbmRpbmcqKiBlbmFibGVkIGZvciBpdCBpbiB0aGUgQ2xvdWRmbGFyZSBkYXNoYm9hcmQuCjIuIENvbmZpcm0gYHdyYW5nbGVyLnRvbWxgIGNvbnRhaW5zIHRoZSBzZW5kIGJpbmRpbmc6CgpgYGB0b21sCltbc2VuZF9lbWFpbF1dCm5hbWUgPSAiRU1BSUwiCmBgYAoKKElmIHlvdXIgZ2VuZXJhdGVkIGB3cmFuZ2xlci50b21sYCBuYW1lcyB0aGUgYmluZGluZyBkaWZmZXJlbnRseSwgbWF0Y2ggdGhlIG5hbWUgc2hvd24gaW4gU2V0dGluZ3Mg4oaSIFByb3ZpZGVycyDihpIgQ2xvdWRmbGFyZSBFbWFpbCBpbiB5b3VyIGRlcGxveW1lbnQuKQoKIyMgRW50ZXIgaXQgaW4gaW5meU91dHJlYWNoCgpTZXR0aW5ncyDihpIgUHJvdmlkZXJzIOKGkiBDbG91ZGZsYXJlIEVtYWlsOiBwaWNrIHRoZSBiaW5kaW5nLCBzZXQgdGhlIGZyb20tbmFtZSBhbmQgZnJvbS1hZGRyZXNzIG9uIHlvdXIgZW5hYmxlZCBkb21haW4sIHRoZW4gKipUZXN0IGNvbm5lY3Rpb24qKiAoc2VuZHMgYSB0ZXN0IGVtYWlsKS4gVGhlcmUgaXMgbm8ga2V5IHRvIHBhc3RlIOKAlCBhdXRob3Jpc2F0aW9uIGlzIHRoZSBiaW5kaW5nIGl0c2VsZi4KCiMjIEROUzogU1BGLCBES0lNLCBETUFSQwoKU2V0IHRoZXNlIEROUyByZWNvcmRzIG9uIHRoZSAqKnNlbmRpbmcgZG9tYWluKiogKHVzZSBhIHNlY29uZGFyeSBkb21haW4gZm9yIGNvbGQgb3V0cmVhY2gg4oCUIHNlZSBgZG9jcy9kZWxpdmVyYWJpbGl0eS5tZGAg4oCUIG5ldmVyIHlvdXIgbWFpbiBkb21haW4pOgoKLSAqKlNQRioqIOKAlCBvbmUgVFhUIHJlY29yZCBhdCB0aGUgcm9vdDogYHY9c3BmMSBpbmNsdWRlOjxwcm92aWRlci1pbmNsdWRlPiAtYWxsYC4gQSBkb21haW4gbWF5IGhhdmUgb25seSBvbmUgU1BGIHJlY29yZDsgbWVyZ2UgaW5jbHVkZXMsIGRvIG5vdCBhZGQgYSBzZWNvbmQuCi0gKipES0lNKiog4oCUIGFkZCB0aGUgQ05BTUUvVFhUIHJlY29yZHMgdGhlIHByb3ZpZGVyIHNob3dzIHlvdSwgdGhlbiB2ZXJpZnkgaW4gdGhlIHByb3ZpZGVyIGRhc2hib2FyZCAqYW5kKiBpbiBpbmZ5T3V0cmVhY2gncyBETlMgY2hlY2tlciBiZWZvcmUgc2VuZGluZy4KLSAqKkRNQVJDKiog4oCUIFRYVCByZWNvcmQgYXQgYF9kbWFyY2A6IHN0YXJ0IHdpdGggYHY9RE1BUkMxOyBwPW5vbmU7IHJ1YT1tYWlsdG86ZG1hcmNAeW91cmRvbWFpbi5jb21gLCB3YXRjaCB0aGUgcmVwb3J0cyBmb3IgMeKAkzIgd2Vla3MsIHRoZW4gbW92ZSB0byBgcD1xdWFyYW50aW5lYCBhbmQgZmluYWxseSBgcD1yZWplY3RgLgoKU2VuZCBhIHRlc3QgZW1haWwgdG8geW91cnNlbGYgYW5kIGNvbmZpcm0gU1BGLCBES0lNIGFuZCBETUFSQyBhbGwgc2hvdyBgcGFzc2AgaW4gdGhlIG1lc3NhZ2UgaGVhZGVycyBiZWZvcmUgbGF1bmNoaW5nIGFueSBjYW1wYWlnbi4KCkNsb3VkZmxhcmUncyBlbWFpbCBzZXR1cCBhZGRzL21hbmFnZXMgdGhlIHJlcXVpcmVkIHJlY29yZHMgZm9yIGl0cyBzZW5kaW5nIHNlcnZpY2Ugd2hlbiB5b3UgZW5hYmxlIGl0IG9uIHRoZSBkb21haW4g4oCUIGNoZWNrIHRoZSBkb21haW4ncyBETlMgdGFiLCBjb25maXJtIHRoZSBTUEYvREtJTSByZWNvcmRzIENsb3VkZmxhcmUgY3JlYXRlZCBhcmUgcHJlc2VudCAoZG8gbm90IGFkZCBhIHNlY29uZCBTUEYgcmVjb3JkKSwgYW5kIGFkZCB0aGUgRE1BUkMgcmVjb3JkIGFib3ZlIGlmIG9uZSBpcyBub3QgYWxyZWFkeSB0aGVyZS4KCiMjIFdlYmhvb2tzIC8gZXZlbnRzCgpUaGVyZSBpcyBubyBleHRlcm5hbCB3ZWJob29rIHRvIHJlZ2lzdGVyOiBzZW5kcyBoYXBwZW4gaW5zaWRlIHlvdXIgV29ya2VyIHZpYSB0aGUgYmluZGluZywgYW5kIGRlbGl2ZXJ5IG91dGNvbWVzIGFyZSByZWNvcmRlZCBieSBpbmZ5T3V0cmVhY2gncyBvd24gc2VuZGluZyBwaXBlbGluZS4gUmVwbGllcyBhcmUgaGFuZGxlZCBieSByb3V0aW5nIHJlcGxpZXMgdG8gYSBtYWlsYm94IHlvdSBwb2xsIChjb25uZWN0IHRoYXQgbWFpbGJveCB2aWEgR21haWwvT3V0bG9vay9TTVRQLUlNQVAgc28gcmVwbGllcyBsYW5kIGluIHRoZSB1bmlmaWVkIGluYm94KS4gVGhlIGdlbmVyaWMgd2ViaG9vayBwYXR0ZXJuIGZvciBwcm92aWRlcnMgdGhhdCBuZWVkIG9uZSBpcyBgaHR0cHM6Ly95b3VyLWRvbWFpbi9hcGkvd2ViaG9va3MvY2xvdWRmbGFyZS1lbWFpbGAuCgojIyBOb3RlcwoKLSBSZXNwZWN0IENsb3VkZmxhcmUncyBlbWFpbC1zZW5kaW5nIHRlcm1zIGFuZCBsaW1pdHMgZm9yIHlvdXIgcGxhbiwgYW5kIHRoZSBzYW1lIGRlbGl2ZXJhYmlsaXR5IHJ1bGVzIGFzIGV2ZXJ5IG90aGVyIHByb3ZpZGVyOiBzZWNvbmRhcnkgZG9tYWluLCByYW1wLXVwLCBjYXBzLiBTZWUgYGRvY3MvZGVsaXZlcmFiaWxpdHkubWRgLgotIENsb3VkZmxhcmUgRW1haWwgU2VuZGluZyBpcyBhIGdvb2QgZml0IGZvciBsb3ctdm9sdW1lLCBvcHRlZC1pbiBhbmQgZm9sbG93LXVwIG1haWwgZnJvbSB5b3VyIG93biBkb21haW4uIEZvciBjb2xkIG91dHJlYWNoIGF0IGFueSB2b2x1bWUsIGEgd2FybWVkIG1haWxib3ggcHJvdmlkZXIgaXMgc3RpbGwgdGhlIHNhZmVyIGRlZmF1bHQuCg==
+# Cloudflare Email Sending
+
+Sends through Cloudflare's `send_email` binding, native to the same account infyOutreach already runs on. No external API key is needed.
+
+## Get set up
+
+1. Make sure the domain you will send from is on the same Cloudflare account and has **Cloudflare Email Routing / Email Sending** enabled for it in the Cloudflare dashboard.
+2. Confirm `wrangler.toml` contains the send binding:
+
+```toml
+[[send_email]]
+name = "EMAIL"
+```
+
+(If your generated `wrangler.toml` names the binding differently, match the name shown in Settings → Providers → Cloudflare Email in your deployment.)
+
+## Enter it in infyOutreach
+
+Settings → Providers → Cloudflare Email: pick the binding, set the from-name and from-address on your enabled domain, then **Test connection** (sends a test email). There is no key to paste — authorisation is the binding itself.
+
+## DNS: SPF, DKIM, DMARC
+
+Set these DNS records on the **sending domain** (use a secondary domain for cold outreach — see `docs/deliverability.md` — never your main domain):
+
+- **SPF** — one TXT record at the root: `v=spf1 include:<provider-include> -all`. A domain may have only one SPF record; merge includes, do not add a second.
+- **DKIM** — add the CNAME/TXT records the provider shows you, then verify in the provider dashboard *and* in infyOutreach's DNS checker before sending.
+- **DMARC** — TXT record at `_dmarc`: start with `v=DMARC1; p=none; rua=mailto:dmarc@yourdomain.com`, watch the reports for 1–2 weeks, then move to `p=quarantine` and finally `p=reject`.
+
+Send a test email to yourself and confirm SPF, DKIM and DMARC all show `pass` in the message headers before launching any campaign.
+
+Cloudflare's email setup adds/manages the required records for its sending service when you enable it on the domain — check the domain's DNS tab, confirm the SPF/DKIM records Cloudflare created are present (do not add a second SPF record), and add the DMARC record above if one is not already there.
+
+## Webhooks / events
+
+There is no external webhook to register: sends happen inside your Worker via the binding, and delivery outcomes are recorded by infyOutreach's own sending pipeline. Replies are handled by routing replies to a mailbox you poll (connect that mailbox via Gmail/Outlook/SMTP-IMAP so replies land in the unified inbox). The generic webhook pattern for providers that need one is `https://your-domain/api/webhooks/cloudflare-email`.
+
+## Notes
+
+- Respect Cloudflare's email-sending terms and limits for your plan, and the same deliverability rules as every other provider: secondary domain, ramp-up, caps. See `docs/deliverability.md`.
+- Cloudflare Email Sending is a good fit for low-volume, opted-in and follow-up mail from your own domain. For cold outreach at any volume, a warmed mailbox provider is still the safer default.
