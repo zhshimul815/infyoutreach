@@ -1,1 +1,203 @@
-IyBpbmZ5T3V0cmVhY2gKCioqRnJlZSwgb3Blbi1zb3VyY2UsIHNlbGYtaG9zdGVkIGNvbGQgb3V0cmVhY2gg4oCUIHdpdGggYmFja2xpbmsgb3V0cmVhY2ggYXMgYSBmaXJzdC1jbGFzcyB2ZXJ0aWNhbC4qKgoKaW5meU91dHJlYWNoIGlzIHRoZSBzZWxmLWhvc3RlZCBhbHRlcm5hdGl2ZSB0byBQaXRjaGJveCwgQnV6elN0cmVhbSwgSW5zdGFudGx5IGFuZCBTbWFydGxlYWQuIFlvdSBkZXBsb3kgaXQgb25jZSB0byB5b3VyIG93biBDbG91ZGZsYXJlIGFjY291bnQsIGNvbm5lY3QgeW91ciBvd24gbWFpbGJveGVzIGFuZCBlbWFpbCBwcm92aWRlcnMsIGFuZCBydW4gb3V0cmVhY2ggd2l0aG91dCBwYXlpbmcgYSBwZXItc2VhdCBzdWJzY3JpcHRpb24gb3IgaGFuZGluZyB5b3VyIGxlYWQgbGlzdHMgdG8gYSBTYWFTLgoKLSAqKkxpY2Vuc2U6KiogTUlUIOKAlCBmcmVlIGZvcmV2ZXIsIG5vIHByaWNpbmcgdGllcnMsIG5vIGZlYXR1cmUgZ2F0ZXMuCi0gKipIb3N0aW5nOioqIFlvdXIgQ2xvdWRmbGFyZSBhY2NvdW50LiBObyBWUFMsIG5vIERvY2tlciwgbm8gYWx3YXlzLW9uIHNlcnZlciB0byBiYWJ5c2l0LgotICoqRGF0YToqKiBZb3VyIGxlYWRzLCBjcmVkZW50aWFscywgY29udmVyc2F0aW9ucyBhbmQgcmVwb3J0cyBsaXZlIGluIHlvdXIgRDEgZGF0YWJhc2UgYW5kIFIyIGJ1Y2tldC4gTm9ib2R5IGVsc2Uncy4KLSAqKk5vIHRlbGVtZXRyeS4gTm8gcGhvbmUtaG9tZS4qKiBpbmZ5T3V0cmVhY2ggbWFrZXMgbm8gZXh0ZXJuYWwgY2FsbHMgZXhjZXB0IHRvIHRoZSBlbWFpbCBwcm92aWRlcnMgYW5kIGVucmljaG1lbnQgQVBJcyAqeW91KiBjb25maWd1cmUuIFRoZXJlIGlzIG5vIGFuYWx5dGljcyBiZWFjb24sIG5vIHVzYWdlIHJlcG9ydGluZywgYW5kIG5vIHVwZGF0ZSBjaGVjayB0aGF0IHNlbmRzIHlvdXIgZGF0YSBhbnl3aGVyZS4gWW91IGNhbiB2ZXJpZnkgdGhpcyBpbiB0aGUgc291cmNlLgoKPiAqKkEgbm90ZSBvbiB0aGUgbmFtZToqKiBgaW5meU91dHJlYWNoYCBmb2xsb3dzIHRoZSBpbmZ5U2l0ZSBicmFuZCBwYXR0ZXJuIChsb3dlcmNhc2UgImluZnkiICsgYSBjYXBpdGFsaXNlZCB3b3JkKS4gVGhlIGRpc3BsYXkgbmFtZSBpcyBhIHNpbmdsZSBjb25maWcgdmFsdWUgaW4gdGhlIGNvZGViYXNlIOKAlCBpZiB5b3UgZm9yayBpdCBhbmQgd2FudCB0byByZWJyYW5kLCBjaGFuZ2UgdGhhdCBvbmUgdmFsdWUgYW5kIHRoZSBVSSwgZW1haWxzIGFuZCByZXBvcnRzIGZvbGxvdy4KCi0tLQoKIyMgV2hvIGl0IGlzIGZvcgoKLSBTb2xvIGJsb2dnZXJzIGFuZCBpbmRpZSBzaXRlIG93bmVycyBkb2luZyBicm9rZW4tbGluaywgcmVzb3VyY2UtcGFnZSBhbmQgZ3Vlc3QtcG9zdCBvdXRyZWFjaC4KLSBGcmVlbGFuY2UgU0VPcyBhbmQgc21hbGwgYWdlbmNpZXMgd2hvIG5lZWQgY2xpZW50LXJlYWR5IHJlcG9ydHMgd2l0aG91dCBhICQyMTAvbW8gUGl0Y2hib3ggc2VhdC4KLSBGcmVlbGFuY2VycyBhbmQgc21hbGwgc3R1ZGlvcyBkb2luZyBjb2xkIG91dHJlYWNoIGZvciBjbGllbnQgYWNxdWlzaXRpb24uCi0gQW55b25lIHdobyByZWZ1c2VzIHRvIGhhbmQgbGVhZCBsaXN0cyBhbmQgbWFpbGJveCBjcmVkZW50aWFscyB0byBhIHRoaXJkLXBhcnR5IFNhYVMuCgojIyBGZWF0dXJlcwoKIyMjIFByb2plY3RzIGFuZCBDUk0KCi0gKipQcm9qZWN0cyoqIOKAlCBvcmdhbmlzZSB3b3JrIHBlciBzaXRlIG9yIGNsaWVudCwgZWFjaCB3aXRoIGl0cyBvd24gY29udGFjdHMsIGNhbXBhaWducywgbGlua3MgYW5kIHJlcG9ydHMuCi0gKipDb250YWN0cyAvIENSTSoqIOKAlCBmdWxsIGNvbnRhY3QgaGlzdG9yeSBwZXIgcGVyc29uOiBldmVyeSBlbWFpbCBzZW50LCByZXBseSByZWNlaXZlZCwgY2FtcGFpZ24gdGhleSB3ZXJlIGluLCBhbmQgb3V0Y29tZS4KLSAqKkNTViBpbXBvcnQgd2l6YXJkKiog4oCUIG1hcCBjb2x1bW5zLCBwcmV2aWV3IHJvd3MsIGZpeCBlcnJvcnMgYmVmb3JlIGFueXRoaW5nIGlzIHNhdmVkLiBCdWlsdCBmb3IgZXhwb3J0cyBmcm9tIEFocmVmcywgU2VtcnVzaCwgSHVudGVyLCBBcG9sbG8gYW5kIHNwcmVhZHNoZWV0cy4KLSAqKkRlZHVwZSoqIOKAlCBkdXBsaWNhdGVzIGFyZSBkZXRlY3RlZCBvbiBpbXBvcnQgKGJ5IGVtYWlsLCBhbmQgYnkgZW1haWwgKyBkb21haW4pIGFuZCBtZXJnZWQsIG5vdCBzaWxlbnRseSBkb3VibGVkLgotICoqU3VwcHJlc3Npb24gbGlzdHMqKiDigJQgZ2xvYmFsIGFuZCBwZXItcHJvamVjdCBzdXBwcmVzc2lvbi4gU3VwcHJlc3NlZCBhZGRyZXNzZXMgYXJlIG5ldmVyIGVtYWlsZWQsIGV2ZW4gaWYgcmUtaW1wb3J0ZWQuCi0gKipEdXBsaWNhdGUtb3V0cmVhY2ggZ3VhcmQqKiDigJQgaW5meU91dHJlYWNoIHdhcm5zIHlvdSBiZWZvcmUgeW91IHBpdGNoIGEgY29udGFjdCBvciBkb21haW4gdGhhdCB3YXMgYWxyZWFkeSBjb250YWN0ZWQgaW4gYW5vdGhlciBjYW1wYWlnbiwgc28gdHdvIGNhbXBhaWducyBuZXZlciBoaXQgdGhlIHNhbWUgcGVyc29uIHR3aWNlIGJ5IGFjY2lkZW50LgotICoqQnVpbHQtaW4gZW1haWwgdmVyaWZpY2F0aW9uKiog4oCUIHN5bnRheCwgTVggYW5kIFNNVFAtbGV2ZWwgY2hlY2tzIGJlZm9yZSB5b3Ugc2VuZCwgc28gZGVhZCBhZGRyZXNzZXMgYXJlIGNhdWdodCBiZWZvcmUgdGhleSBodXJ0IHlvdXIgYm91bmNlIHJhdGUuCgojIyMgQ2FtcGFpZ25zCgotICoqQ2FtcGFpZ24gYnVpbGRlciB3aXRoIDEyIGNhbXBhaWduIHR5cGVzOioqIGJyb2tlbi1saW5rLCByZXNvdXJjZS1wYWdlLCBndWVzdC1wb3N0LCBsaW5rLWluc2VydGlvbiwgZGlnaXRhbC1QUiwgcG9kY2FzdCwgZGlyZWN0b3J5LCBjbGllbnQtb3V0cmVhY2gsIHBhcnRuZXJzaGlwLCBzYWxlcywgcmVjcnVpdGluZywgYW5kIGN1c3RvbS4gRWFjaCB0eXBlIGNhcnJpZXMgdGhlIGZpZWxkcyB0aGF0IG1hdHRlciBmb3IgaXQgKHRhcmdldCBwYWdlLCBicm9rZW4gVVJMLCByZXBsYWNlbWVudCBwYWdlLCBhbmNob3IgdGV4dCwgcGl0Y2ggaWRlYSwgYW5kIHNvIG9uKS4gU2VlIGBkb2NzL3BsYXlib29rcy5tZGAuCi0gKipCdWlsdC1pbiB0ZW1wbGF0ZSBwYWNrcyoqIOKAlCBhIHN0YXJ0aW5nIHRlbXBsYXRlIHNldCBmb3IgZXZlcnkgY2FtcGFpZ24gdHlwZS4gUGxhaW4sIGVkaXRhYmxlLCBubyBoeXBlIGNvcHkuCi0gKipWYXJpYWJsZXMqKiDigJQgYHt7Zmlyc3RfbmFtZX19YCwgYHt7d2Vic2l0ZX19YCwgYHt7dGFyZ2V0X3BhZ2V9fWAgYW5kIGFueSBjdXN0b20gZmllbGQgZnJvbSB5b3VyIGltcG9ydCwgd2l0aCBmYWxsYmFja3MgZm9yIG1pc3NpbmcgdmFsdWVzLgotICoqU3BpbnRheCoqIOKAlCBge0hpfEhlbGxvfEhleX1gIHN0eWxlIHZhcmlhdGlvbiwgcmVzb2x2ZWQgcGVyIHJlY2lwaWVudC4KLSAqKkEvQiB2YXJpYW50cyoqIOKAlCBzcGxpdCBhIHN0ZXAgYWNyb3NzIHR3byBzdWJqZWN0L2JvZHkgdmFyaWFudHMgYW5kIGNvbXBhcmUgcmVwbHkgcmF0ZXMuCi0gKipPbmUtYnktb25lIFJldmlldyBRdWV1ZSoqIOKAlCB0aGUgZGVmYXVsdCB3b3JrZmxvdy4gVGVtcGxhdGVzIGRyYWZ0IGV2ZXJ5IGVtYWlsOyBhIGh1bWFuIGFwcHJvdmVzLCBlZGl0cyBvciBza2lwcyBlYWNoIG9uZSwgdGhlbiBzZW5kcyBzZWxlY3RlZCwgb25lLWJ5LW9uZSwgb3IgYWxsLiBUaGlzIGlzIGhvdyBjYXJlZnVsIG91dHJlYWNoIGFjdHVhbGx5IHdvcmtzLCBhbmQgaXQgaXMgdGhlIHdvcmtmbG93IGluZnlPdXRyZWFjaCBpcyBidWlsdCBhcm91bmQuCi0gKipNdWx0aS1zdGVwIHNlcXVlbmNlcyoqIOKAlCBmb2xsb3ctdXBzIHNlbmQgaW4gdGhlIHNhbWUgdGhyZWFkLCBvbiB5b3VyIHNjaGVkdWxlLCBhbmQgKipwYXVzZSBhdXRvbWF0aWNhbGx5IHdoZW4gYSBsZWFkIHJlcGxpZXMqKiwgYm91bmNlcywgb3IgdW5zdWJzY3JpYmVzLgoKIyMjIFNlbmRpbmcgZW5naW5lIGFuZCBzYWZldHkgcmFpbHMKClNlbmRpbmcgaXMgcXVldWUtYmFzZWQgb25seSDigJQgbm8gZW1haWwgaXMgZXZlciBzZW50IGluc2lkZSBhIHdlYiByZXF1ZXN0LiBFdmVyeSBzZW5kIGdvZXMgdGhyb3VnaCB0aGUgcXVldWUgY29uc3VtZXIsIHdoaWNoIGVuZm9yY2VzOgoKLSAqKlBlci1tYWlsYm94IGNhcHMqKiDigJQgZGFpbHkgYW5kIGhvdXJseSBsaW1pdHMgcGVyIG1haWxib3guCi0gKipQZXItZG9tYWluIGNhcCoqIOKAlCBhIGRhaWx5IGxpbWl0IHBlciByZWNpcGllbnQgZG9tYWluIChkZWZhdWx0IDEvZGF5IGZvciBiYWNrbGluayBjYW1wYWlnbnMpLCBzbyB5b3UgbmV2ZXIgYmxhc3Qgb25lIHNpdGUuCi0gKipTZW5kaW5nIHdpbmRvd3MgYW5kIHRpbWV6b25lKiog4oCUIHNlbmQgb25seSBpbnNpZGUgdGhlIGhvdXJzIHlvdSBzZXQuCi0gKipSYW5kb21pc2VkIGppdHRlcioqIOKAlCBzZW5kcyBhcmUgc3BhY2VkIHdpdGggbmF0dXJhbCB2YXJpYXRpb24sIG5vdCBtYWNoaW5lLWd1biB0aW1pbmcuCi0gKipSYW1wLXVwIHNjaGVkdWxlcyoqIOKAlCBuZXcgbWFpbGJveGVzIHN0YXJ0IGxvdyBhbmQgY2xpbWIgb24gYSBsYWRkZXIgeW91IGNvbnRyb2wgKHNlZSBIb25lc3QgTGltaXRzIGJlbG93KS4KLSAqKk1haWxib3ggcm90YXRpb24qKiDigJQgc3ByZWFkIGEgY2FtcGFpZ24gYWNyb3NzIG11bHRpcGxlIG1haWxib3hlcy4KLSAqKklkZW1wb3RlbmN5Kiog4oCUIGV2ZXJ5IHNlbmQgam9iIGNhcnJpZXMgYSBkZXRlcm1pbmlzdGljIGtleSAoY2FtcGFpZ24gw5cgbGVhZCDDlyBzdGVwKTsgYSByZXRyaWVkIGpvYiBjYW4gbmV2ZXIgZG91YmxlLXNlbmQuCi0gKipEZWFkLWxldHRlciBxdWV1ZSoqIOKAlCBoYXJkIGZhaWx1cmVzIGxhbmQgaW4gYGluZnlvdXRyZWFjaC1kbHFgIGFuZCBzdXJmYWNlIGluIHRoZSBkZWxpdmVyeSByZXBvcnQgaW5zdGVhZCBvZiBkaXNhcHBlYXJpbmcuCgojIyMgRGVsaXZlcnkgcmVwb3J0IGFuZCBkZWFkIGxlYWRzCgotIFBlci1jYW1wYWlnbiBkZWxpdmVyeSByZXBvcnQ6IHNlbnQsIGRlbGl2ZXJlZCwgYm91bmNlZCAoaGFyZC9zb2Z0KSwgY29tcGxhaW5lZCwgdW5zdWJzY3JpYmVkLCBmYWlsZWQuCi0gKipEZWFkLWxlYWQgd29ya2Zsb3cqKiDigJQgZm9yIGV2ZXJ5IGJvdW5jZWQgb3IgZmFpbGVkIGxlYWQ6IGVkaXQgdGhlIGFkZHJlc3MgYW5kIHJldHJ5LCByZXBsYWNlIHRoZSBjb250YWN0LCBvciBkcm9wIHRoZSBsZWFkLiBOb3RoaW5nIGlzIHNpbGVudGx5IGxvc3QuCgojIyMgVW5pZmllZCBpbmJveAoKLSBFdmVyeSByZXBseSBmcm9tIGV2ZXJ5IG1haWxib3ggYW5kIHByb3ZpZGVyIGluIG9uZSBpbmJveC4KLSAqKlJ1bGUtYmFzZWQgcmVwbHkgY2xhc3NpZmljYXRpb24qKiDigJQgaW50ZXJlc3RlZCwgbm90IGludGVyZXN0ZWQsIG91dCBvZiBvZmZpY2UsIHVuc3Vic2NyaWJlLCBib3VuY2UsIGF1dG8tcmVwbHkgYW5kIG5lZWRzLXJldmlldywgdXNpbmcgdHJhbnNwYXJlbnQgcnVsZXMgeW91IGNhbiBpbnNwZWN0IGFuZCBhZGp1c3QuIE5vIGJsYWNrLWJveCBBSSBsYWJlbCB5b3UgY2Fubm90IGF1ZGl0LgotIFJlcGx5aW5nIHBhdXNlcyB0aGF0IGxlYWQncyBzZXF1ZW5jZSBhdXRvbWF0aWNhbGx5LiBTbm9vemUsIGFzc2lnbiBhbmQgbWFyayBvdXRjb21lcyBmcm9tIHRoZSBpbmJveC4KCiMjIyBCYWNrbGluayBwaXBlbGluZQoKLSBPdXRjb21lIHBpcGVsaW5lIGJ1aWx0IGZvciBsaW5rIGJ1aWxkaW5nOiByZXBsaWVkIOKGkiBhZ3JlZWQg4oaSIHB1Ymxpc2hlZCDihpIgKipsaW5rIHZlcmlmaWVkIGxpdmUqKi4KLSAqKkF1dG9tYXRpYyBsaW5rIHZlcmlmaWNhdGlvbioqIOKAlCB3aGVuIGEgbGVhZCBzYXlzIHRoZSBsaW5rIGlzIHVwLCBpbmZ5T3V0cmVhY2ggZmV0Y2hlcyB0aGUgcGFnZSBhbmQgY2hlY2tzIHRoZSBsaW5rLCB0YXJnZXQgVVJMIGFuZCBhbmNob3IgYWN0dWFsbHkgZXhpc3QuCi0gKipMaW5rIG1vbml0b3JpbmcqKiDigJQgbGl2ZSBsaW5rcyBhcmUgcmUtY2hlY2tlZCBvbiBhIHNjaGVkdWxlLiBJZiBhIGxpbmsgaXMgcmVtb3ZlZCBvciBjaGFuZ2VkLCB5b3UgZ2V0IGEgYGxpbmsubG9zdGAgZXZlbnQgYW5kIGEgbm90aWZpY2F0aW9uLgoKIyMjIFJlcG9ydHMsIEFQSSBhbmQgaW50ZWdyYXRpb25zCgotICoqV2hpdGUtbGFiZWwgY2xpZW50IHJlcG9ydHMqKiDigJQgUERGIGFuZCBDU1YgcmVwb3J0cyAoc2VudCwgcmVwbGllcywgbGlua3Mgd29uLCBsaXZlIGxpbmtzLCBhbmNob3JzKSB3aXRoIHlvdXIgbmFtZS9sb2dvLCBwbHVzICoqc2hhcmUgbGlua3MqKiBzbyBhIGNsaWVudCBjYW4gdmlldyBhIHJlcG9ydCB3aXRob3V0IGEgZGFzaGJvYXJkIGxvZ2luLgotICoqUkVTVCBBUEkqKiDigJQgQmVhcmVyLXRva2VuIEFQSSBrZXlzIGNyZWF0ZWQgaW4gU2V0dGluZ3MuIFNlZSBgZG9jcy9hcGkubWRgLgotICoqV2ViaG9va3MqKiDigJQgc2lnbmVkIG91dGdvaW5nIGV2ZW50cyAoYHJlcGx5LnJlY2VpdmVkYCwgYGVtYWlsLmJvdW5jZWRgLCBgbGluay53b25gLCBgbGluay5sb3N0YCwgYGNhbXBhaWduLmZpbmlzaGVkYCkgd2l0aCBhbiBITUFDIHNpZ25hdHVyZSBpbiB0aGUgYFgtSW5meU91dHJlYWNoLVNpZ25hdHVyZWAgaGVhZGVyLgotICoqTm90aWZpY2F0aW9ucyoqIOKAlCBpbi1hcHAgYW5kIGVtYWlsIGFsZXJ0cyBmb3IgcmVwbGllcywgYm91bmNlcywgbWFpbGJveCBoZWFsdGggcHJvYmxlbXMgYW5kIGxvc3QgbGlua3MuCi0gKipQV0EqKiDigJQgaW5zdGFsbGFibGUsIHdvcmtzIGZyb20geW91ciBwaG9uZSBmb3IgcmV2aWV3LXF1ZXVlIGFuZCBpbmJveCB3b3JrLgotICoqQnJvd3NlciBwcm9zcGVjdGluZyBleHRlbnNpb24qKiDigJQgaW4gYGV4dGVuc2lvbi9gLCBmb3IgY2FwdHVyaW5nIHByb3NwZWN0cyB3aGlsZSB5b3UgYnJvd3NlLgoKIyMgU2VuZGluZyBwcm92aWRlcnMgKDgpCgpBbGwgc2VuZGluZyB1c2VzICoqeW91ciBvd24gYWNjb3VudHMgYW5kIGtleXMqKi4gaW5meU91dHJlYWNoIHNoaXBzIG5vIHNoYXJlZCBzZW5kaW5nIGluZnJhc3RydWN0dXJlLgoKfCBQcm92aWRlciB8IEhvdyBpdCBzZW5kcyB8IE5vdGVzIHwKfC0tLXwtLS18LS0tfAp8IEdtYWlsIHwgR29vZ2xlIE9BdXRoICsgR21haWwgQVBJIHwgUmVjb21tZW5kZWQgZm9yIG91dHJlYWNoLiBTZWUgYGRvY3MvcHJvdmlkZXJzL2dtYWlsLm1kYC4gfAp8IE91dGxvb2sgfCBNaWNyb3NvZnQgR3JhcGggfCBSZWNvbW1lbmRlZCBmb3Igb3V0cmVhY2guIFNlZSBgZG9jcy9wcm92aWRlcnMvb3V0bG9vay5tZGAuIHwKfCBDdXN0b20gU01UUC9JTUFQIHwgWW91ciBTTVRQIHNlcnZlciArIElNQVAgcG9sbGluZyB8IFdvcmtzIHdpdGggYW55IG1haWxib3ggaG9zdC4gU2VlIGBkb2NzL3Byb3ZpZGVycy9zbXRwLWltYXAubWRgLiB8CnwgUmVzZW5kIHwgUkVTVCBBUEkgfCBZb3VyIFJlc2VuZCBhY2NvdW50IGFuZCBrZXkuICoqVGVybXMgd2FybmluZyBiZWxvdy4qKiB8CnwgQW1hem9uIFNFUyB8IEFQSSAoU2lnVjQpICsgU05TIGV2ZW50cywgU01UUCBtb2RlIGFsc28gc3VwcG9ydGVkIHwgWW91ciBBV1MgYWNjb3VudC4gKipUZXJtcyB3YXJuaW5nIGJlbG93LioqIHwKfCBCcmV2byB8IFRyYW5zYWN0aW9uYWwgQVBJIC8gU01UUCByZWxheSB8IFlvdXIgQnJldm8gYWNjb3VudC4gKipUZXJtcyB3YXJuaW5nIGJlbG93LioqIHwKfCBNYWlsZXJTZW5kIHwgUkVTVCBBUEkgLyBTTVRQIHwgWW91ciBNYWlsZXJTZW5kIGFjY291bnQuICoqVGVybXMgd2FybmluZyBiZWxvdy4qKiAoTWFpbGVyTGl0ZSBpdHNlbGYgaGFzIG5vIHNpbmdsZS1zZW5kL1NNVFAgQVBJIOKAlCBNYWlsZXJTZW5kIGlzIGl0cyB0cmFuc2FjdGlvbmFsIHByb2R1Y3QuKSB8CnwgQ2xvdWRmbGFyZSBFbWFpbCBTZW5kaW5nIHwgYHNlbmRfZW1haWxgIGJpbmRpbmcgfCBOYXRpdmUgdG8gdGhlIHN0YWNrLiBTZWUgYGRvY3MvcHJvdmlkZXJzL2Nsb3VkZmxhcmUtZW1haWwubWRgLiB8CgpTZXR1cCBndWlkZSBmb3IgZWFjaCBwcm92aWRlcjogYGRvY3MvcHJvdmlkZXJzL2AuCgojIyDimqDvuI8gUHJvdmlkZXIgdGVybXMgd2FybmluZyDigJQgcmVhZCB0aGlzIGJlZm9yZSB5b3Ugc2VuZAoKKipSZXNlbmQsIEFtYXpvbiBTRVMsIEJyZXZvIGFuZCBNYWlsZXJTZW5kIHByb2hpYml0IHVuc29saWNpdGVkIGNvbGQgb3V0cmVhY2ggaW4gdGhlaXIgdGVybXMgb2Ygc2VydmljZS4qKiBVc2luZyB0aG9zZSBwcm92aWRlcnMgZm9yIGNvbGQgZW1haWwgY2FuIGdldCB5b3VyIGFjY291bnQgd2FybmVkLCB0aHJvdHRsZWQgb3IgdGVybWluYXRlZCDigJQgYW5kIHRoYXQgcmlzayBpcyAqKnlvdXJzKiosIG5vdCBpbmZ5T3V0cmVhY2gncy4gaW5meU91dHJlYWNoIHNob3dzIHRoaXMgd2FybmluZyBpbi1hcHAgd2hlbiB5b3UgY29ubmVjdCBvbmUgb2YgdGhlc2UgcHJvdmlkZXJzIGZvciBhIGNvbGQgY2FtcGFpZ24uCgoqKk1haWxib3ggcHJvdmlkZXJzIGFyZSB0aGUgcmVjb21tZW5kZWQgb3V0cmVhY2ggcm91dGU6KiogR21haWwsIE91dGxvb2svTWljcm9zb2Z0IDM2NSwgYW5kIGN1c3RvbSBTTVRQIG1haWxib3hlcyBvbiBkb21haW5zIHlvdSBjb250cm9sLCB3YXJtZWQgdXAgZ3JhZHVhbGx5IGFuZCBrZXB0IHdpdGhpbiBzZW5zaWJsZSBjYXBzLiBUcmFuc2FjdGlvbmFsIEFQSSBwcm92aWRlcnMgYXJlIGEgZ29vZCBmaXQgZm9yIG9wdGVkLWluIG1haWwgKGNsaWVudCBub3RpZmljYXRpb25zLCBmb2xsb3ctdXBzIHdpdGggZXhpc3RpbmcgY29udGFjdHMpIOKAlCBub3QgZm9yIGZpcnN0LXRvdWNoIGNvbGQgcGl0Y2hlcy4KCldoaWNoZXZlciByb3V0ZSB5b3UgdXNlLCB5b3UgYXJlIHJlc3BvbnNpYmxlIGZvciBjb21wbHlpbmcgd2l0aCBDQU4tU1BBTSwgR0RQUi9QRUNSIGFuZCB5b3VyIHJlY2lwaWVudHMnIGxvY2FsIHJ1bGVzLiBTZWUgYGRvY3MvZGVsaXZlcmFiaWxpdHkubWRgLgoKIyMgSG9uZXN0IGxpbWl0cwoKVHdvIHRoaW5ncyB0aGUgcGFpZCB0b29scyBhZHZlcnRpc2UgdGhhdCBhIHNpbmdsZSBzZWxmLWhvc3RlZCBpbnN0YW5jZSAqKmNhbm5vdCoqIGhvbmVzdGx5IHJlcGxpY2F0ZS4gV2Ugd2lsbCBub3QgZmFrZSB0aGVtOgoKIyMjIE5vIHBvb2xlZCB3YXJtdXAgbmV0d29yawoKSW5zdGFudGx5IGFuZCBTbWFydGxlYWQgd2FybSBtYWlsYm94ZXMgYWdhaW5zdCBhIHBvb2wgb2YgdGhvdXNhbmRzIG9mIG90aGVyIGN1c3RvbWVycycgbWFpbGJveGVzLiBPbmUgc2VsZi1ob3N0ZWQgaW5zdGFuY2UgaGFzIG5vIHBvb2wsIHNvIGluZnlPdXRyZWFjaCBkb2VzIG5vdCBwcmV0ZW5kIHRvIGhhdmUgb25lLiBJbnN0ZWFkIHlvdSBnZXQgdGhlIHBhcnRzIHRoYXQgYWN0dWFsbHkgd29yayB3aXRob3V0IGEgcG9vbDoKCi0gUGVyLW1haWxib3ggKipyYW1wLXVwIGxhZGRlcnMqKiAoc3RhcnQgYXQgNeKAkzEwL2RheSwgY2xpbWIgd2Vla2x5IOKAlCBzZWUgYGRvY3MvZGVsaXZlcmFiaWxpdHkubWRgKS4KLSAqKlNQRi9ES0lNL0RNQVJDIHZlcmlmaWNhdGlvbioqIHdpdGggYSBETlMgY2hlY2tlciBpbiB0aGUgc2V0dXAgd2l6YXJkLgotICoqU3BhbS1zY29yZSBjaGVja3MqKiBvbiB0ZW1wbGF0ZXMgYmVmb3JlIGEgY2FtcGFpZ24gbGF1bmNoZXMuCi0gU2VuZGluZyB3aW5kb3dzLCBqaXR0ZXIgYW5kIGNhcHMgc28gbmV3IG1haWxib3hlcyBiZWhhdmUgbGlrZSBhIGh1bWFuLCBub3QgYSBib3QuCi0gQW4gb3B0aW9uYWwgd2FybXVwIGV4Y2hhbmdlICoqYmV0d2VlbiBtYWlsYm94ZXMgeW91IHlvdXJzZWxmIGNvbnRyb2wqKiDigJQgY2xlYXJseSBsYWJlbGxlZCBhcyBzdWNoLCBuZXZlciBkZXNjcmliZWQgYXMgYSBuZXR3b3JrLgoKIyMjIE5vIGJ1aWx0LWluIGxlYWQgZGF0YWJhc2UKClBpdGNoYm94IGFuZCBJbnN0YW50bHkgYnV5IHByb3NwZWN0IGRhdGEuIGluZnlPdXRyZWFjaCBzaGlwcyBubyBkYXRhYmFzZSBhbmQgbm8gZGF0YSBjcmVkaXRzLiBJdCBpcyAqKmltcG9ydC1maXJzdCoqIGJ5IGRlc2lnbjoKCi0gSW1wb3J0IENTVnMgZnJvbSBBaHJlZnMsIFNlbXJ1c2gsIEh1bnRlciwgQXBvbGxvIG9yIHlvdXIgb3duIHJlc2VhcmNoLgotIFVzZSB0aGUgYnJvd3NlciBleHRlbnNpb24gdG8gY2FwdHVyZSBwcm9zcGVjdHMgYXMgeW91IGZpbmQgdGhlbS4KLSAqKkJZT0sgZW5yaWNobWVudDoqKiBicmluZyB5b3VyIG93biBIdW50ZXIvQXBvbGxvIChvciBzaW1pbGFyKSBBUEkga2V5IGFuZCBpbmZ5T3V0cmVhY2ggd2lsbCBlbnJpY2ggY29udGFjdHMgdGhyb3VnaCAqeW91ciogYWNjb3VudC4KCllvdXIgbGlzdCBzdGF5cyB5b3VycywgYW5kIHlvdSBhcmUgbm90IHBheWluZyByZW50IG9uIHNvbWVvbmUgZWxzZSdzIGRhdGEuCgojIyBBcmNoaXRlY3R1cmUKCi0gKipOZXh0LmpzKiogKEFwcCBSb3V0ZXIsIFR5cGVTY3JpcHQpIGRlcGxveWVkIGFzIGEgc2luZ2xlICoqQ2xvdWRmbGFyZSBXb3JrZXIqKiB2aWEgT3Blbk5leHQuCi0gKipEMSoqIOKAlCBhbGwgcmVsYXRpb25hbCBkYXRhIChwcm9qZWN0cywgY29udGFjdHMsIGNhbXBhaWducywgbWVzc2FnZXMsIGxpbmtzKS4KLSAqKlF1ZXVlcyoqIOKAlCBzZW5kLCBmb2xsb3ctdXAsIGxpbmstY2hlY2sgYW5kIGluYm94LXBvbGwgcXVldWVzLCBwbHVzIGEgZGVhZC1sZXR0ZXIgcXVldWUuCi0gKipDcm9uIFRyaWdnZXJzKiog4oCUIGZvbGxvdy11cCBzY2hlZHVsaW5nLCBpbmJveCBwb2xsaW5nLCBsaW5rLW1vbml0b3Jpbmcgc3dlZXBzLCBtYWlsYm94IGhlYWx0aCBjaGVja3MuCi0gKipSMioqIOKAlCBDU1YgaW1wb3J0cy9leHBvcnRzLCBhdHRhY2htZW50cyBhbmQgZ2VuZXJhdGVkIHJlcG9ydHMuCi0gKipLVioqIOKAlCBzZXNzaW9ucywgcmF0ZS1saW1pdCBjb3VudGVycywgcHJvdmlkZXIgY29uZmlnIGNhY2hlLgotICoqRHVyYWJsZSBPYmplY3RzKiog4oCUIHBlci1tYWlsYm94IHNlbmQgbG9jayBhbmQgZGFpbHkgY291bnRlciwgYW5kIHBlci1kb21haW4gdGhyb3R0bGUgbG9ja3MsIHNvIHR3byB3b3JrZXJzIGNhbiBuZXZlciBkb3VibGUtc2VuZCBmcm9tIG9uZSBtYWlsYm94LgotICoqU2VjdXJpdHkqKiDigJQgcHJvdmlkZXIgY3JlZGVudGlhbHMgYW5kIEFQSSBrZXlzIGFyZSBlbmNyeXB0ZWQgYXQgcmVzdCAoQUVTLUdDTSk7IHRoZSBlbmNyeXB0aW9uIGtleSBsaXZlcyBvbmx5IGluIGEgV29ya2VyIHNlY3JldCwgbmV2ZXIgaW4gRDEuIFNlY3JldHMgYXJlIHdyaXRlLW9ubHkgaW4gdGhlIFVJLiBPQXV0aCB1c2VzIHN0YXRlICsgUEtDRS4gV2ViaG9vayBzaWduYXR1cmVzIGFyZSB2ZXJpZmllZCBwZXIgcHJvdmlkZXIuCgojIyMgRnJlZS10aWVyIGNhcGFjaXR5CgpDbG91ZGZsYXJlJ3MgZnJlZSB0aWVyIGlzIGVub3VnaCBmb3IgYSBzb2xvIHVzZXI6IFdvcmtlcnMgZnJlZSBhbGxvd3MgMTAwayByZXF1ZXN0cy9kYXksIEQxIGZyZWUgNU0gcm93cyByZWFkIC8gMTAwayB3cml0dGVuIHBlciBkYXksIGFuZCBRdWV1ZXMgZnJlZSB+MTBrIG9wZXJhdGlvbnMvZGF5LiBTZW5kaW5nIDUwIGVtYWlscy9kYXkgd2l0aCBmb2xsb3ctdXBzLCBpbmJveCBwb2xsaW5nIGFuZCBsaW5rIGNoZWNrcyB1c2VzIGEgc21hbGwgZnJhY3Rpb24gb2YgdGhhdC4gVGhlIGRhc2hib2FyZCBzaG93cyBmcmVlLXRpZXIgbWV0ZXJzIGFuZCB3YXJucyBiZWZvcmUgeW91IGFwcHJvYWNoIGEgbGltaXQuIFdvcmtlcnMgUGFpZCAoJDUvbW8pIHJlbW92ZXMgdGhlIGNlaWxpbmcg4oCUIGBkb2NzL2luc3RhbGwubWRgIGV4cGxhaW5zIHdoZW4gaXQgaXMgd29ydGggaXQuCgojIyBEZXBsb3kgdG8gQ2xvdWRmbGFyZQoKRnVsbCB3YWxrdGhyb3VnaDogKipgZG9jcy9pbnN0YWxsLm1kYCoqLiBUaGUgc2hvcnQgdmVyc2lvbjoKCmBgYGJhc2gKIyAxLiBDcmVhdGUgdGhlIHJlc291cmNlcyAobmFtZXMgbXVzdCBtYXRjaCB3cmFuZ2xlci50b21sKQpucHggd3JhbmdsZXIgZDEgY3JlYXRlIGluZnlvdXRyZWFjaC1kYgpucHggd3JhbmdsZXIgcjIgYnVja2V0IGNyZWF0ZSBpbmZ5b3V0cmVhY2gtZmlsZXMKbnB4IHdyYW5nbGVyIHF1ZXVlcyBjcmVhdGUgaW5meW91dHJlYWNoLXNlbmQKbnB4IHdyYW5nbGVyIHF1ZXVlcyBjcmVhdGUgaW5meW91dHJlYWNoLWZvbGxvd3VwCm5weCB3cmFuZ2xlciBxdWV1ZXMgY3JlYXRlIGluZnlvdXRyZWFjaC1saW5rcwpucHggd3JhbmdsZXIgcXVldWVzIGNyZWF0ZSBpbmZ5b3V0cmVhY2gtaW5ib3gKbnB4IHdyYW5nbGVyIHF1ZXVlcyBjcmVhdGUgaW5meW91dHJlYWNoLWRscQoKIyAyLiBQdXQgdGhlIHJldHVybmVkIGRhdGFiYXNlX2lkIGludG8gd3JhbmdsZXIudG9tbAoKIyAzLiBTZXQgdGhlIHR3byByZXF1aXJlZCBzZWNyZXRzCm5weCB3cmFuZ2xlciBzZWNyZXQgcHV0IEFQUF9TRUNSRVQKbnB4IHdyYW5nbGVyIHNlY3JldCBwdXQgU0VUVVBfVE9LRU4KCiMgNC4gQXBwbHkgbWlncmF0aW9ucyBhbmQgZGVwbG95Cm5wbSBydW4gZGVwbG95CmBgYAoKVGhlbiBvcGVuIHlvdXIgV29ya2VyIFVSTCwgZW50ZXIgdGhlIGBTRVRVUF9UT0tFTmAgeW91IHNldCwgYW5kIHRoZSBzZXR1cCB3aXphcmQgd2Fsa3MgeW91IHRocm91Z2ggY3JlYXRpbmcgdGhlIG93bmVyIGFjY291bnQgYW5kIGNvbm5lY3RpbmcgeW91ciBmaXJzdCBtYWlsYm94LgoKIyMgTG9jYWwgZGV2ZWxvcG1lbnQKCmBgYGJhc2gKbnBtIGluc3RhbGwKbnBtIHJ1biBkZXYKYGBgCgpDb3B5IGAuZW52LmV4YW1wbGVgIChvciB5b3VyIGxvY2FsIFdyYW5nbGVyIHZhcnMpIGFzIGRpcmVjdGVkIGluIGBkb2NzL2luc3RhbGwubWRgIGZvciBsb2NhbCBzZWNyZXRzLiBSdW4gYG5wbSBydW4gdHlwZWNoZWNrYCwgYG5wbSBydW4gbGludGAgYW5kIGBucG0gdGVzdGAgYmVmb3JlIG9wZW5pbmcgYSBQUiDigJQgQ0kgcnVucyB0aGUgc2FtZSBjaGVja3MuCgojIyBEb2N1bWVudGF0aW9uCgp8IERvYyB8IFdoYXQgaXQgY292ZXJzIHwKfC0tLXwtLS18CnwgYGRvY3MvaW5zdGFsbC5tZGAgfCBGdWxsIGRlcGxveW1lbnQgd2Fsa3Rocm91Z2gsIHNlY3JldHMsIGZpcnN0IHJ1biwgV29ya2VycyBQYWlkIG5vdGUgfAp8IGBkb2NzL3Byb3ZpZGVycy9gIHwgT25lIHNldHVwIGd1aWRlIHBlciBzZW5kaW5nIHByb3ZpZGVyLCBpbmNsLiBETlMgYW5kIHdlYmhvb2tzIHwKfCBgZG9jcy9kZWxpdmVyYWJpbGl0eS5tZGAgfCBDYXBzLCByYW1wLXVwLCBzZWNvbmRhcnkgZG9tYWlucywgU1BGL0RLSU0vRE1BUkMsIGxpc3QgaHlnaWVuZSwgY29tcGxpYW5jZSBiYXNpY3MgfAp8IGBkb2NzL3BsYXlib29rcy5tZGAgfCBBIHBsYXlib29rIGZvciBlYWNoIG9mIHRoZSAxMiBjYW1wYWlnbiB0eXBlcyB8CnwgYGRvY3MvYXBpLm1kYCB8IFJFU1QgQVBJIGFuZCBvdXRnb2luZyB3ZWJob29rcyB8CnwgYGRvY3MvZmFxLm1kYCB8IENvbW1vbiBxdWVzdGlvbnMsIGFuc3dlcmVkIHBsYWlubHkgfAp8IGBkb2NzL3VwZ3JhZGUubWRgIHwgQmFjayB1cCwgbWlncmF0ZSwgcmVkZXBsb3kgfAoKIyMgQ29udHJpYnV0aW5nIGFuZCBzZWN1cml0eQoKLSBDb250cmlidXRpb25zIHdlbGNvbWUg4oCUIHNlZSBgQ09OVFJJQlVUSU5HLm1kYCBhbmQgYENPREVfT0ZfQ09ORFVDVC5tZGAuCi0gRm91bmQgYSB2dWxuZXJhYmlsaXR5PyAqKkRvIG5vdCBvcGVuIGEgcHVibGljIGlzc3VlLioqIFNlZSBgU0VDVVJJVFkubWRgLgotIENoYW5nZXMgYXJlIHJlY29yZGVkIGluIGBDSEFOR0VMT0cubWRgLgoKIyMgTGljZW5zZQoKTUlUIOKAlCBzZWUgYExJQ0VOU0VgLiBDb3B5cmlnaHQgKGMpIDIwMjYgaW5meU91dHJlYWNoIGNvbnRyaWJ1dG9ycy4K
+# infyOutreach
+
+**Free, open-source, self-hosted cold outreach — with backlink outreach as a first-class vertical.**
+
+infyOutreach is the self-hosted alternative to Pitchbox, BuzzStream, Instantly and Smartlead. You deploy it once to your own Cloudflare account, connect your own mailboxes and email providers, and run outreach without paying a per-seat subscription or handing your lead lists to a SaaS.
+
+- **License:** MIT — free forever, no pricing tiers, no feature gates.
+- **Hosting:** Your Cloudflare account. No VPS, no Docker, no always-on server to babysit.
+- **Data:** Your leads, credentials, conversations and reports live in your D1 database and R2 bucket. Nobody else's.
+- **No telemetry. No phone-home.** infyOutreach makes no external calls except to the email providers and enrichment APIs *you* configure. There is no analytics beacon, no usage reporting, and no update check that sends your data anywhere. You can verify this in the source.
+
+> **A note on the name:** `infyOutreach` follows the infySite brand pattern (lowercase "infy" + a capitalised word). The display name is a single config value in the codebase — if you fork it and want to rebrand, change that one value and the UI, emails and reports follow.
+
+---
+
+## Who it is for
+
+- Solo bloggers and indie site owners doing broken-link, resource-page and guest-post outreach.
+- Freelance SEOs and small agencies who need client-ready reports without a $210/mo Pitchbox seat.
+- Freelancers and small studios doing cold outreach for client acquisition.
+- Anyone who refuses to hand lead lists and mailbox credentials to a third-party SaaS.
+
+## Features
+
+### Projects and CRM
+
+- **Projects** — organise work per site or client, each with its own contacts, campaigns, links and reports.
+- **Contacts / CRM** — full contact history per person: every email sent, reply received, campaign they were in, and outcome.
+- **CSV import wizard** — map columns, preview rows, fix errors before anything is saved. Built for exports from Ahrefs, Semrush, Hunter, Apollo and spreadsheets.
+- **Dedupe** — duplicates are detected on import (by email, and by email + domain) and merged, not silently doubled.
+- **Suppression lists** — global and per-project suppression. Suppressed addresses are never emailed, even if re-imported.
+- **Duplicate-outreach guard** — infyOutreach warns you before you pitch a contact or domain that was already contacted in another campaign, so two campaigns never hit the same person twice by accident.
+- **Built-in email verification** — syntax, MX and SMTP-level checks before you send, so dead addresses are caught before they hurt your bounce rate.
+
+### Campaigns
+
+- **Campaign builder with 12 campaign types:** broken-link, resource-page, guest-post, link-insertion, digital-PR, podcast, directory, client-outreach, partnership, sales, recruiting, and custom. Each type carries the fields that matter for it (target page, broken URL, replacement page, anchor text, pitch idea, and so on). See `docs/playbooks.md`.
+- **Built-in template packs** — a starting template set for every campaign type. Plain, editable, no hype copy.
+- **Variables** — `{{first_name}}`, `{{website}}`, `{{target_page}}` and any custom field from your import, with fallbacks for missing values.
+- **Spintax** — `{Hi|Hello|Hey}` style variation, resolved per recipient.
+- **A/B variants** — split a step across two subject/body variants and compare reply rates.
+- **One-by-one Review Queue** — the default workflow. Templates draft every email; a human approves, edits or skips each one, then sends selected, one-by-one, or all. This is how careful outreach actually works, and it is the workflow infyOutreach is built around.
+- **Multi-step sequences** — follow-ups send in the same thread, on your schedule, and **pause automatically when a lead replies**, bounces, or unsubscribes.
+
+### Sending engine and safety rails
+
+Sending is queue-based only — no email is ever sent inside a web request. Every send goes through the queue consumer, which enforces:
+
+- **Per-mailbox caps** — daily and hourly limits per mailbox.
+- **Per-domain cap** — a daily limit per recipient domain (default 1/day for backlink campaigns), so you never blast one site.
+- **Sending windows and timezone** — send only inside the hours you set.
+- **Randomised jitter** — sends are spaced with natural variation, not machine-gun timing.
+- **Ramp-up schedules** — new mailboxes start low and climb on a ladder you control (see Honest Limits below).
+- **Mailbox rotation** — spread a campaign across multiple mailboxes.
+- **Idempotency** — every send job carries a deterministic key (campaign × lead × step); a retried job can never double-send.
+- **Dead-letter queue** — hard failures land in `infyoutreach-dlq` and surface in the delivery report instead of disappearing.
+
+### Delivery report and dead leads
+
+- Per-campaign delivery report: sent, delivered, bounced (hard/soft), complained, unsubscribed, failed.
+- **Dead-lead workflow** — for every bounced or failed lead: edit the address and retry, replace the contact, or drop the lead. Nothing is silently lost.
+
+### Unified inbox
+
+- Every reply from every mailbox and provider in one inbox.
+- **Rule-based reply classification** — interested, not interested, out of office, unsubscribe, bounce, auto-reply and needs-review, using transparent rules you can inspect and adjust. No black-box AI label you cannot audit.
+- Replying pauses that lead's sequence automatically. Snooze, assign and mark outcomes from the inbox.
+
+### Backlink pipeline
+
+- Outcome pipeline built for link building: replied → agreed → published → **link verified live**.
+- **Automatic link verification** — when a lead says the link is up, infyOutreach fetches the page and checks the link, target URL and anchor actually exist.
+- **Link monitoring** — live links are re-checked on a schedule. If a link is removed or changed, you get a `link.lost` event and a notification.
+
+### Reports, API and integrations
+
+- **White-label client reports** — PDF and CSV reports (sent, replies, links won, live links, anchors) with your name/logo, plus **share links** so a client can view a report without a dashboard login.
+- **REST API** — Bearer-token API keys created in Settings. See `docs/api.md`.
+- **Webhooks** — signed outgoing events (`reply.received`, `email.bounced`, `link.won`, `link.lost`, `campaign.finished`) with an HMAC signature in the `X-InfyOutreach-Signature` header.
+- **Notifications** — in-app and email alerts for replies, bounces, mailbox health problems and lost links.
+- **PWA** — installable, works from your phone for review-queue and inbox work.
+- **Browser prospecting extension** — in `extension/`, for capturing prospects while you browse.
+
+## Sending providers (8)
+
+All sending uses **your own accounts and keys**. infyOutreach ships no shared sending infrastructure.
+
+| Provider | How it sends | Notes |
+|---|---|---|
+| Gmail | Google OAuth + Gmail API | Recommended for outreach. See `docs/providers/gmail.md`. |
+| Outlook | Microsoft Graph | Recommended for outreach. See `docs/providers/outlook.md`. |
+| Custom SMTP/IMAP | Your SMTP server + IMAP polling | Works with any mailbox host. See `docs/providers/smtp-imap.md`. |
+| Resend | REST API | Your Resend account and key. **Terms warning below.** |
+| Amazon SES | API (SigV4) + SNS events, SMTP mode also supported | Your AWS account. **Terms warning below.** |
+| Brevo | Transactional API / SMTP relay | Your Brevo account. **Terms warning below.** |
+| MailerSend | REST API / SMTP | Your MailerSend account. **Terms warning below.** (MailerLite itself has no single-send/SMTP API — MailerSend is its transactional product.) |
+| Cloudflare Email Sending | `send_email` binding | Native to the stack. See `docs/providers/cloudflare-email.md`. |
+
+Setup guide for each provider: `docs/providers/`.
+
+## ⚠️ Provider terms warning — read this before you send
+
+**Resend, Amazon SES, Brevo and MailerSend prohibit unsolicited cold outreach in their terms of service.** Using those providers for cold email can get your account warned, throttled or terminated — and that risk is **yours**, not infyOutreach's. infyOutreach shows this warning in-app when you connect one of these providers for a cold campaign.
+
+**Mailbox providers are the recommended outreach route:** Gmail, Outlook/Microsoft 365, and custom SMTP mailboxes on domains you control, warmed up gradually and kept within sensible caps. Transactional API providers are a good fit for opted-in mail (client notifications, follow-ups with existing contacts) — not for first-touch cold pitches.
+
+Whichever route you use, you are responsible for complying with CAN-SPAM, GDPR/PECR and your recipients' local rules. See `docs/deliverability.md`.
+
+## Honest limits
+
+Two things the paid tools advertise that a single self-hosted instance **cannot** honestly replicate. We will not fake them:
+
+### No pooled warmup network
+
+Instantly and Smartlead warm mailboxes against a pool of thousands of other customers' mailboxes. One self-hosted instance has no pool, so infyOutreach does not pretend to have one. Instead you get the parts that actually work without a pool:
+
+- Per-mailbox **ramp-up ladders** (start at 5–10/day, climb weekly — see `docs/deliverability.md`).
+- **SPF/DKIM/DMARC verification** with a DNS checker in the setup wizard.
+- **Spam-score checks** on templates before a campaign launches.
+- Sending windows, jitter and caps so new mailboxes behave like a human, not a bot.
+- An optional warmup exchange **between mailboxes you yourself control** — clearly labelled as such, never described as a network.
+
+### No built-in lead database
+
+Pitchbox and Instantly buy prospect data. infyOutreach ships no database and no data credits. It is **import-first** by design:
+
+- Import CSVs from Ahrefs, Semrush, Hunter, Apollo or your own research.
+- Use the browser extension to capture prospects as you find them.
+- **BYOK enrichment:** bring your own Hunter/Apollo (or similar) API key and infyOutreach will enrich contacts through *your* account.
+
+Your list stays yours, and you are not paying rent on someone else's data.
+
+## Architecture
+
+- **Next.js** (App Router, TypeScript) deployed as a single **Cloudflare Worker** via OpenNext.
+- **D1** — all relational data (projects, contacts, campaigns, messages, links).
+- **Queues** — send, follow-up, link-check and inbox-poll queues, plus a dead-letter queue.
+- **Cron Triggers** — follow-up scheduling, inbox polling, link-monitoring sweeps, mailbox health checks.
+- **R2** — CSV imports/exports, attachments and generated reports.
+- **KV** — sessions, rate-limit counters, provider config cache.
+- **Durable Objects** — per-mailbox send lock and daily counter, and per-domain throttle locks, so two workers can never double-send from one mailbox.
+- **Security** — provider credentials and API keys are encrypted at rest (AES-GCM); the encryption key lives only in a Worker secret, never in D1. Secrets are write-only in the UI. OAuth uses state + PKCE. Webhook signatures are verified per provider.
+
+### Free-tier capacity
+
+Cloudflare's free tier is enough for a solo user: Workers free allows 100k requests/day, D1 free 5M rows read / 100k written per day, and Queues free ~10k operations/day. Sending 50 emails/day with follow-ups, inbox polling and link checks uses a small fraction of that. The dashboard shows free-tier meters and warns before you approach a limit. Workers Paid ($5/mo) removes the ceiling — `docs/install.md` explains when it is worth it.
+
+## Deploy to Cloudflare
+
+Full walkthrough: **`docs/install.md`**. The short version:
+
+```bash
+# 1. Create the resources (names must match wrangler.toml)
+npx wrangler d1 create infyoutreach-db
+npx wrangler r2 bucket create infyoutreach-files
+npx wrangler queues create infyoutreach-send
+npx wrangler queues create infyoutreach-followup
+npx wrangler queues create infyoutreach-links
+npx wrangler queues create infyoutreach-inbox
+npx wrangler queues create infyoutreach-dlq
+
+# 2. Put the returned database_id into wrangler.toml
+
+# 3. Set the two required secrets
+npx wrangler secret put APP_SECRET
+npx wrangler secret put SETUP_TOKEN
+
+# 4. Apply migrations and deploy
+npm run deploy
+```
+
+Then open your Worker URL, enter the `SETUP_TOKEN` you set, and the setup wizard walks you through creating the owner account and connecting your first mailbox.
+
+## Local development
+
+```bash
+npm install
+npm run dev
+```
+
+Copy `.env.example` (or your local Wrangler vars) as directed in `docs/install.md` for local secrets. Run `npm run typecheck`, `npm run lint` and `npm test` before opening a PR — CI runs the same checks.
+
+## Documentation
+
+| Doc | What it covers |
+|---|---|
+| `docs/install.md` | Full deployment walkthrough, secrets, first run, Workers Paid note |
+| `docs/providers/` | One setup guide per sending provider, incl. DNS and webhooks |
+| `docs/deliverability.md` | Caps, ramp-up, secondary domains, SPF/DKIM/DMARC, list hygiene, compliance basics |
+| `docs/playbooks.md` | A playbook for each of the 12 campaign types |
+| `docs/api.md` | REST API and outgoing webhooks |
+| `docs/faq.md` | Common questions, answered plainly |
+| `docs/upgrade.md` | Back up, migrate, redeploy |
+
+## Contributing and security
+
+- Contributions welcome — see `CONTRIBUTING.md` and `CODE_OF_CONDUCT.md`.
+- Found a vulnerability? **Do not open a public issue.** See `SECURITY.md`.
+- Changes are recorded in `CHANGELOG.md`.
+
+## License
+
+MIT — see `LICENSE`. Copyright (c) 2026 infyOutreach contributors.

@@ -1,1 +1,48 @@
-IyBDb250cmlidXRpbmcgdG8gaW5meU91dHJlYWNoCgpUaGFua3MgZm9yIGhlbHBpbmcuIGluZnlPdXRyZWFjaCBpcyBNSVQtbGljZW5zZWQgYW5kIGJ1aWx0IGluIHRoZSBvcGVuLiBTbWFsbCwgZm9jdXNlZCBjb250cmlidXRpb25zIGxhbmQgZmFzdGVzdC4KCiMjIEJlZm9yZSB5b3Ugc3RhcnQKCi0gQ2hlY2sgZXhpc3RpbmcgaXNzdWVzIGFuZCBQUnMgZmlyc3Qg4oCUIHNvbWVvbmUgbWF5IGFscmVhZHkgYmUgd29ya2luZyBvbiBpdC4KLSBGb3IgYW55dGhpbmcgYmlnZ2VyIHRoYW4gYSBidWcgZml4IG9yIGEgZG9jcyBjaGFuZ2UsIG9wZW4gYW4gaXNzdWUgZGVzY3JpYmluZyB0aGUgY2hhbmdlIGJlZm9yZSB3cml0aW5nIGNvZGUsIHNvIHRoZSBhcHByb2FjaCBjYW4gYmUgYWdyZWVkIGZpcnN0LgotIFJlYWQgYFBMQU4ubWRgIGZvciB0aGUgcHJvZHVjdCBzY29wZS4gRmVhdHVyZXMgb3V0c2lkZSB0aGF0IHNjb3BlIG5lZWQgYSBkaXNjdXNzaW9uIGZpcnN0LgoKIyMgRGV2ZWxvcG1lbnQgc2V0dXAKCmBgYGJhc2gKbnBtIGluc3RhbGwKbnBtIHJ1biBkZXYKYGBgCgpTZWUgYGRvY3MvaW5zdGFsbC5tZGAgZm9yIGNyZWF0aW5nIGxvY2FsIEQxL1IyL1F1ZXVlcyByZXNvdXJjZXMgYW5kIHRoZSByZXF1aXJlZCBzZWNyZXRzIChgQVBQX1NFQ1JFVGAsIGBTRVRVUF9UT0tFTmApLgoKIyMgQ2hlY2tzIHRoYXQgbXVzdCBwYXNzCgpDSSBydW5zIGFsbCBvZiB0aGVzZSBvbiBldmVyeSBwdXNoIGFuZCBQUi4gUnVuIHRoZW0gbG9jYWxseSBiZWZvcmUgcHVzaGluZzoKCmBgYGJhc2gKbnBtIHJ1biB0eXBlY2hlY2sKbnBtIHJ1biBsaW50Cm5wbSB0ZXN0Cm5wbSBydW4gYnVpbGQKYGBgCgojIyBQdWxsIHJlcXVlc3RzCgotIE9uZSB0b3BpYyBwZXIgUFIuIEtlZXAgZGlmZnMgcmV2aWV3YWJsZS4KLSBEZXNjcmliZSB3aGF0IGNoYW5nZWQsIHdoeSwgYW5kIGhvdyB5b3UgdGVzdGVkIGl0LiBVc2UgdGhlIFBSIHRlbXBsYXRlLgotIEFkZCBvciB1cGRhdGUgdGVzdHMgZm9yIGJlaGF2aW91ciBjaGFuZ2VzLiBBIGJ1ZyBmaXggc2hvdWxkIGluY2x1ZGUgYSB0ZXN0IHRoYXQgZmFpbHMgd2l0aG91dCB0aGUgZml4LgotIFVwZGF0ZSBkb2NzIGluIHRoZSBzYW1lIFBSIHdoZW4gYmVoYXZpb3VyLCBjb25maWcgb3IgcHJvdmlkZXIgc2V0dXAgY2hhbmdlcy4KLSBEbyBub3QgY29tbWl0IHNlY3JldHMsIGAuZW52YCBmaWxlcywgcmVhbCBBUEkga2V5cywgb3IgZXhwb3J0ZWQgdXNlciBkYXRhLiBFdmVyLgotIERvIG5vdCBhZGQgdGVsZW1ldHJ5LCBhbmFseXRpY3Mgb3IgcGhvbmUtaG9tZSBjYWxscy4gVGhhdCBpcyBhIHByb2R1Y3QgZ3VhcmFudGVlIChzZWUgUkVBRE1FKSwgbm90IGEgcHJlZmVyZW5jZS4KCiMjIFN0eWxlCgotIFR5cGVTY3JpcHQgc3RyaWN0LiBGb2xsb3cgdGhlIGV4aXN0aW5nIGNvZGUgc3R5bGU7IHRoZSBsaW50ZXIgaXMgdGhlIGF1dGhvcml0eS4KLSBQbGFpbiwgaG9uZXN0IFVJIGNvcHkuIE5vIGh5cGUsIG5vIGRhcmsgcGF0dGVybnMsIG5vIGZha2UgdXJnZW5jeS4KLSBQcm92aWRlciBhZGFwdGVycyBpbXBsZW1lbnQgdGhlIHNoYXJlZCBpbnRlcmZhY2UgKGBzZW5kYCwgYHRlc3RDb25uZWN0aW9uYCwgYGdldENhcGFiaWxpdGllc2AsIG9wdGlvbmFsIGBwYXJzZVdlYmhvb2tgKS4gQSBuZXcgcHJvdmlkZXIgbmVlZHMgYSBndWlkZSB1bmRlciBgZG9jcy9wcm92aWRlcnMvYCBpbiB0aGUgc2FtZSBQUi4KCiMjIFJlcG9ydGluZyBidWdzIGFuZCByZXF1ZXN0aW5nIGZlYXR1cmVzCgpVc2UgdGhlIEdpdEh1YiBpc3N1ZSB0ZW1wbGF0ZXMuIEZvciBzZWN1cml0eSB2dWxuZXJhYmlsaXRpZXMsIGZvbGxvdyBgU0VDVVJJVFkubWRgIGluc3RlYWQg4oCUIG5ldmVyIGEgcHVibGljIGlzc3VlLgo=
+# Contributing to infyOutreach
+
+Thanks for helping. infyOutreach is MIT-licensed and built in the open. Small, focused contributions land fastest.
+
+## Before you start
+
+- Check existing issues and PRs first — someone may already be working on it.
+- For anything bigger than a bug fix or a docs change, open an issue describing the change before writing code, so the approach can be agreed first.
+- Read `PLAN.md` for the product scope. Features outside that scope need a discussion first.
+
+## Development setup
+
+```bash
+npm install
+npm run dev
+```
+
+See `docs/install.md` for creating local D1/R2/Queues resources and the required secrets (`APP_SECRET`, `SETUP_TOKEN`).
+
+## Checks that must pass
+
+CI runs all of these on every push and PR. Run them locally before pushing:
+
+```bash
+npm run typecheck
+npm run lint
+npm test
+npm run build
+```
+
+## Pull requests
+
+- One topic per PR. Keep diffs reviewable.
+- Describe what changed, why, and how you tested it. Use the PR template.
+- Add or update tests for behaviour changes. A bug fix should include a test that fails without the fix.
+- Update docs in the same PR when behaviour, config or provider setup changes.
+- Do not commit secrets, `.env` files, real API keys, or exported user data. Ever.
+- Do not add telemetry, analytics or phone-home calls. That is a product guarantee (see README), not a preference.
+
+## Style
+
+- TypeScript strict. Follow the existing code style; the linter is the authority.
+- Plain, honest UI copy. No hype, no dark patterns, no fake urgency.
+- Provider adapters implement the shared interface (`send`, `testConnection`, `getCapabilities`, optional `parseWebhook`). A new provider needs a guide under `docs/providers/` in the same PR.
+
+## Reporting bugs and requesting features
+
+Use the GitHub issue templates. For security vulnerabilities, follow `SECURITY.md` instead — never a public issue.

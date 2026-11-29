@@ -1,1 +1,21 @@
-IyBDb2RlIG9mIENvbmR1Y3QKCmluZnlPdXRyZWFjaCBmb2xsb3dzIHRoZSBzcGlyaXQgb2YgdGhlIFtDb250cmlidXRvciBDb3ZlbmFudF0oaHR0cHM6Ly93d3cuY29udHJpYnV0b3ItY292ZW5hbnQub3JnLyksIHZlcnNpb24gMi4xLiBUaGlzIGlzIHRoZSBzaG9ydCB2ZXJzaW9uOyB0aGUgZnVsbCBDb3ZlbmFudCB0ZXh0IGFwcGxpZXMgd2hlcmUgdGhpcyBzdW1tYXJ5IGlzIHNpbGVudC4KCiMjIE91ciBzdGFuZGFyZAoKV2Ugd2FudCBhIHByb2plY3Qgd2hlcmUgcGVvcGxlIGNhbiBjb250cmlidXRlIHdpdGhvdXQgaGFzc2xlIG9yIGhhcmFzc21lbnQuIFRoYXQgbWVhbnM6CgotIEJlIHJlc3BlY3RmdWwgYW5kIGNvbnN0cnVjdGl2ZSwgaW5jbHVkaW5nIHdoZW4geW91IGRpc2FncmVlLgotIENyaXRpcXVlIGNvZGUgYW5kIGlkZWFzLCBub3QgcGVvcGxlLgotIEFzc3VtZSBnb29kIGZhaXRoIHVudGlsIHNob3duIG90aGVyd2lzZS4KLSBObyBoYXJhc3NtZW50LCBkaXNjcmltaW5hdGlvbiwgcGVyc29uYWwgYXR0YWNrcywgb3IgcHVibGlzaGluZyBzb21lb25lIGVsc2UncyBwcml2YXRlIGluZm9ybWF0aW9uLgotIE1haW50YWluZXJzIG1heSBlZGl0LCBoaWRlIG9yIHJlbW92ZSBjb21tZW50cywgY29tbWl0cywgaXNzdWVzIGFuZCBQUnMgdGhhdCBicmVhayB0aGlzIHN0YW5kYXJkLCBhbmQgbWF5IGJsb2NrIHJlcGVhdCBvZmZlbmRlcnMuCgojIyBTY29wZQoKVGhpcyBhcHBsaWVzIGluIGFsbCBwcm9qZWN0IHNwYWNlcyDigJQgaXNzdWVzLCBQUnMsIGRpc2N1c3Npb25zLCBhbmQgYW55IGNvbW11bml0eSBjaGFubmVsIHJ1biBmb3IgdGhlIHByb2plY3Qg4oCUIGFuZCB3aGVuIHJlcHJlc2VudGluZyB0aGUgcHJvamVjdCBwdWJsaWNseS4KCiMjIFJlcG9ydGluZwoKUmVwb3J0IGNvbmR1Y3QgcHJvYmxlbXMgcHJpdmF0ZWx5IHRvIHRoZSBtYWludGFpbmVycyB2aWEgdGhlIGNvbnRhY3QgbGlzdGVkIGluIGBTRUNVUklUWS5tZGAgKHVzZSBpdCBmb3IgY29uZHVjdCByZXBvcnRzIHRvbywgbWFya2VkICJDb25kdWN0OiIpLiBSZXBvcnRzIGFyZSBoYW5kbGVkIGNvbmZpZGVudGlhbGx5LiBNYWludGFpbmVycyB3aG8gYXJlIHRoZSBzdWJqZWN0IG9mIGEgcmVwb3J0IGRvIG5vdCBkZWNpZGUgaXRzIG91dGNvbWUuCg==
+# Code of Conduct
+
+infyOutreach follows the spirit of the [Contributor Covenant](https://www.contributor-covenant.org/), version 2.1. This is the short version; the full Covenant text applies where this summary is silent.
+
+## Our standard
+
+We want a project where people can contribute without hassle or harassment. That means:
+
+- Be respectful and constructive, including when you disagree.
+- Critique code and ideas, not people.
+- Assume good faith until shown otherwise.
+- No harassment, discrimination, personal attacks, or publishing someone else's private information.
+- Maintainers may edit, hide or remove comments, commits, issues and PRs that break this standard, and may block repeat offenders.
+
+## Scope
+
+This applies in all project spaces — issues, PRs, discussions, and any community channel run for the project — and when representing the project publicly.
+
+## Reporting
+
+Report conduct problems privately to the maintainers via the contact listed in `SECURITY.md` (use it for conduct reports too, marked "Conduct:"). Reports are handled confidentially. Maintainers who are the subject of a report do not decide its outcome.
