@@ -1,1 +1,32 @@
-LS0tCm5hbWU6IEJ1ZyByZXBvcnQKYWJvdXQ6IFNvbWV0aGluZyBpbiBpbmZ5T3V0cmVhY2ggaXMgYnJva2VuIG9yIGJlaGF2aW5nIHdyb25nbHkKdGl0bGU6ICJbQnVnXSAiCmxhYmVsczogYnVnCmFzc2lnbmVlczogIiIKLS0tCgojIyBXaGF0IGhhcHBlbmVkCgo8IS0tIFdoYXQgZGlkIHlvdSBkbywgd2hhdCBkaWQgeW91IGV4cGVjdCwgYW5kIHdoYXQgaGFwcGVuZWQgaW5zdGVhZD8gLS0+CgojIyBTdGVwcyB0byByZXByb2R1Y2UKCjEuCjIuCjMuCgojIyBFbnZpcm9ubWVudAoKLSBpbmZ5T3V0cmVhY2ggdmVyc2lvbiAvIGNvbW1pdDoKLSBEZXBsb3ltZW50OiBDbG91ZGZsYXJlIFdvcmtlcnMgKGZyZWUgLyBQYWlkKToKLSBQcm92aWRlciBpbnZvbHZlZCAoaWYgc2VuZGluZy1yZWxhdGVkKTogR21haWwgLyBPdXRsb29rIC8gU01UUC1JTUFQIC8gUmVzZW5kIC8gQW1hem9uIFNFUyAvIEJyZXZvIC8gTWFpbGVyU2VuZCAvIENsb3VkZmxhcmUgRW1haWwKLSBCcm93c2VyIChpZiBVSS1yZWxhdGVkKToKCiMjIExvZ3MgLyBzY3JlZW5zaG90cwoKPCEtLSBQYXN0ZSByZWxldmFudCBXb3JrZXIgbG9ncyBvciBkZWxpdmVyeS1yZXBvcnQgZGV0YWlscy4gUmVtb3ZlIHNlY3JldHMsIEFQSSBrZXlzLCBPQXV0aCB0b2tlbnMgYW5kIHJlYWwgcmVjaXBpZW50IGFkZHJlc3NlcyBiZWZvcmUgcG9zdGluZy4gLS0+CgojIyBTZWN1cml0eSBub3RlCgpJZiB0aGlzIGJ1ZyBpcyBhIHNlY3VyaXR5IHZ1bG5lcmFiaWxpdHksIFNUT1Ag4oCUIGRvIG5vdCBmaWxlIGl0IGhlcmUuIEZvbGxvdyBTRUNVUklUWS5tZCBpbnN0ZWFkLgo=
+---
+name: Bug report
+about: Something in infyOutreach is broken or behaving wrongly
+title: "[Bug] "
+labels: bug
+assignees: ""
+---
+
+## What happened
+
+<!-- What did you do, what did you expect, and what happened instead? -->
+
+## Steps to reproduce
+
+1.
+2.
+3.
+
+## Environment
+
+- infyOutreach version / commit:
+- Deployment: Cloudflare Workers (free / Paid):
+- Provider involved (if sending-related): Gmail / Outlook / SMTP-IMAP / Resend / Amazon SES / Brevo / MailerSend / Cloudflare Email
+- Browser (if UI-related):
+
+## Logs / screenshots
+
+<!-- Paste relevant Worker logs or delivery-report details. Remove secrets, API keys, OAuth tokens and real recipient addresses before posting. -->
+
+## Security note
+
+If this bug is a security vulnerability, STOP — do not file it here. Follow SECURITY.md instead.
