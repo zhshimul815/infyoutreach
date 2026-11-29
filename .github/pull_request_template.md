@@ -1,1 +1,24 @@
-IyMgV2hhdCB0aGlzIGNoYW5nZXMKCjwhLS0gT25lIG9yIHR3byBzZW50ZW5jZXMuIExpbmsgdGhlIGlzc3VlIGl0IGNsb3NlcywgaWYgYW55OiBDbG9zZXMgIyAtLT4KCiMjIFdoeQoKPCEtLSBUaGUgcHJvYmxlbSBvciBtb3RpdmF0aW9uLiAtLT4KCiMjIEhvdyBJIHRlc3RlZCBpdAoKLSBbIF0gYG5wbSBydW4gdHlwZWNoZWNrYAotIFsgXSBgbnBtIHJ1biBsaW50YAotIFsgXSBgbnBtIHRlc3RgCi0gWyBdIGBucG0gcnVuIGJ1aWxkYAotIFsgXSBNYW51YWwgdGVzdCAoZGVzY3JpYmUgYmVsb3cpOgoKIyMgQ2hlY2tsaXN0CgotIFsgXSBPbmUgdG9waWMgb25seTsgbm8gdW5yZWxhdGVkIGNoYW5nZXMuCi0gWyBdIFRlc3RzIGFkZGVkL3VwZGF0ZWQgZm9yIGJlaGF2aW91ciBjaGFuZ2VzLgotIFsgXSBEb2NzIHVwZGF0ZWQgaWYgYmVoYXZpb3VyLCBjb25maWcgb3IgcHJvdmlkZXIgc2V0dXAgY2hhbmdlZC4KLSBbIF0gTm8gc2VjcmV0cywgQVBJIGtleXMsIGAuZW52YCBmaWxlcyBvciByZWFsIHVzZXIgZGF0YSBpbiB0aGUgZGlmZi4KLSBbIF0gTm8gdGVsZW1ldHJ5LCBhbmFseXRpY3Mgb3IgcGhvbmUtaG9tZSBjYWxscyBhZGRlZC4KLSBbIF0gQ0hBTkdFTE9HLm1kIHVwZGF0ZWQgKGZvciB1c2VyLXZpc2libGUgY2hhbmdlcykuCg==
+## What this changes
+
+<!-- One or two sentences. Link the issue it closes, if any: Closes # -->
+
+## Why
+
+<!-- The problem or motivation. -->
+
+## How I tested it
+
+- [ ] `npm run typecheck`
+- [ ] `npm run lint`
+- [ ] `npm test`
+- [ ] `npm run build`
+- [ ] Manual test (describe below):
+
+## Checklist
+
+- [ ] One topic only; no unrelated changes.
+- [ ] Tests added/updated for behaviour changes.
+- [ ] Docs updated if behaviour, config or provider setup changed.
+- [ ] No secrets, API keys, `.env` files or real user data in the diff.
+- [ ] No telemetry, analytics or phone-home calls added.
+- [ ] CHANGELOG.md updated (for user-visible changes).
