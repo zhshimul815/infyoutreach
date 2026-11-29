@@ -1,1 +1,39 @@
-IyBBbWF6b24gU0VTCgpTZW5kcyB0aHJvdWdoIHlvdXIgb3duIEFXUyBhY2NvdW50IHZpYSBBbWF6b24gU0VTOyBldmVudHMgcmV0dXJuIHZpYSBTTlMuCgo+ICoq4pqg77iPIFRlcm1zIHdhcm5pbmc6KiogQW1hem9uIFNFUyAvIEFXUyBhY2NlcHRhYmxlLXVzZSB0ZXJtcyBwcm9oaWJpdCB1bnNvbGljaXRlZCBidWxrL2NvbGQgZW1haWwuIFNlbmRpbmcgY29sZCBvdXRyZWFjaCB0aHJvdWdoIFNFUyByaXNrcyBzdXNwZW5zaW9uIG9mICoqeW91cioqIFNFUyBhY2NvdW50IChhbmQgcmV2aWV3IG9mIHlvdXIgQVdTIGFjY291bnQpLiBNYWlsYm94IHByb3ZpZGVycyAoR21haWwsIE91dGxvb2ssIFNNVFApIGFyZSB0aGUgcmVjb21tZW5kZWQgb3V0cmVhY2ggcm91dGUuIFVzZSBTRVMgZm9yIG9wdGVkLWluIG9yIGV4aXN0aW5nLXJlbGF0aW9uc2hpcCBtYWlsLgoKIyMgR2V0IHRoZSBjcmVkZW50aWFscwoKMS4gSW4gdGhlIFtBV1MgQ29uc29sZV0oaHR0cHM6Ly9jb25zb2xlLmF3cy5hbWF6b24uY29tL3Nlcy8pLCB2ZXJpZnkgeW91ciBzZW5kaW5nIGRvbWFpbiAob3IgZW1haWwgaWRlbnRpdHkpIGluIFNFUywgaW4gdGhlIHJlZ2lvbiB5b3Ugd2lsbCBzZW5kIGZyb20uCjIuIElmIHRoZSBhY2NvdW50IGlzIGluIHRoZSAqKlNFUyBzYW5kYm94KiosIHJlcXVlc3QgcHJvZHVjdGlvbiBhY2Nlc3MgYmVmb3JlIHNlbmRpbmcgdG8gdW52ZXJpZmllZCByZWNpcGllbnRzLgozLiBDcmVhdGUgYW4gSUFNIHVzZXIvcG9saWN5IHNjb3BlZCB0byBTRVMgc2VuZGluZyAoYHNlczpTZW5kRW1haWxgLCBgc2VzOlNlbmRSYXdFbWFpbGApIGZvciB5b3VyIGlkZW50aXR5L3JlZ2lvbiBvbmx5LiBDcmVhdGUgYW4gKiphY2Nlc3Mga2V5KiogZm9yIHRoYXQgdXNlciBhbmQgY29weSB0aGUgQWNjZXNzIEtleSBJRCBhbmQgU2VjcmV0IEFjY2VzcyBLZXkuCjQuIChTTVRQIG1vZGUgYWx0ZXJuYXRpdmU6IGNyZWF0ZSBTRVMgU01UUCBjcmVkZW50aWFscyBpbiB0aGUgU0VTIGNvbnNvbGUgaW5zdGVhZC4pCgojIyBFbnRlciBpdCBpbiBpbmZ5T3V0cmVhY2gKClNldHRpbmdzIOKGkiBQcm92aWRlcnMg4oaSIEFtYXpvbiBTRVM6IGNob29zZSBBUEkgb3IgU01UUCBtb2RlLCBlbnRlciByZWdpb24sIEFjY2VzcyBLZXkgSUQgKyBTZWNyZXQgKG9yIFNNVFAgY3JlZGVudGlhbHMpIGFuZCB0aGUgdmVyaWZpZWQgZnJvbS1hZGRyZXNzLCB0aGVuICoqVGVzdCBjb25uZWN0aW9uKiouIENyZWRlbnRpYWxzIGFyZSBzdG9yZWQgZW5jcnlwdGVkIGFuZCBuZXZlciBkaXNwbGF5ZWQgYWdhaW4uCgojIyBETlM6IFNQRiwgREtJTSwgRE1BUkMKClNldCB0aGVzZSBETlMgcmVjb3JkcyBvbiB0aGUgKipzZW5kaW5nIGRvbWFpbioqICh1c2UgYSBzZWNvbmRhcnkgZG9tYWluIGZvciBjb2xkIG91dHJlYWNoIOKAlCBzZWUgYGRvY3MvZGVsaXZlcmFiaWxpdHkubWRgIOKAlCBuZXZlciB5b3VyIG1haW4gZG9tYWluKToKCi0gKipTUEYqKiDigJQgb25lIFRYVCByZWNvcmQgYXQgdGhlIHJvb3Q6IGB2PXNwZjEgaW5jbHVkZTo8cHJvdmlkZXItaW5jbHVkZT4gLWFsbGAuIEEgZG9tYWluIG1heSBoYXZlIG9ubHkgb25lIFNQRiByZWNvcmQ7IG1lcmdlIGluY2x1ZGVzLCBkbyBub3QgYWRkIGEgc2Vjb25kLgotICoqREtJTSoqIOKAlCBhZGQgdGhlIENOQU1FL1RYVCByZWNvcmRzIHRoZSBwcm92aWRlciBzaG93cyB5b3UsIHRoZW4gdmVyaWZ5IGluIHRoZSBwcm92aWRlciBkYXNoYm9hcmQgKmFuZCogaW4gaW5meU91dHJlYWNoJ3MgRE5TIGNoZWNrZXIgYmVmb3JlIHNlbmRpbmcuCi0gKipETUFSQyoqIOKAlCBUWFQgcmVjb3JkIGF0IGBfZG1hcmNgOiBzdGFydCB3aXRoIGB2PURNQVJDMTsgcD1ub25lOyBydWE9bWFpbHRvOmRtYXJjQHlvdXJkb21haW4uY29tYCwgd2F0Y2ggdGhlIHJlcG9ydHMgZm9yIDHigJMyIHdlZWtzLCB0aGVuIG1vdmUgdG8gYHA9cXVhcmFudGluZWAgYW5kIGZpbmFsbHkgYHA9cmVqZWN0YC4KClNlbmQgYSB0ZXN0IGVtYWlsIHRvIHlvdXJzZWxmIGFuZCBjb25maXJtIFNQRiwgREtJTSBhbmQgRE1BUkMgYWxsIHNob3cgYHBhc3NgIGluIHRoZSBtZXNzYWdlIGhlYWRlcnMgYmVmb3JlIGxhdW5jaGluZyBhbnkgY2FtcGFpZ24uCgpFbmFibGUgKipFYXN5IERLSU0qKiBpbiBTRVMgZm9yIHRoZSBkb21haW4gYW5kIHB1Ymxpc2ggdGhlIHRocmVlIENOQU1FcyBTRVMgZ2l2ZXMgeW91LiBGb3IgU1BGLCB1c2UgYSBjdXN0b20gTUFJTCBGUk9NIGRvbWFpbiBpbiBTRVMgYW5kIHB1Ymxpc2ggdGhlIFNQRiByZWNvcmQgU0VTIHNwZWNpZmllcyAodHlwaWNhbGx5IGB2PXNwZjEgaW5jbHVkZTphbWF6b25zZXMuY29tIC1hbGxgIGZvciB0aGUgTUFJTCBGUk9NIGRvbWFpbikuCgojIyBXZWJob29rIChTTlMpCgoxLiBDcmVhdGUgYW4gU05TIHRvcGljIGFuZCBzdWJzY3JpYmUgaXQgdG8gU0VTIGV2ZW50IGRlc3RpbmF0aW9ucyAoZGVsaXZlcnksIGJvdW5jZSwgY29tcGxhaW50KSBmb3IgeW91ciBjb25maWd1cmF0aW9uIHNldC4KMi4gQWRkIGFuIEhUVFBTIHN1YnNjcmlwdGlvbiBwb2ludGluZyBhdDoKCmBgYApodHRwczovL3lvdXItZG9tYWluL2FwaS93ZWJob29rcy9hbWF6b24tc2VzCmBgYAoKMy4gQ29uZmlybSB0aGUgc3Vic2NyaXB0aW9uIChpbmZ5T3V0cmVhY2ggaGFuZGxlcyB0aGUgY29uZmlybWF0aW9uIHJlcXVlc3QpIOKAlCBTTlMgbWVzc2FnZSBzaWduYXR1cmVzIGFyZSB2ZXJpZmllZCBvbiBldmVyeSBldmVudC4K
+# Amazon SES
+
+Sends through your own AWS account via Amazon SES; events return via SNS.
+
+> **⚠️ Terms warning:** Amazon SES / AWS acceptable-use terms prohibit unsolicited bulk/cold email. Sending cold outreach through SES risks suspension of **your** SES account (and review of your AWS account). Mailbox providers (Gmail, Outlook, SMTP) are the recommended outreach route. Use SES for opted-in or existing-relationship mail.
+
+## Get the credentials
+
+1. In the [AWS Console](https://console.aws.amazon.com/ses/), verify your sending domain (or email identity) in SES, in the region you will send from.
+2. If the account is in the **SES sandbox**, request production access before sending to unverified recipients.
+3. Create an IAM user/policy scoped to SES sending (`ses:SendEmail`, `ses:SendRawEmail`) for your identity/region only. Create an **access key** for that user and copy the Access Key ID and Secret Access Key.
+4. (SMTP mode alternative: create SES SMTP credentials in the SES console instead.)
+
+## Enter it in infyOutreach
+
+Settings → Providers → Amazon SES: choose API or SMTP mode, enter region, Access Key ID + Secret (or SMTP credentials) and the verified from-address, then **Test connection**. Credentials are stored encrypted and never displayed again.
+
+## DNS: SPF, DKIM, DMARC
+
+Set these DNS records on the **sending domain** (use a secondary domain for cold outreach — see `docs/deliverability.md` — never your main domain):
+
+- **SPF** — one TXT record at the root: `v=spf1 include:<provider-include> -all`. A domain may have only one SPF record; merge includes, do not add a second.
+- **DKIM** — add the CNAME/TXT records the provider shows you, then verify in the provider dashboard *and* in infyOutreach's DNS checker before sending.
+- **DMARC** — TXT record at `_dmarc`: start with `v=DMARC1; p=none; rua=mailto:dmarc@yourdomain.com`, watch the reports for 1–2 weeks, then move to `p=quarantine` and finally `p=reject`.
+
+Send a test email to yourself and confirm SPF, DKIM and DMARC all show `pass` in the message headers before launching any campaign.
+
+Enable **Easy DKIM** in SES for the domain and publish the three CNAMEs SES gives you. For SPF, use a custom MAIL FROM domain in SES and publish the SPF record SES specifies (typically `v=spf1 include:amazonses.com -all` for the MAIL FROM domain).
+
+## Webhook (SNS)
+
+1. Create an SNS topic and subscribe it to SES event destinations (delivery, bounce, complaint) for your configuration set.
+2. Add an HTTPS subscription pointing at:
+
+```
+https://your-domain/api/webhooks/amazon-ses
+```
+
+3. Confirm the subscription (infyOutreach handles the confirmation request) — SNS message signatures are verified on every event.
