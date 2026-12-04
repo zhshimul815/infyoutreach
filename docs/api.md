@@ -97,3 +97,41 @@ X-InfyOutreach-Signature: sha256=<hex-digest>
 ```
 
 Verify it before trusting a payload: compute HMAC-SHA256 over the **raw** body with your secret, compare in constant time, and reject mismatches. Failed deliveries retry with backoff; a URL that keeps failing is disabled and flagged in Settings.
+
+---
+
+## v2 additions
+
+### MCP server
+
+`POST /api/mcp` — JSON-RPC 2.0 (`initialize`, `ping`, `tools/list`,
+`tools/call`), Bearer API-key auth, **42 tools**. `GET /api/mcp` returns the
+tool count. See `docs/integrations.md`.
+
+### Automation (n8n / Zapier / Make)
+
+`POST /api/automation` with `{"tool": "<mcp tool name>", "arguments": {…}}`
+and a Bearer API key calls any MCP tool over plain HTTP.
+
+### New REST endpoints (v2)
+
+```http
+GET  /api/v1/mailboxes
+GET  /api/v1/templates
+POST /api/v1/templates
+GET  /api/v1/projects
+POST /api/v1/projects
+GET  /api/v1/reports/:projectId
+```
+
+These return exactly the shapes described in their route handlers.
+Note: campaign creation is available in the UI and via the MCP
+`create_campaign` tool; `POST /api/v1/campaigns` was described in the v1
+version of this document but was not implemented in v1 — this correction is
+recorded in `docs/FOXREACH-GAP-ANALYSIS.md`.
+
+### AI test connection
+
+`POST /api/ai/test` (owner session, not an API key) tests the BYOK AI
+configuration in Settings and returns the provider's real success sample or
+error detail.

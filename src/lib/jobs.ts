@@ -10,6 +10,8 @@ import { processDueJobs, scheduleDueFollowUps } from "./engine";
 import { pollMailbox, getRuntimeEnv, type RuntimeEnv } from "./providers/index";
 import { ingestInboundEvent } from "./inbox";
 import { runLinkMonitoring } from "./links";
+import { runWarmupTick } from "./warmup";
+import { autoPauseRiskySenders } from "./health";
 import type { MailboxRow } from "./rows";
 
 export interface WorkerEnv extends RuntimeEnv {
@@ -80,6 +82,8 @@ export async function runCron(env: WorkerEnv, cron: string): Promise<void> {
   const db = dbFromBinding(env.DB);
   await runTick(env);
   await pollAllMailboxes(env);
+  await runWarmupTick(db).catch(() => undefined);
+  await autoPauseRiskySenders(db).catch(() => undefined);
   if (cron === "0 3 * * *") {
     await runLinkMonitoring(db);
     await run(db, "DELETE FROM sessions WHERE expires_at < ?", new Date().toISOString());

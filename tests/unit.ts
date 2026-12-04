@@ -30,6 +30,11 @@ import { decryptSecret, encryptSecret, hashPassword, totpCode, verifyPassword, v
 import { verifySvixSignature } from "../src/lib/providers/resend";
 import { parseSesSns, signSigV4, verifySnsSignature } from "../src/lib/providers/ses";
 import { buildPdf } from "../src/lib/reports";
+import { buildAiRequest, parseAiResponse, aiCompleteDetailed, testAiConnection, getAiConfig } from "../src/lib/ai";
+import { MCP_TOOLS } from "../src/lib/mcp-tools";
+import { scoreMailbox } from "../src/lib/health";
+import { warmupDailyTarget } from "../src/lib/warmup";
+import { answerQuestion } from "../src/lib/assistant";
 import type { MailboxRow } from "../src/lib/rows";
 
 async function main() {
@@ -193,6 +198,50 @@ async function main() {
   const pdfText = Buffer.from(pdf).toString("latin1");
   check("PDF header", pdfText.startsWith("%PDF-1.4"));
   check("PDF has EOF", pdfText.trimEnd().endsWith("%%EOF"));
+
+
+  /* ---------------- v2: AI provider abstraction ---------------- */
+  const oa = buildAiRequest({ provider: "openai", model: "gpt-4o", apiKey: "k1", baseUrl: "" }, "hi");
+  eq("openai request url", oa.url, "https://api.openai.com/v1/chat/completions");
+  eq("openai auth header", (oa.headers as Record<string,string>).authorization, "Bearer k1");
+  eq("openai body model is free-text config", (oa.body as { model: string }).model, "gpt-4o");
+  const an = buildAiRequest({ provider: "anthropic", model: "claude-custom-x", apiKey: "k2", baseUrl: "" }, "hi");
+  eq("anthropic request url", an.url, "https://api.anthropic.com/v1/messages");
+  eq("anthropic key header", (an.headers as Record<string,string>)["x-api-key"], "k2");
+  const gm = buildAiRequest({ provider: "gemini", model: "gemini-2.5-flash", apiKey: "k3", baseUrl: "" }, "hi");
+  check("gemini request url carries model + key", gm.url.includes("gemini-2.5-flash:generateContent?key=k3"), gm.url);
+  const cu = buildAiRequest({ provider: "custom", model: "llama3.1", apiKey: "", baseUrl: "http://localhost:11434/v1" }, "hi");
+  eq("custom (ollama) request url uses user base URL", cu.url, "http://localhost:11434/v1/chat/completions");
+  check("custom local request needs no auth header", !("authorization" in (cu.headers as Record<string,string>)));
+  const orr = buildAiRequest({ provider: "custom", model: "deepseek-chat", apiKey: "k4", baseUrl: "https://api.deepseek.com/v1/" }, "hi");
+  eq("custom hosted request trims trailing slash", orr.url, "https://api.deepseek.com/v1/chat/completions");
+  eq("parse openai response", parseAiResponse("openai", { choices: [{ message: { content: "hello" } }] }), "hello");
+  eq("parse anthropic response", parseAiResponse("anthropic", { content: [{ text: "hi" }] }), "hi");
+  eq("parse gemini response", parseAiResponse("gemini", { candidates: [{ content: { parts: [{ text: "yo" }] } }] }), "yo");
+  const okFetch = (async () => new Response(JSON.stringify({ choices: [{ message: { content: "OK" } }] }), { status: 200 })) as unknown as typeof fetch;
+  const conn = await testAiConnection({ provider: "openai", model: "gpt-4o-mini", apiKey: "k", baseUrl: "" }, okFetch);
+  check("test-connection succeeds on mocked 200", conn.ok && conn.sample === "OK", JSON.stringify(conn));
+  const badFetch = (async () => new Response("bad key", { status: 401 })) as unknown as typeof fetch;
+  const badConn = await testAiConnection({ provider: "openai", model: "gpt-4o-mini", apiKey: "wrong", baseUrl: "" }, badFetch);
+  check("test-connection surfaces provider error", !badConn.ok && (badConn.error ?? "").includes("401"), badConn.error ?? "");
+  const detailed = await aiCompleteDetailed({ provider: "custom", model: "m", apiKey: "", baseUrl: "" }, "hi");
+  check("custom provider without base URL errors plainly, no fake output", detailed.text === null && (detailed.error ?? "").length > 0, JSON.stringify(detailed));
+
+  /* ---------------- v2: no-key degradation ---------------- */
+  const fakeDb = { prepare(sql: string) { let params: unknown[] = []; const stmt = { bind(...v: unknown[]) { params = v; void params; return stmt; }, async all() { return { results: [] }; }, async first() { return sql.includes("COUNT") ? { n: 0 } : null; }, async run() { return { meta: { changes: 0, last_row_id: 0 } }; } }; return stmt; }, async exec() { /* noop */ } };
+  eq("no AI config when no rows", await getAiConfig(fakeDb as never), null);
+  const noKeyAnswer = await answerQuestion(fakeDb as never, "how many contacts?");
+  check("assistant degrades to rule-based summary and says AI is off", noKeyAnswer.includes("No AI key configured"), noKeyAnswer.slice(0, 120));
+
+  /* ---------------- v2: MCP / health / warmup ---------------- */
+  check("MCP tool count is real and >= 40", MCP_TOOLS.length >= 40, String(MCP_TOOLS.length));
+  eq("MCP tool names are unique", new Set(MCP_TOOLS.map(x => x.name)).size, MCP_TOOLS.length);
+  const hs = scoreMailbox(100, 5, 0);
+  check("health: 5% bounce is risky", hs.risky && hs.score < 100, JSON.stringify(hs));
+  const hsOk = scoreMailbox(100, 1, 0);
+  check("health: 1% bounce not risky", !hsOk.risky, JSON.stringify(hsOk));
+  eq("warmup target starts at 5/day", warmupDailyTarget(null), 5);
+  check("warmup target ramps and caps at 40", warmupDailyTarget(new Date(Date.now() - 200 * 86400000).toISOString()) === 40);
 
   const { passed, failed } = summary("unit");
   process.exit(failed > 0 ? 1 : 0);

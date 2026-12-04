@@ -1,0 +1,1 @@
+{ "name": "infyoutreach-cli", "version": "2.0.0", "type": "module", "bin": { "infyoutreach": "./bin/infyoutreach.mjs" }, "license": "MIT" }

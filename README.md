@@ -81,6 +81,21 @@ Sending is queue-based only — no email is ever sent inside a web request. Ever
 - **PWA** — installable, works from your phone for review-queue and inbox work.
 - **Browser prospecting extension** — in `extension/`, for capturing prospects while you browse.
 
+### v2.0.0 — everything the paid tools charge for, free (FoxReach parity)
+
+Full table: `docs/FOXREACH-GAP-ANALYSIS.md`. **No plans, no credits, no feature gates.**
+
+- **Assistant (Fenn-equivalent, credit-free)** — plain-language campaign planning that creates a *draft* campaign for review, reply drafts that land in the Review Queue (nothing auto-sends), risky-sender flags, and answers from your live data. Runs on **your own AI keys** (next bullet); without a key it degrades to transparent rule-based plans/drafts and says AI is off.
+- **BYOK AI, 5 ways** — OpenAI, Anthropic Claude, Google Gemini, OpenRouter, or *any* OpenAI-compatible endpoint (Groq, Together, Mistral, DeepSeek, xAI, local Ollama / LM Studio — key optional for local). Model is a free-text field; keys are encrypted at rest and write-only; Settings has a test-connection button. Optional AI reply classification (rules stay the default and the fallback). **Honest note:** a ChatGPT Plus / Claude Pro *subscription login* cannot be used as an API by any third-party app — providers require API keys, so "your own ChatGPT/Claude" means your API key, billed to your account, unlimited by us.
+- **MCP server, in-worker** — `POST /api/mcp` with **42 real tools** (campaigns, contacts, templates, mailboxes, warmup, health, inbox, projects, links, reports, review queue, tracking domains, discovery) for Claude/Cursor/any MCP client, using your instance API key.
+- **Warmup + deliverability** — per-mailbox warmup enablement with intra-instance exchange ticks, health scores, a Deliverability dashboard (mailbox + domain health, SPF/DKIM/DMARC), and auto-pause of risky senders at ≥4% bounce / ≥0.1% complaints. See Honest Limits for what warmup here does and does not mean.
+- **Lead Finder, credit-free** — search your own contacts, discover prospects from URLs, verify emails free, and enrich with *your own* Hunter/Apollo key. No credits, no reveal limits.
+- **Agency mode** — unlimited workspaces (projects), unlimited team invites, per-project white-label branding, and an Agency admin view.
+- **SDKs + CLI** — TypeScript (`sdk/typescript/`, zero deps), Python (`sdk/python/`, stdlib only), and a CLI (`cli/`) over the REST API + MCP.
+- **Automation** — generic `/api/automation` endpoint so n8n / Zapier / Make can call any tool by HTTP. See `docs/integrations.md`.
+- **Custom tracking domains** — register a tracking host, point its CNAME at your instance, and set it per campaign.
+- **Mailbox setup wizard** — we cannot sell mailboxes; the wizard walks you through provisioning your own (Google Workspace / Microsoft 365 / Zoho / SMTP) with DNS auto-checks instead.
+
 ## Sending providers (8)
 
 All sending uses **your own accounts and keys**. infyOutreach ships no shared sending infrastructure.
@@ -112,21 +127,20 @@ Two things the paid tools advertise that a single self-hosted instance **cannot*
 
 ### No pooled warmup network
 
-Instantly and Smartlead warm mailboxes against a pool of thousands of other customers' mailboxes. One self-hosted instance has no pool, so infyOutreach does not pretend to have one. Instead you get the parts that actually work without a pool:
+Instantly and Smartlead warm mailboxes against a pool of thousands of other customers' mailboxes. One self-hosted instance has no pool, so infyOutreach does not pretend to have one. What v2 ships instead:
 
-- Per-mailbox **ramp-up ladders** (start at 5–10/day, climb weekly — see `docs/deliverability.md`).
-- **SPF/DKIM/DMARC verification** with a DNS checker in the setup wizard.
-- **Spam-score checks** on templates before a campaign launches.
-- Sending windows, jitter and caps so new mailboxes behave like a human, not a bot.
-- An optional warmup exchange **between mailboxes you yourself control** — clearly labelled as such, never described as a network.
+- **Intra-instance warmup exchange** — warmup ticks between mailboxes *on your own instance* (enable per mailbox in Deliverability), with a 5→40/day ramp target. Open/reply outcomes in the warmup log are **modelled simulation, labelled as such** — not real engagement from strangers.
+- Per-mailbox **ramp-up ladders**, **health scores**, and **auto-pause** when bounce/complaint rates cross thresholds.
+- **SPF/DKIM/DMARC verification** with a DNS checker in the mailbox setup wizard.
+- **Spam-score checks** on templates, sending windows, jitter and caps so new mailboxes behave like a human, not a bot.
 
 ### No built-in lead database
 
-Pitchbox and Instantly buy prospect data. infyOutreach ships no database and no data credits. It is **import-first** by design:
+Pitchbox and Instantly buy prospect data. infyOutreach ships no database and no data credits. The v2 **Lead Finder** is the honest equivalent:
 
-- Import CSVs from Ahrefs, Semrush, Hunter, Apollo or your own research.
-- Use the browser extension to capture prospects as you find them.
-- **BYOK enrichment:** bring your own Hunter/Apollo (or similar) API key and infyOutreach will enrich contacts through *your* account.
+- Search your own contacts, import CSVs from Ahrefs, Semrush, Hunter, Apollo or your own research, and capture prospects with the browser extension.
+- Discover prospects from URLs with the built-in discovery engine, and verify emails free (syntax / disposable / MX checks).
+- **BYOK enrichment:** bring your own Hunter/Apollo API key and infyOutreach enriches through *your* account — no credits or reveal limits are imposed by infyOutreach.
 
 Your list stays yours, and you are not paying rent on someone else's data.
 

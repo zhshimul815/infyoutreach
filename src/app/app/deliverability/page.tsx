@@ -1,0 +1,26 @@
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Badge } from "@/components/ui/badge";
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import { PageHeader } from "@/components/ui-bits";
+import { getDb, q } from "@/lib/db";
+import { mailboxHealth, domainHealth } from "@/lib/health";
+import { warmupSummary } from "@/lib/warmup";
+import { checkDns } from "@/lib/dns";
+import { addTrackingDomainAction, autoPauseAction, toggleWarmupAction, warmupTickAction } from "./actions";
+export default async function DeliverabilityPage() {
+  const db = await getDb();
+  const health = await mailboxHealth(db); const domains = await domainHealth(db); const warm = await warmupSummary(db);
+  const tracking = await q<{ id: string; domain: string; status: string; dns_note: string }>(db, "SELECT * FROM tracking_domains ORDER BY created_at DESC");
+  const events = await q<{ id: string; mailbox_id: string; kind: string; simulated_open: number; simulated_reply: number; created_at: string }>(db, "SELECT * FROM warmup_events ORDER BY created_at DESC LIMIT 15");
+  const firstDomain = domains[0]?.domain; const dns = firstDomain ? await checkDns(firstDomain) : null;
+  return (<div><PageHeader title="Deliverability & warmup" description="Mailbox/domain health, bounce auto-pause, intra-instance warmup and custom tracking domains. No plan limits." />
+    <Card className="mb-6"><CardContent className="py-4 text-sm"><strong>Honest limit:</strong> this is warmup between mailboxes on <em>your own instance</em> only — open/reply outcomes below are modelled simulation, labelled as such. A self-hosted instance cannot replicate FoxReach/Instantly&rsquo;s pooled network of thousands of strangers&rsquo; inboxes, and we do not pretend otherwise. Ramp-up ladders, DNS checks and caps are the parts that work without a pool.</CardContent></Card>
+    <div className="grid gap-6 lg:grid-cols-2">
+    <Card><CardHeader><CardTitle className="text-base">Mailbox health</CardTitle></CardHeader><CardContent>{health.length===0?<p className="text-sm text-muted-foreground">No mailboxes yet.</p>:<Table><TableHeader><TableRow><TableHead>Mailbox</TableHead><TableHead>Score</TableHead><TableHead>Bounce %</TableHead><TableHead>Risk</TableHead><TableHead>Warmup</TableHead></TableRow></TableHeader><TableBody>{health.map(h=><TableRow key={h.mailboxId}><TableCell className="whitespace-normal">{h.email}</TableCell><TableCell>{h.score}</TableCell><TableCell>{h.bounceRatePct.toFixed(1)}%</TableCell><TableCell>{h.risky?<Badge variant="destructive">risky</Badge>:<Badge variant="outline">ok</Badge>}</TableCell><TableCell><form action={toggleWarmupAction.bind(null,h.mailboxId,true)}><Button size="sm" variant="ghost" type="submit">Enable</Button></form></TableCell></TableRow>)}</TableBody></Table>}<div className="mt-4 flex gap-2"><form action={autoPauseAction}><Button size="sm" variant="outline" type="submit">Auto-pause risky senders</Button></form><form action={warmupTickAction}><Button size="sm" variant="outline" type="submit">Run warmup tick</Button></form></div><p className="mt-2 text-xs text-muted-foreground">Warmup events: {warm.events} · simulated opens: {warm.simulatedOpens} · simulated replies: {warm.simulatedReplies} · enabled mailboxes: {warm.enabledMailboxes}</p></CardContent></Card>
+    <Card><CardHeader><CardTitle className="text-base">Domain health{dns?` — ${dns.domain}`:""}</CardTitle></CardHeader><CardContent className="space-y-3 text-sm">{domains.map(d=><p key={d.domain}>{d.domain}: {d.mailboxes} mailbox(es), {d.bounces} bounces, {d.complaints} complaints {d.risky?"— RISKY":""}</p>)}{dns?<><p>SPF: {dns.spf.found?"found":"missing"} {dns.spf.fix}</p><p>DMARC: {dns.dmarc.found?"found":"missing"} {dns.dmarc.fix}</p><p>DKIM: {dns.dkim.note}</p></>:<p className="text-muted-foreground">Add a mailbox to see DNS checks.</p>}</CardContent></Card>
+    <Card><CardHeader><CardTitle className="text-base">Custom tracking domains</CardTitle></CardHeader><CardContent><form action={addTrackingDomainAction} className="flex gap-2"><Input name="domain" placeholder="track.yourdomain.com" className="flex-1" /><Button size="sm" type="submit">Add</Button></form><ul className="mt-3 space-y-2 text-sm">{tracking.map(t=><li key={t.id}>{t.domain} — {t.status}. <span className="text-muted-foreground">{t.dns_note}</span></li>)}</ul><p className="mt-2 text-xs text-muted-foreground">Campaigns can set a tracking domain; open/click URLs then use it once its CNAME points at this instance. Send-time optimisation uses each mailbox&rsquo;s window + recipient-local business-day follow-ups (existing engine).</p></CardContent></Card>
+    <Card><CardHeader><CardTitle className="text-base">Recent warmup events</CardTitle></CardHeader><CardContent><ul className="space-y-1.5 text-sm">{events.map(e=><li key={e.id}>{e.kind} · mailbox {e.mailbox_id.slice(0,12)}… · simulated open {e.simulated_open?"yes":"no"} · reply {e.simulated_reply?"yes":"no"} · {new Date(e.created_at).toLocaleString()}</li>)}</ul></CardContent></Card>
+    </div></div>);
+}

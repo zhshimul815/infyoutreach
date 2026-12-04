@@ -6,6 +6,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Badge } from "@/components/ui/badge";
 import { PageHeader } from "@/components/ui-bits";
+import { AiTestButton } from "./ai-test-button";
 import { APP_NAME } from "@/lib/config";
 import { getDb, getSetting, q } from "@/lib/db";
 import { getCurrentUser } from "@/lib/auth";
@@ -45,9 +46,10 @@ export default async function SettingsPage() {
   );
   const flash = user ? await takeApiKeyFlash(user.id) : "";
   const webhooks = await q<{ id: string; url: string; events: string; active: number }>(db, "SELECT * FROM webhook_subscriptions ORDER BY created_at DESC");
-  const aiConfig = await q(db, "SELECT provider, model FROM ai_configs LIMIT 1").then(
-    (r) => r[0] as { provider: string; model: string } | undefined,
+  const aiConfig = await q(db, "SELECT provider, model, base_url FROM ai_configs LIMIT 1").then(
+    (r) => r[0] as { provider: string; model: string; base_url: string } | undefined,
   );
+  const aiMode = await getSetting(db, "ai_classification_mode", "rules");
   const notifications = user
     ? await q<{ id: string; kind: string; title: string; body: string; read: number; created_at: string }>(
         db,
@@ -239,22 +241,36 @@ export default async function SettingsPage() {
           </Card>
 
           <Card>
-            <CardHeader><CardTitle className="text-base">AI (optional, bring your own key)</CardTitle></CardHeader>
+            <CardHeader><CardTitle className="text-base">AI assistant — your own keys, no credits</CardTitle></CardHeader>
             <CardContent>
               <form action={saveAiConfigAction} className="space-y-3">
                 <p className="text-sm text-muted-foreground">
-                  Powers reply classification suggestions and personalisation drafts in the Review Queue. The product is
-                  fully functional without it — rule-based classification is the default.
+                  Powers the Assistant, reply classification (optional) and draft personalisation. It runs entirely on
+                  <strong> your own AI account</strong> — infyOutreach adds no credits, no metering and no markup.
+                  The product is fully functional without it: rule-based classification and template drafts are the default and AI is plainly off until a key is added.
+                </p>
+                <p className="rounded-md bg-muted px-3 py-2 text-xs text-muted-foreground">
+                  Note: a ChatGPT Plus or Claude Pro <em>subscription login</em> cannot be used as an API by any third-party app — OpenAI and Anthropic require API keys.
+                  So &ldquo;use your own ChatGPT/Claude&rdquo; means your API key, billed to your own account. Gemini has a cheap/free API tier. Local Ollama / LM Studio needs no key — choose Custom and set the base URL (e.g. http://localhost:11434/v1).
                 </p>
                 <select name="provider" className={inputCls} defaultValue={aiConfig?.provider ?? "openai"} aria-label="AI provider">
-                  <option value="openai">OpenAI</option>
-                  <option value="anthropic">Anthropic</option>
-                  <option value="gemini">Google Gemini</option>
-                  <option value="openrouter">OpenRouter</option>
+                  <option value="openai">OpenAI — your API key</option>
+                  <option value="anthropic">Anthropic Claude — your API key</option>
+                  <option value="gemini">Google Gemini — your API key</option>
+                  <option value="openrouter">OpenRouter — your API key</option>
+                  <option value="custom">Custom OpenAI-compatible — Groq / Together / Mistral / DeepSeek / xAI / Ollama / LM Studio</option>
                 </select>
-                <Input name="model" placeholder="Model (blank = provider default)" defaultValue={aiConfig?.model ?? ""} />
-                <Input name="apiKey" type="password" placeholder={aiConfig ? "API key saved — leave blank to keep" : "API key"} />
-                <Button type="submit" size="sm">Save AI config</Button>
+                <Input name="model" placeholder="Model — free text, e.g. gpt-4o, claude-sonnet-4-5, gemini-2.5-flash (blank = provider default)" defaultValue={aiConfig?.model ?? ""} />
+                <Input name="baseUrl" placeholder="Custom base URL (only for Custom / self-hosted endpoints)" defaultValue={aiConfig?.base_url ?? ""} />
+                <Input name="apiKey" type="password" placeholder={aiConfig ? "API key saved (encrypted, write-only) — leave blank to keep" : "API key (optional for local endpoints)"} />
+                <select name="classificationMode" className={inputCls} defaultValue={aiMode} aria-label="Reply classification mode">
+                  <option value="rules">Reply classification: rule-based (default)</option>
+                  <option value="ai">Reply classification: AI when a key is configured (rules fallback)</option>
+                </select>
+                <div className="flex flex-wrap gap-2">
+                  <Button type="submit" size="sm">Save AI config</Button>
+                  <AiTestButton />
+                </div>
               </form>
             </CardContent>
           </Card>

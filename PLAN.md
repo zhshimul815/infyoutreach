@@ -247,3 +247,14 @@ TypeScript strict clean; lint 0 errors; unit tests for the send engine, throttle
 
 ---
 *Plan written 2026-11-29. Decisions in the header are the owner's; competitor prices/features checked Nov 2026; Cloudflare free/paid limits per Cloudflare's published pricing.*
+
+---
+
+## v2.0.0 addendum (2026-12-04) — FoxReach parity, open-source
+
+Shipped: MCP server (42 tools), warmup engine + deliverability dashboard with
+auto-pause, credit-free Assistant on a 5-provider BYOK layer, credit-free Lead
+Finder, Agency mode, mailbox setup wizard, custom tracking domains, SDKs
+(TypeScript/Python), CLI, and n8n/Zapier/Make automation endpoints. No plan
+limits, credits or feature gates were added — by design. Full table and
+honest limits: `docs/FOXREACH-GAP-ANALYSIS.md`.

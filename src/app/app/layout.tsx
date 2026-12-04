@@ -8,7 +8,7 @@ import { clearSessionCookie, getCurrentUser } from "@/lib/auth";
 import { ThemeToggle } from "@/components/theme-toggle";
 import {
   LayoutDashboard, FolderKanban, Users, Megaphone, ListChecks, Inbox, Link2,
-  LayoutTemplate, Mailbox, BarChart3, Settings, LogOut, Bell,
+  LayoutTemplate, Mailbox, BarChart3, Settings, LogOut, Bell, Sparkles, Search, HeartPulse, Building2,
 } from "lucide-react";
 
 const NAV = [
@@ -22,6 +22,10 @@ const NAV = [
   { href: "/app/templates", label: "Templates", icon: LayoutTemplate },
   { href: "/app/mailboxes", label: "Mailboxes", icon: Mailbox },
   { href: "/app/reports", label: "Reports", icon: BarChart3 },
+  { href: "/app/assistant", label: "Assistant", icon: Sparkles },
+  { href: "/app/lead-finder", label: "Lead Finder", icon: Search },
+  { href: "/app/deliverability", label: "Deliverability", icon: HeartPulse },
+  { href: "/app/agency", label: "Agency", icon: Building2 },
   { href: "/app/settings", label: "Settings", icon: Settings },
 ];
 

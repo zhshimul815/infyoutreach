@@ -1,0 +1,6 @@
+import { NextResponse } from "next/server";
+import { getDb, nowIso, q, run, uid } from "@/lib/db";
+import { authenticateApiKey } from "@/lib/auth";
+async function guard(request: Request) { const db = await getDb(); const ok = await authenticateApiKey(db, request.headers.get("authorization")); return { db, ok }; }
+export async function GET(request: Request) { const { db, ok } = await guard(request); if (!ok) return NextResponse.json({ error: "Invalid or missing API key" }, { status: 401 }); return NextResponse.json({ templates: await q(db, "SELECT * FROM templates ORDER BY created_at DESC LIMIT 200") }); }
+export async function POST(request: Request) { const { db, ok } = await guard(request); if (!ok) return NextResponse.json({ error: "Invalid or missing API key" }, { status: 401 }); const b = (await request.json().catch(() => ({}))) as { name?: string; subject?: string; body?: string; campaign_type?: string }; if (!b.name) return NextResponse.json({ error: "name is required" }, { status: 400 }); const id = uid("tpl"); await run(db, "INSERT INTO templates (id,name,campaign_type,subject,body,personalise_note,is_builtin,created_at) VALUES (?,?,?,?,?,?,0,?)", id, b.name, b.campaign_type ?? "custom", b.subject ?? "", b.body ?? "", "", nowIso()); return NextResponse.json({ template: { id } }, { status: 201 }); }

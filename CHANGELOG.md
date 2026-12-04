@@ -2,6 +2,29 @@
 
 All notable changes to infyOutreach are recorded here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow Semantic Versioning.
 
+## [2.0.0] — 2026-12-04
+
+FoxReach-parity release: everything FoxReach's paid plans offer, open-source and free, with no plan limits, no credits and no feature gates. Full analysis: `docs/FOXREACH-GAP-ANALYSIS.md`.
+
+### Added
+
+- In-worker MCP server (`POST /api/mcp`, JSON-RPC tools/list + tools/call) with 42 real tools, plus a generic `/api/automation` endpoint for n8n / Zapier / Make and `docs/integrations.md`.
+- Warmup engine: per-mailbox warmup enablement, intra-instance exchange ticks (cron + on demand), warmup events, ramp target — open/reply labelled as modelled simulation; no pooled network is claimed.
+- Deliverability dashboard: per-mailbox health scores, per-domain health, SPF/DKIM/DMARC checks, auto-pause of risky senders (≥4% bounce / ≥0.1% complaints).
+- Assistant page (Fenn-equivalent, credit-free): campaign planning that creates draft campaigns, reply drafts into the Review Queue, risky-sender flags, live-data Q&A — approval-first, nothing auto-sends.
+- BYOK AI provider layer rewritten: OpenAI, Anthropic, Google Gemini, OpenRouter, and any OpenAI-compatible endpoint (incl. local Ollama/LM Studio, key optional), free-text model field, custom base URL, encrypted write-only keys, test-connection endpoint (`/api/ai/test`) with real provider errors, and an AI-vs-rules reply-classification mode setting. Fixed the v1 bug where saved AI configs were never enabled (`enabled` defaulted to 0).
+- Lead Finder page: own-contact search, URL discovery, free verification, BYOK Hunter/Apollo enrichment — no credits or reveal limits.
+- Agency mode page: all workspaces (projects), team and invites, per-project white-label branding.
+- Mailbox setup wizard (honest replacement for a mailbox store) with DNS auto-checks.
+- Custom tracking domains (table, UI, MCP tools, per-campaign field).
+- REST API additions: `/api/v1/mailboxes`, `/api/v1/templates` (GET/POST), `/api/v1/projects` (GET/POST), `/api/v1/reports/[projectId]`.
+- TypeScript SDK (`sdk/typescript/`), Python SDK (`sdk/python/`), CLI (`cli/`).
+- Migration `0002_v2_foxreach_parity.sql` (additive only).
+
+### Honest limits (unchanged principles, now documented in the gap analysis)
+
+- No pooled warmup network, no proprietary lead database, no mailbox sales, and no use of ChatGPT Plus / Claude Pro subscription logins (providers require API keys) — strongest honest equivalents ship instead, labelled as such.
+
 ## [1.0.0] — 2026-11-29
 
 Initial release.

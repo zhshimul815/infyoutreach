@@ -6,7 +6,7 @@
 export const APP_NAME = process.env.APP_NAME || process.env.NEXT_PUBLIC_APP_NAME || "infyOutreach";
 export const APP_SLUG = "infyoutreach";
 export const APP_TAGLINE = "Self-hosted cold outreach with backlink outreach built in.";
-export const APP_VERSION = "1.0.0";
+export const APP_VERSION = "2.0.0";
 
 export function appUrl(): string {
   return process.env.NEXT_PUBLIC_APP_URL || process.env.APP_URL || "http://localhost:3000";

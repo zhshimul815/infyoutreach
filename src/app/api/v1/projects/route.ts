@@ -1,0 +1,6 @@
+import { NextResponse } from "next/server";
+import { getDb, nowIso, q, run, uid } from "@/lib/db";
+import { authenticateApiKey } from "@/lib/auth";
+async function guard(request: Request) { const db = await getDb(); const ok = await authenticateApiKey(db, request.headers.get("authorization")); return { db, ok }; }
+export async function GET(request: Request) { const { db, ok } = await guard(request); if (!ok) return NextResponse.json({ error: "Invalid or missing API key" }, { status: 401 }); return NextResponse.json({ projects: await q(db, "SELECT * FROM projects ORDER BY created_at DESC LIMIT 200") }); }
+export async function POST(request: Request) { const { db, ok } = await guard(request); if (!ok) return NextResponse.json({ error: "Invalid or missing API key" }, { status: 401 }); const b = (await request.json().catch(() => ({}))) as { name?: string; website?: string; brand_name?: string }; if (!b.name) return NextResponse.json({ error: "name is required" }, { status: 400 }); const id = uid("prj"); await run(db, "INSERT INTO projects (id,name,website,description,brand_name,brand_logo_url,created_at,updated_at) VALUES (?,?,?,'',?,'',?,?)", id, b.name, b.website ?? "", b.brand_name ?? "", nowIso(), nowIso()); return NextResponse.json({ project: { id } }, { status: 201 }); }

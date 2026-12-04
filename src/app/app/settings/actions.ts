@@ -89,29 +89,24 @@ export async function deleteWebhookAction(id: string) {
 
 export async function saveAiConfigAction(formData: FormData) {
   const { db, user } = await requireOwner();
-  const provider = String(formData.get("provider") ?? "");
+  const provider = String(formData.get("provider") ?? "openai");
   const apiKey = String(formData.get("apiKey") ?? "").trim();
   const model = String(formData.get("model") ?? "").trim();
+  const baseUrl = String(formData.get("baseUrl") ?? "").trim();
+  const mode = String(formData.get("classificationMode") ?? "rules");
+  await setSetting(db, "ai_classification_mode", mode === "ai" ? "ai" : "rules");
   const existing = await q(db, "SELECT id FROM ai_configs LIMIT 1");
   const { encryptSecret } = await import("@/lib/crypto");
   const { getRuntimeEnv } = await import("@/lib/providers/index");
   const env = await getRuntimeEnv();
   if (existing.length > 0) {
-    if (apiKey) {
-      await run(db, "UPDATE ai_configs SET provider = ?, api_key_enc = ?, model = ? WHERE id = ?", provider, await encryptSecret(env.APP_SECRET ?? "", apiKey), model, (existing[0] as { id: string }).id);
-    } else {
-      await run(db, "UPDATE ai_configs SET provider = ?, model = ? WHERE id = ?", provider, model, (existing[0] as { id: string }).id);
-    }
-  } else if (apiKey) {
-    await run(
-      db,
-      "INSERT INTO ai_configs (id, provider, api_key_enc, model, created_at) VALUES (?, ?, ?, ?, ?)",
-      uid("aic"),
-      provider,
-      await encryptSecret(env.APP_SECRET ?? "", apiKey),
-      model,
-      nowIso(),
-    );
+    const id = (existing[0] as { id: string }).id;
+    if (apiKey) await run(db, "UPDATE ai_configs SET provider = ?, api_key_enc = ?, model = ?, base_url = ?, enabled = 1 WHERE id = ?", provider, await encryptSecret(env.APP_SECRET ?? "", apiKey), model, baseUrl, id);
+    else await run(db, "UPDATE ai_configs SET provider = ?, model = ?, base_url = ?, enabled = 1 WHERE id = ?", provider, model, baseUrl, id);
+  } else {
+    // Custom/local endpoints may have no key; hosted providers save an empty
+    // key only as a disabled-until-keyed record (getAiConfig returns null).
+    await run(db, "INSERT INTO ai_configs (id, provider, api_key_enc, model, base_url, enabled, created_at) VALUES (?, ?, ?, ?, ?, 1, ?)", uid("aic"), provider, apiKey ? await encryptSecret(env.APP_SECRET ?? "", apiKey) : "", model, baseUrl, nowIso());
   }
   await audit(db, user.id, "ai.config", "ai_config");
   revalidatePath("/app/settings");
